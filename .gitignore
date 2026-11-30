@@ -1,0 +1,27 @@
+.env
+
+__pycache__/
+*.pyc
+
+# PDFs (large binaries; keep local copies only)
+*.pdf
+
+# Video (local downloads / compilations; keep out of git)
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.part
+videos/
+reference_videos/
+
+# yt-dlp download archive (per compilation folder; local skip list)
+**/.yt-dlp-archive.txt
+
+# Parsed book text extracts (large; regenerate locally)
+books/parsed/
+
+# Full book texts (copyrighted; keep local copies only)
+# Keep the folder in git; ignore everything inside it
+books/texts/*
+!books/texts/.gitkeep

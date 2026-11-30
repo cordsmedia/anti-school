@@ -1,0 +1,10 @@
+# Large video files — exclude from Cursor indexing / context
+*.mp4
+*.mkv
+*.webm
+*.mov
+
+# Entire media directories (footage, images, local video projects)
+# Keep these out of Agent/Tab/@-mentions and the codebase index.
+videos/
+reference_videos/

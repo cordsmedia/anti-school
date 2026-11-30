@@ -1,0 +1,6773 @@
+{
+  "about": "Theme normalization for anti_school_quotes.jsonl. label_map: original label → canonical label. original_themes: quote id → themes before normalization (restore with: python books/extract_quotes.py --restore-themes).",
+  "rules": "lowercase snake_case; then THEME_ALIASES in extract_quotes.py",
+  "aliases": {
+    "testing": "test_culture",
+    "control": "institutional_control",
+    "dropout": "dropout_rates",
+    "dropout_rate": "dropout_rates",
+    "self_worth": "self_esteem",
+    "dependence": "dependency",
+    "teachers_role": "teacher_role",
+    "education_funding": "funding",
+    "playfulness": "play",
+    "schooling": "school",
+    "compulsory_schooling": "forced_schooling",
+    "class_position": "class"
+  },
+  "label_map": {
+    "academic culture": "academic_culture",
+    "adult relationships": "adult_relationships",
+    "barriers to learning": "barriers_to_learning",
+    "child labor": "child_labor",
+    "civil disobedience": "civil_disobedience",
+    "civil liberties": "civil_liberties",
+    "class conflict": "class_conflict",
+    "class_position": "class",
+    "classroom dynamics": "classroom_dynamics",
+    "classroom environment": "classroom_environment",
+    "compulsory schooling": "forced_schooling",
+    "control": "institutional_control",
+    "critical thinking": "critical_thinking",
+    "critique of schooling": "critique_of_schooling",
+    "cultural invasion": "cultural_invasion",
+    "cultural loss": "cultural_loss",
+    "cultural perspective": "cultural_perspective",
+    "cycle of abuse": "cycle_of_abuse",
+    "dependence": "dependency",
+    "dislike of school": "dislike_of_school",
+    "dropout": "dropout_rates",
+    "dropout rate": "dropout_rates",
+    "dropout rates": "dropout_rates",
+    "economic critique": "economic_critique",
+    "economic decline": "economic_decline",
+    "education access": "education_access",
+    "education funding": "funding",
+    "education reform": "education_reform",
+    "education system": "education_system",
+    "emotional distress": "emotional_distress",
+    "emotional health": "emotional_health",
+    "emotional needs": "emotional_needs",
+    "emotional repression": "emotional_repression",
+    "environmental health": "environmental_health",
+    "family dynamics": "family_dynamics",
+    "family life": "family_life",
+    "forced schooling": "forced_schooling",
+    "funding disparities": "funding_disparities",
+    "hidden curriculum": "hidden_curriculum",
+    "human experience": "human_experience",
+    "information access": "information_access",
+    "institutional control": "institutional_control",
+    "institutional critique": "institutional_critique",
+    "institutional waste": "institutional_waste",
+    "intellectual activity": "intellectual_activity",
+    "intellectual development": "intellectual_development",
+    "intellectual growth": "intellectual_growth",
+    "lack of guidance": "lack_of_guidance",
+    "legal battles": "legal_battles",
+    "life quality": "life_quality",
+    "limit-situations": "limit_situations",
+    "local control": "local_control",
+    "mental health": "mental_health",
+    "myth of equality": "myth_of_equality",
+    "myth of freedom": "myth_of_freedom",
+    "noncompulsory education": "noncompulsory_education",
+    "parental authority": "parental_authority",
+    "parental involvement": "parental_involvement",
+    "parental pressure": "parental_pressure",
+    "parental responsibility": "parental_responsibility",
+    "peer pressure": "peer_pressure",
+    "peer relationships": "peer_relationships",
+    "peer-matching": "peer_matching",
+    "playfulness": "play",
+    "political action": "political_action",
+    "power dynamics": "power_dynamics",
+    "prison atmosphere": "prison_atmosphere",
+    "problem-solving": "problem_solving",
+    "provisional self-esteem": "provisional_self_esteem",
+    "psychological control": "psychological_control",
+    "psychological violence": "psychological_violence",
+    "public perception": "public_perception",
+    "questioning authority": "questioning_authority",
+    "real-life examples": "real_life_examples",
+    "real-world learning": "real_world_learning",
+    "resource scarcity": "resource_scarcity",
+    "schooling": "school",
+    "self-acceptance": "self_acceptance",
+    "self-assessment": "self_assessment",
+    "self-awareness": "self_awareness",
+    "self-direction": "self_direction",
+    "self-education": "self_education",
+    "self-esteem": "self_esteem",
+    "self-expression": "self_expression",
+    "self-governance": "self_governance",
+    "self-interest": "self_interest",
+    "self-liberation": "self_liberation",
+    "self-reliance": "self_reliance",
+    "self-respect": "self_respect",
+    "self-worth": "self_esteem",
+    "social categorization": "social_categorization",
+    "social critique": "social_critique",
+    "social dynamics": "social_dynamics",
+    "social justice": "social_justice",
+    "social mobility": "social_mobility",
+    "social order": "social_order",
+    "social pressure": "social_pressure",
+    "social skills": "social_skills",
+    "social structure": "social_structure",
+    "societal change": "societal_change",
+    "societal failure": "societal_failure",
+    "societal norms": "societal_norms",
+    "special education": "special_education",
+    "state control": "state_control",
+    "state power": "state_power",
+    "status quo": "status_quo",
+    "step-parenting": "step_parenting",
+    "student agency": "student_agency",
+    "teacher frustration": "teacher_frustration",
+    "teacher quality": "teacher_quality",
+    "teacher role": "teacher_role",
+    "teacher's role": "teacher_role",
+    "teaching methods": "teaching_methods",
+    "test culture": "test_culture",
+    "testing": "test_culture",
+    "treatment of students": "treatment_of_students",
+    "values in education": "values_in_education",
+    "youth behavior": "youth_behavior"
+  },
+  "original_themes": {
+    "q1": [
+      "testing",
+      "institutional_control"
+    ],
+    "q12": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q18": [
+      "coercion",
+      "testing"
+    ],
+    "q19": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q23": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q30": [
+      "testing",
+      "failure"
+    ],
+    "q37": [
+      "school_vs_learning",
+      "testing",
+      "authority"
+    ],
+    "q40": [
+      "testing",
+      "coercion"
+    ],
+    "q41": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q42": [
+      "testing",
+      "coercion"
+    ],
+    "q44": [
+      "authority",
+      "testing"
+    ],
+    "q45": [
+      "testing",
+      "coercion"
+    ],
+    "q50": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q83": [
+      "testing"
+    ],
+    "q86": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q90": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q94": [
+      "testing",
+      "authority"
+    ],
+    "q129": [
+      "testing",
+      "coercion"
+    ],
+    "q131": [
+      "testing",
+      "authority"
+    ],
+    "q146": [
+      "school_vs_learning",
+      "testing",
+      "authority"
+    ],
+    "q171": [
+      "coercion",
+      "testing"
+    ],
+    "q191": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q192": [
+      "coercion",
+      "testing"
+    ],
+    "q193": [
+      "coercion",
+      "testing"
+    ],
+    "q211": [
+      "coercion",
+      "testing"
+    ],
+    "q216": [
+      "coercion",
+      "testing"
+    ],
+    "q262": [
+      "testing",
+      "authority"
+    ],
+    "q284": [
+      "testing",
+      "institutional_control"
+    ],
+    "q289": [
+      "coercion",
+      "class_position"
+    ],
+    "q302": [
+      "coercion",
+      "testing"
+    ],
+    "q303": [
+      "testing",
+      "coercion"
+    ],
+    "q305": [
+      "coercion",
+      "testing"
+    ],
+    "q313": [
+      "testing",
+      "coercion",
+      "institutional_control"
+    ],
+    "q338": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q346": [
+      "coercion",
+      "testing"
+    ],
+    "q349": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q356": [
+      "coercion",
+      "testing"
+    ],
+    "q358": [
+      "testing",
+      "coercion"
+    ],
+    "q361": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q372": [
+      "testing",
+      "coercion"
+    ],
+    "q373": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q375": [
+      "testing",
+      "coercion",
+      "school_vs_learning"
+    ],
+    "q376": [
+      "coercion",
+      "testing"
+    ],
+    "q379": [
+      "testing",
+      "authority"
+    ],
+    "q383": [
+      "testing",
+      "school_vs_learning"
+    ],
+    "q389": [
+      "testing",
+      "coercion"
+    ],
+    "q392": [
+      "testing",
+      "inequality"
+    ],
+    "q423": [
+      "testing",
+      "coercion"
+    ],
+    "q425": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q447": [
+      "school_vs_learning",
+      "testing"
+    ],
+    "q457": [
+      "coercion",
+      "testing",
+      "school_vs_learning"
+    ],
+    "q460": [
+      "work",
+      "compliance",
+      "institutional waste"
+    ],
+    "q461": [
+      "work",
+      "inequality",
+      "institutional waste"
+    ],
+    "q462": [
+      "institutional waste",
+      "inequality",
+      "compliance"
+    ],
+    "q463": [
+      "compliance",
+      "work",
+      "institutional waste"
+    ],
+    "q465": [
+      "work",
+      "dreams",
+      "institutional waste"
+    ],
+    "q467": [
+      "institutional waste",
+      "cost"
+    ],
+    "q468": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q471": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q472": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q473": [
+      "doubt",
+      "questioning authority"
+    ],
+    "q475": [
+      "freedom",
+      "self-education"
+    ],
+    "q476": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q480": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q481": [
+      "freedom",
+      "self-education"
+    ],
+    "q482": [
+      "learning",
+      "institutional waste"
+    ],
+    "q483": [
+      "teacher role",
+      "social dynamics"
+    ],
+    "q485": [
+      "test culture",
+      "boredom"
+    ],
+    "q488": [
+      "parental involvement",
+      "status quo"
+    ],
+    "q490": [
+      "self-education",
+      "freedom"
+    ],
+    "q491": [
+      "inequality",
+      "self-worth"
+    ],
+    "q492": [
+      "compliance",
+      "work",
+      "institutional waste"
+    ],
+    "q493": [
+      "freedom",
+      "self-education",
+      "inequality"
+    ],
+    "q494": [
+      "compliance",
+      "dreams",
+      "institutional waste"
+    ],
+    "q495": [
+      "freedom",
+      "work",
+      "self-education"
+    ],
+    "q496": [
+      "self-respect",
+      "compliance",
+      "boredom"
+    ],
+    "q498": [
+      "test culture",
+      "compliance",
+      "institutional waste"
+    ],
+    "q500": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q503": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q505": [
+      "freedom",
+      "self-education"
+    ],
+    "q506": [
+      "freedom",
+      "self-education"
+    ],
+    "q507": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q508": [
+      "inequality",
+      "self-education"
+    ],
+    "q509": [
+      "self-education",
+      "freedom"
+    ],
+    "q510": [
+      "freedom",
+      "self-education"
+    ],
+    "q511": [
+      "inequality",
+      "self-education",
+      "freedom"
+    ],
+    "q515": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q516": [
+      "freedom",
+      "self-education"
+    ],
+    "q518": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q519": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q520": [
+      "work",
+      "self-education",
+      "compliance"
+    ],
+    "q522": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q523": [
+      "work",
+      "institutional waste"
+    ],
+    "q524": [
+      "work",
+      "self-education"
+    ],
+    "q527": [
+      "fear",
+      "freedom",
+      "self-education"
+    ],
+    "q529": [
+      "test culture",
+      "inequality"
+    ],
+    "q531": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q532": [
+      "freedom",
+      "self-education"
+    ],
+    "q533": [
+      "freedom",
+      "self-education"
+    ],
+    "q534": [
+      "questioning authority",
+      "freedom"
+    ],
+    "q535": [
+      "self-education",
+      "freedom"
+    ],
+    "q537": [
+      "compliance",
+      "test culture"
+    ],
+    "q539": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q540": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q541": [
+      "institutional waste",
+      "failure"
+    ],
+    "q546": [
+      "failure",
+      "self-education"
+    ],
+    "q549": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q551": [
+      "freedom",
+      "self-education"
+    ],
+    "q560": [
+      "test culture",
+      "fear",
+      "compliance"
+    ],
+    "q561": [
+      "fear",
+      "compliance",
+      "social dynamics"
+    ],
+    "q562": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q563": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q564": [
+      "test culture",
+      "boredom"
+    ],
+    "q565": [
+      "social dynamics",
+      "compliance"
+    ],
+    "q566": [
+      "institutional waste"
+    ],
+    "q567": [
+      "compliance",
+      "fear",
+      "institutional waste"
+    ],
+    "q570": [
+      "self-education",
+      "compliance"
+    ],
+    "q571": [
+      "boredom",
+      "stress",
+      "test culture"
+    ],
+    "q573": [
+      "freedom",
+      "self-education"
+    ],
+    "q574": [
+      "inequality",
+      "self-education"
+    ],
+    "q576": [
+      "self-education",
+      "fear",
+      "labeling"
+    ],
+    "q577": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q584": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q585": [
+      "childhood",
+      "compliance",
+      "institutional waste"
+    ],
+    "q588": [
+      "labeling",
+      "inequality",
+      "self-education"
+    ],
+    "q591": [
+      "fear",
+      "stress",
+      "institutional waste"
+    ],
+    "q592": [
+      "institutional waste",
+      "health",
+      "stress"
+    ],
+    "q593": [
+      "self-education",
+      "compliance",
+      "test culture"
+    ],
+    "q594": [
+      "fear",
+      "stress",
+      "institutional waste"
+    ],
+    "q595": [
+      "compliance",
+      "self-education"
+    ],
+    "q597": [
+      "stress",
+      "fear",
+      "institutional waste"
+    ],
+    "q603": [
+      "control",
+      "fear",
+      "compliance"
+    ],
+    "q604": [
+      "compliance",
+      "control",
+      "fear"
+    ],
+    "q605": [
+      "fear",
+      "freedom",
+      "control"
+    ],
+    "q612": [
+      "compliance",
+      "test culture"
+    ],
+    "q613": [
+      "stress",
+      "test culture"
+    ],
+    "q615": [
+      "freedom",
+      "self-education"
+    ],
+    "q616": [
+      "inequality",
+      "self-education"
+    ],
+    "q617": [
+      "compliance",
+      "self-education"
+    ],
+    "q618": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q620": [
+      "boredom",
+      "self-education"
+    ],
+    "q621": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q622": [
+      "test culture",
+      "boredom",
+      "compliance"
+    ],
+    "q623": [
+      "self-education",
+      "freedom"
+    ],
+    "q624": [
+      "boredom",
+      "test culture"
+    ],
+    "q625": [
+      "compliance",
+      "test culture"
+    ],
+    "q626": [
+      "boredom",
+      "test culture"
+    ],
+    "q627": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q628": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q629": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q630": [
+      "freedom",
+      "self-education"
+    ],
+    "q636": [
+      "stress",
+      "test culture"
+    ],
+    "q637": [
+      "compliance",
+      "self-education"
+    ],
+    "q639": [
+      "compliance",
+      "self-education"
+    ],
+    "q640": [
+      "self-education",
+      "freedom"
+    ],
+    "q641": [
+      "compliance",
+      "self-education"
+    ],
+    "q642": [
+      "self-education",
+      "freedom"
+    ],
+    "q643": [
+      "self-education",
+      "freedom"
+    ],
+    "q644": [
+      "self-education",
+      "compliance"
+    ],
+    "q647": [
+      "compliance",
+      "test culture"
+    ],
+    "q648": [
+      "self-education",
+      "freedom"
+    ],
+    "q649": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q650": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q651": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q652": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q654": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q655": [
+      "compliance",
+      "self-education"
+    ],
+    "q656": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q657": [
+      "inequality",
+      "test culture"
+    ],
+    "q658": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q659": [
+      "test culture",
+      "compliance"
+    ],
+    "q664": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q665": [
+      "institutional waste",
+      "stress"
+    ],
+    "q666": [
+      "freedom",
+      "self-education"
+    ],
+    "q667": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q668": [
+      "test culture",
+      "compliance",
+      "self-education"
+    ],
+    "q669": [
+      "boredom",
+      "test culture",
+      "compliance"
+    ],
+    "q671": [
+      "childhood",
+      "boredom",
+      "self-education"
+    ],
+    "q675": [
+      "compliance",
+      "freedom",
+      "institutional waste"
+    ],
+    "q676": [
+      "self-education",
+      "freedom"
+    ],
+    "q677": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q679": [
+      "test culture",
+      "compliance"
+    ],
+    "q680": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q682": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q684": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q691": [
+      "mental health",
+      "fear",
+      "compliance"
+    ],
+    "q693": [
+      "freedom",
+      "self-education"
+    ],
+    "q695": [
+      "freedom",
+      "self-education"
+    ],
+    "q700": [
+      "compliance",
+      "self-education"
+    ],
+    "q701": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q705": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q706": [
+      "inequality",
+      "self-education",
+      "institutional waste"
+    ],
+    "q707": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q709": [
+      "freedom",
+      "civil liberties"
+    ],
+    "q715": [
+      "freedom",
+      "civil liberties"
+    ],
+    "q717": [
+      "freedom",
+      "self-education",
+      "inequality"
+    ],
+    "q718": [
+      "self-education",
+      "compliance",
+      "test culture"
+    ],
+    "q719": [
+      "freedom",
+      "self-education",
+      "parental responsibility"
+    ],
+    "q720": [
+      "health",
+      "stress",
+      "institutional waste"
+    ],
+    "q721": [
+      "labeling",
+      "stress",
+      "test culture"
+    ],
+    "q723": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q724": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q728": [
+      "freedom",
+      "self-education"
+    ],
+    "q729": [
+      "compliance",
+      "values",
+      "institutional waste"
+    ],
+    "q731": [
+      "stress",
+      "peer pressure",
+      "compliance"
+    ],
+    "q732": [
+      "exclusion",
+      "social dynamics",
+      "boredom"
+    ],
+    "q733": [
+      "stress",
+      "peer pressure",
+      "compliance"
+    ],
+    "q734": [
+      "institutional waste",
+      "values",
+      "culture"
+    ],
+    "q735": [
+      "health",
+      "peer pressure",
+      "youth behavior"
+    ],
+    "q738": [
+      "stress",
+      "compliance",
+      "institutional waste"
+    ],
+    "q739": [
+      "freedom",
+      "self-education"
+    ],
+    "q742": [
+      "self-education",
+      "inequality",
+      "freedom"
+    ],
+    "q743": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q744": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q747": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q750": [
+      "self-education",
+      "work"
+    ],
+    "q751": [
+      "work",
+      "self-education"
+    ],
+    "q755": [
+      "self-education",
+      "compliance"
+    ],
+    "q756": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q758": [
+      "freedom",
+      "self-education",
+      "childhood"
+    ],
+    "q759": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q760": [
+      "freedom",
+      "self-education",
+      "childhood"
+    ],
+    "q762": [
+      "self-education",
+      "stress"
+    ],
+    "q763": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q765": [
+      "test culture",
+      "stress",
+      "health"
+    ],
+    "q766": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q767": [
+      "freedom",
+      "family",
+      "institutional waste"
+    ],
+    "q773": [
+      "self-education",
+      "freedom"
+    ],
+    "q774": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q776": [
+      "freedom",
+      "self-education"
+    ],
+    "q779": [
+      "self-education",
+      "freedom"
+    ],
+    "q782": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q785": [
+      "freedom",
+      "self-education"
+    ],
+    "q787": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q788": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q789": [
+      "self-education",
+      "freedom",
+      "health"
+    ],
+    "q791": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q792": [
+      "self-education",
+      "test culture",
+      "boredom"
+    ],
+    "q793": [
+      "self-education",
+      "freedom"
+    ],
+    "q794": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q795": [
+      "self-education",
+      "freedom"
+    ],
+    "q797": [
+      "boredom",
+      "self-education"
+    ],
+    "q798": [
+      "self-education",
+      "freedom"
+    ],
+    "q799": [
+      "self-education",
+      "freedom"
+    ],
+    "q800": [
+      "self-education",
+      "freedom"
+    ],
+    "q801": [
+      "self-education",
+      "freedom"
+    ],
+    "q805": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q808": [
+      "childhood",
+      "inequality",
+      "institutional waste"
+    ],
+    "q809": [
+      "compliance",
+      "inequality",
+      "institutional waste"
+    ],
+    "q810": [
+      "self-education",
+      "freedom"
+    ],
+    "q811": [
+      "health",
+      "stress",
+      "self-education"
+    ],
+    "q818": [
+      "childhood",
+      "self-education"
+    ],
+    "q822": [
+      "test culture",
+      "boredom"
+    ],
+    "q824": [
+      "self-education",
+      "freedom"
+    ],
+    "q825": [
+      "freedom",
+      "self-education"
+    ],
+    "q828": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q830": [
+      "self-education",
+      "freedom"
+    ],
+    "q831": [
+      "self-education",
+      "freedom"
+    ],
+    "q835": [
+      "self-education",
+      "boredom"
+    ],
+    "q836": [
+      "freedom",
+      "self-education"
+    ],
+    "q841": [
+      "inequality",
+      "self-education",
+      "freedom"
+    ],
+    "q843": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q848": [
+      "freedom",
+      "self-education"
+    ],
+    "q849": [
+      "inequality",
+      "self-education"
+    ],
+    "q850": [
+      "inequality",
+      "self-education"
+    ],
+    "q851": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q852": [
+      "self-education",
+      "childhood"
+    ],
+    "q855": [
+      "self-education",
+      "freedom"
+    ],
+    "q856": [
+      "self-education",
+      "freedom"
+    ],
+    "q857": [
+      "freedom",
+      "self-education"
+    ],
+    "q858": [
+      "self-education",
+      "curiosity"
+    ],
+    "q859": [
+      "childhood",
+      "self-education"
+    ],
+    "q860": [
+      "self-education",
+      "freedom"
+    ],
+    "q861": [
+      "self-education",
+      "freedom"
+    ],
+    "q864": [
+      "self-education",
+      "freedom"
+    ],
+    "q866": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q867": [
+      "self-education",
+      "freedom"
+    ],
+    "q868": [
+      "self-education",
+      "freedom"
+    ],
+    "q869": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q871": [
+      "freedom",
+      "self-education"
+    ],
+    "q872": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q874": [
+      "freedom",
+      "self-education"
+    ],
+    "q875": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q876": [
+      "self-education",
+      "freedom"
+    ],
+    "q883": [
+      "freedom",
+      "self-education"
+    ],
+    "q884": [
+      "self-education",
+      "freedom"
+    ],
+    "q886": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q888": [
+      "test culture",
+      "compliance"
+    ],
+    "q895": [
+      "self-education",
+      "freedom"
+    ],
+    "q897": [
+      "self-esteem",
+      "failure",
+      "stress"
+    ],
+    "q898": [
+      "self-education",
+      "freedom",
+      "institutional waste"
+    ],
+    "q901": [
+      "self-education",
+      "real-world learning",
+      "freedom"
+    ],
+    "q902": [
+      "childhood",
+      "work",
+      "self-esteem"
+    ],
+    "q904": [
+      "freedom",
+      "self-education"
+    ],
+    "q906": [
+      "freedom",
+      "self-education"
+    ],
+    "q907": [
+      "freedom",
+      "self-education"
+    ],
+    "q909": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q910": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q911": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q912": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q914": [
+      "freedom",
+      "self-education"
+    ],
+    "q917": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q921": [
+      "compliance",
+      "classroom dynamics",
+      "childhood"
+    ],
+    "q922": [
+      "compliance",
+      "self-assessment",
+      "childhood"
+    ],
+    "q923": [
+      "boredom",
+      "self-education",
+      "childhood"
+    ],
+    "q924": [
+      "test culture",
+      "compliance",
+      "self-education"
+    ],
+    "q925": [
+      "test culture",
+      "self-esteem",
+      "inequality"
+    ],
+    "q926": [
+      "institutional waste",
+      "values in education"
+    ],
+    "q927": [
+      "self-education",
+      "compliance",
+      "childhood"
+    ],
+    "q928": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q929": [
+      "freedom",
+      "institutional control"
+    ],
+    "q930": [
+      "freedom",
+      "self-education"
+    ],
+    "q938": [
+      "freedom",
+      "self-education"
+    ],
+    "q939": [
+      "public perception",
+      "institutional waste"
+    ],
+    "q940": [
+      "public perception",
+      "institutional waste"
+    ],
+    "q941": [
+      "institutional waste",
+      "public perception"
+    ],
+    "q942": [
+      "public perception",
+      "institutional waste"
+    ],
+    "q944": [
+      "institutional waste",
+      "public perception"
+    ],
+    "q948": [
+      "freedom",
+      "self-education"
+    ],
+    "q951": [
+      "self-education",
+      "choice"
+    ],
+    "q953": [
+      "self-education",
+      "childhood"
+    ],
+    "q954": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q955": [
+      "freedom",
+      "self-education"
+    ],
+    "q957": [
+      "freedom",
+      "self-education"
+    ],
+    "q959": [
+      "inequality",
+      "institutional waste",
+      "reality"
+    ],
+    "q962": [
+      "childhood",
+      "self-education",
+      "curiosity"
+    ],
+    "q964": [
+      "self-education",
+      "compliance",
+      "freedom"
+    ],
+    "q965": [
+      "self-education",
+      "freedom"
+    ],
+    "q966": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q967": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q971": [
+      "institutional waste",
+      "education",
+      "access"
+    ],
+    "q972": [
+      "access",
+      "institutional waste"
+    ],
+    "q973": [
+      "self-education",
+      "freedom",
+      "resources"
+    ],
+    "q976": [
+      "boredom",
+      "dislike of school",
+      "self-education"
+    ],
+    "q979": [
+      "community",
+      "empowerment",
+      "political action"
+    ],
+    "q986": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q988": [
+      "freedom",
+      "self-education"
+    ],
+    "q989": [
+      "freedom",
+      "self-education"
+    ],
+    "q993": [
+      "self-education",
+      "feedback",
+      "freedom"
+    ],
+    "q994": [
+      "self-education",
+      "freedom"
+    ],
+    "q995": [
+      "self-education",
+      "freedom"
+    ],
+    "q996": [
+      "self-education",
+      "freedom"
+    ],
+    "q998": [
+      "self-education",
+      "feedback"
+    ],
+    "q999": [
+      "stress",
+      "self-education"
+    ],
+    "q1000": [
+      "compliance",
+      "boredom",
+      "test culture"
+    ],
+    "q1001": [
+      "freedom",
+      "self-education"
+    ],
+    "q1002": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1003": [
+      "freedom",
+      "self-education"
+    ],
+    "q1005": [
+      "test culture",
+      "inequality",
+      "compliance"
+    ],
+    "q1007": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1008": [
+      "test culture",
+      "compliance"
+    ],
+    "q1009": [
+      "self-education",
+      "freedom"
+    ],
+    "q1010": [
+      "self-education",
+      "freedom"
+    ],
+    "q1011": [
+      "compliance",
+      "self-education"
+    ],
+    "q1012": [
+      "self-education",
+      "freedom"
+    ],
+    "q1013": [
+      "self-education",
+      "freedom"
+    ],
+    "q1014": [
+      "compliance",
+      "self-education"
+    ],
+    "q1017": [
+      "history",
+      "engagement",
+      "critical thinking"
+    ],
+    "q1019": [
+      "inquiry",
+      "education",
+      "intellectual activity"
+    ],
+    "q1021": [
+      "history",
+      "evidence",
+      "human experience"
+    ],
+    "q1022": [
+      "problem-solving",
+      "education",
+      "learning"
+    ],
+    "q1023": [
+      "academic culture",
+      "mistakes",
+      "learning"
+    ],
+    "q1030": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1033": [
+      "self-education",
+      "freedom"
+    ],
+    "q1035": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1037": [
+      "surveillance",
+      "test culture"
+    ],
+    "q1038": [
+      "compliance",
+      "self-education"
+    ],
+    "q1039": [
+      "culture",
+      "self-education"
+    ],
+    "q1040": [
+      "freedom",
+      "self-education"
+    ],
+    "q1041": [
+      "freedom",
+      "self-education"
+    ],
+    "q1043": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1047": [
+      "self-education",
+      "freedom"
+    ],
+    "q1048": [
+      "self-education",
+      "freedom"
+    ],
+    "q1050": [
+      "freedom",
+      "self-education"
+    ],
+    "q1053": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1055": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1062": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1072": [
+      "work",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1073": [
+      "work",
+      "freedom",
+      "self-education"
+    ],
+    "q1078": [
+      "self-education",
+      "freedom",
+      "institutional waste"
+    ],
+    "q1081": [
+      "self-education",
+      "knowledge",
+      "inequality"
+    ],
+    "q1082": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1084": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1086": [
+      "compliance",
+      "test culture"
+    ],
+    "q1088": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q1090": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1093": [
+      "inequality",
+      "self-education"
+    ],
+    "q1096": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q1098": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q1099": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1101": [
+      "freedom",
+      "self-education"
+    ],
+    "q1102": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1104": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q1105": [
+      "freedom",
+      "self-education"
+    ],
+    "q1106": [
+      "compliance",
+      "test culture"
+    ],
+    "q1109": [
+      "test culture",
+      "compliance"
+    ],
+    "q1110": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q1112": [
+      "freedom",
+      "self-education"
+    ],
+    "q1117": [
+      "inequality",
+      "self-esteem"
+    ],
+    "q1118": [
+      "freedom",
+      "self-education"
+    ],
+    "q1124": [
+      "self-education",
+      "real-life examples"
+    ],
+    "q1125": [
+      "homeschooling",
+      "societal change"
+    ],
+    "q1127": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1133": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1134": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1135": [
+      "freedom",
+      "self-education"
+    ],
+    "q1136": [
+      "childhood",
+      "self-education"
+    ],
+    "q1137": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1141": [
+      "self-education",
+      "boredom"
+    ],
+    "q1145": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1152": [
+      "inequality",
+      "institutional waste",
+      "class"
+    ],
+    "q1154": [
+      "compliance",
+      "self-education"
+    ],
+    "q1156": [
+      "institutional waste",
+      "work",
+      "class"
+    ],
+    "q1157": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1159": [
+      "self-education",
+      "freedom"
+    ],
+    "q1161": [
+      "inequality",
+      "institutional waste",
+      "freedom"
+    ],
+    "q1164": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1165": [
+      "compliance",
+      "surveillance",
+      "test culture"
+    ],
+    "q1166": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1167": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q1168": [
+      "freedom",
+      "self-education"
+    ],
+    "q1173": [
+      "knowledge",
+      "self-education"
+    ],
+    "q1174": [
+      "inequality",
+      "education system",
+      "competition"
+    ],
+    "q1176": [
+      "work",
+      "inequality",
+      "education system"
+    ],
+    "q1178": [
+      "childhood",
+      "identity",
+      "emotional health"
+    ],
+    "q1179": [
+      "childhood",
+      "fear",
+      "emotional health"
+    ],
+    "q1180": [
+      "compliance",
+      "childhood",
+      "emotional health"
+    ],
+    "q1181": [
+      "self-education",
+      "freedom",
+      "inequality"
+    ],
+    "q1182": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1183": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q1184": [
+      "self-education",
+      "freedom"
+    ],
+    "q1185": [
+      "self-education",
+      "freedom"
+    ],
+    "q1186": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1187": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1190": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1191": [
+      "self-education",
+      "inequality"
+    ],
+    "q1192": [
+      "self-education",
+      "freedom"
+    ],
+    "q1194": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1195": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1199": [
+      "education",
+      "politics",
+      "self-education"
+    ],
+    "q1201": [
+      "compliance",
+      "civil disobedience",
+      "society"
+    ],
+    "q1202": [
+      "institutional waste",
+      "time",
+      "bureaucracy"
+    ],
+    "q1207": [
+      "work",
+      "inequality",
+      "institutional waste"
+    ],
+    "q1209": [
+      "self-education",
+      "freedom"
+    ],
+    "q1217": [
+      "compliance",
+      "institutional waste",
+      "self-education"
+    ],
+    "q1218": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1225": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1226": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1227": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1228": [
+      "compliance",
+      "power dynamics",
+      "childhood"
+    ],
+    "q1229": [
+      "power dynamics",
+      "compliance",
+      "inequality"
+    ],
+    "q1230": [
+      "labeling",
+      "childhood",
+      "emotional health"
+    ],
+    "q1232": [
+      "control",
+      "parenting",
+      "freedom"
+    ],
+    "q1234": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1235": [
+      "work",
+      "life quality",
+      "institutional waste"
+    ],
+    "q1236": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1237": [
+      "compliance",
+      "institutional critique"
+    ],
+    "q1240": [
+      "self-education",
+      "boredom"
+    ],
+    "q1241": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1242": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1244": [
+      "compulsion",
+      "freedom",
+      "self-education"
+    ],
+    "q1245": [
+      "freedom",
+      "self-education",
+      "control"
+    ],
+    "q1250": [
+      "inequality",
+      "compliance",
+      "control"
+    ],
+    "q1251": [
+      "freedom",
+      "inequality",
+      "institutional waste"
+    ],
+    "q1253": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1254": [
+      "freedom",
+      "self-education"
+    ],
+    "q1256": [
+      "self-education",
+      "community"
+    ],
+    "q1257": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1260": [
+      "inequality",
+      "treatment of students"
+    ],
+    "q1261": [
+      "freedom",
+      "noncompulsory education"
+    ],
+    "q1267": [
+      "stress",
+      "self-education"
+    ],
+    "q1270": [
+      "poverty",
+      "inequality",
+      "schooling"
+    ],
+    "q1273": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q1274": [
+      "freedom",
+      "self-education",
+      "work"
+    ],
+    "q1275": [
+      "childhood",
+      "adult relationships",
+      "support"
+    ],
+    "q1277": [
+      "institutional waste",
+      "mission",
+      "education"
+    ],
+    "q1278": [
+      "institutional waste",
+      "childhood",
+      "education"
+    ],
+    "q1285": [
+      "institutional waste",
+      "education"
+    ],
+    "q1287": [
+      "self-education",
+      "boredom",
+      "institutional waste"
+    ],
+    "q1288": [
+      "compliance",
+      "freedom",
+      "institutional waste"
+    ],
+    "q1290": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q1294": [
+      "boredom",
+      "self-education"
+    ],
+    "q1295": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1296": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1302": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1303": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1306": [
+      "despair",
+      "institutional waste"
+    ],
+    "q1307": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1308": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1310": [
+      "boredom",
+      "test culture"
+    ],
+    "q1311": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1313": [
+      "freedom",
+      "self-education"
+    ],
+    "q1314": [
+      "compliance",
+      "test culture"
+    ],
+    "q1315": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1317": [
+      "boredom",
+      "test culture"
+    ],
+    "q1318": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1319": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1320": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1322": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1323": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1325": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1326": [
+      "self-education",
+      "compliance"
+    ],
+    "q1327": [
+      "compliance",
+      "test culture"
+    ],
+    "q1328": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1330": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1331": [
+      "self-education",
+      "freedom"
+    ],
+    "q1332": [
+      "freedom",
+      "self-education"
+    ],
+    "q1333": [
+      "inequality",
+      "freedom",
+      "self-education"
+    ],
+    "q1334": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1335": [
+      "inequality",
+      "self-education",
+      "compliance"
+    ],
+    "q1339": [
+      "self-education",
+      "freedom"
+    ],
+    "q1340": [
+      "self-education",
+      "compliance"
+    ],
+    "q1344": [
+      "measurement",
+      "self-education",
+      "creativity"
+    ],
+    "q1345": [
+      "institutional waste",
+      "surveillance"
+    ],
+    "q1347": [
+      "freedom",
+      "self-education"
+    ],
+    "q1348": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1349": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q1350": [
+      "test culture",
+      "boredom"
+    ],
+    "q1351": [
+      "self-education",
+      "freedom"
+    ],
+    "q1352": [
+      "compliance",
+      "self-education"
+    ],
+    "q1353": [
+      "dependence",
+      "omnipotence",
+      "compliance"
+    ],
+    "q1354": [
+      "alienation",
+      "self-education",
+      "isolation"
+    ],
+    "q1357": [
+      "employment",
+      "institutional waste"
+    ],
+    "q1358": [
+      "employment",
+      "institutional waste"
+    ],
+    "q1361": [
+      "compliance",
+      "institutional control"
+    ],
+    "q1363": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1365": [
+      "institutional waste",
+      "compliance",
+      "freedom"
+    ],
+    "q1366": [
+      "freedom",
+      "self-education",
+      "health"
+    ],
+    "q1367": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1369": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1370": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1371": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1374": [
+      "self-education",
+      "community",
+      "freedom"
+    ],
+    "q1375": [
+      "hidden curriculum",
+      "institutional control"
+    ],
+    "q1377": [
+      "inequality",
+      "politics",
+      "education reform"
+    ],
+    "q1378": [
+      "secrecy",
+      "knowledge",
+      "control"
+    ],
+    "q1380": [
+      "barriers to learning",
+      "institutional control"
+    ],
+    "q1381": [
+      "institutional waste",
+      "education reform"
+    ],
+    "q1383": [
+      "freedom",
+      "self-education"
+    ],
+    "q1384": [
+      "institutional waste",
+      "surveillance"
+    ],
+    "q1385": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q1387": [
+      "peer-matching",
+      "self-education"
+    ],
+    "q1391": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1394": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1396": [
+      "compliance",
+      "self-education"
+    ],
+    "q1398": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1405": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1408": [
+      "freedom",
+      "self-education"
+    ],
+    "q1410": [
+      "boredom",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1411": [
+      "inequality",
+      "freedom",
+      "self-education"
+    ],
+    "q1414": [
+      "freedom",
+      "self-education",
+      "parental pressure"
+    ],
+    "q1415": [
+      "inequality",
+      "parental pressure"
+    ],
+    "q1419": [
+      "self-education",
+      "freedom"
+    ],
+    "q1420": [
+      "work",
+      "institutional waste"
+    ],
+    "q1421": [
+      "self-education",
+      "freedom"
+    ],
+    "q1422": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1423": [
+      "self-education",
+      "freedom"
+    ],
+    "q1429": [
+      "freedom",
+      "self-education"
+    ],
+    "q1430": [
+      "freedom",
+      "self-education"
+    ],
+    "q1432": [
+      "self-education",
+      "boredom"
+    ],
+    "q1433": [
+      "self-education",
+      "freedom"
+    ],
+    "q1434": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1436": [
+      "self-education",
+      "freedom"
+    ],
+    "q1437": [
+      "freedom",
+      "self-education"
+    ],
+    "q1440": [
+      "self-education",
+      "freedom"
+    ],
+    "q1442": [
+      "self-education",
+      "freedom"
+    ],
+    "q1443": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1447": [
+      "stress",
+      "work",
+      "test culture"
+    ],
+    "q1448": [
+      "health",
+      "stress",
+      "test culture"
+    ],
+    "q1449": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q1450": [
+      "childhood",
+      "freedom",
+      "institutional waste"
+    ],
+    "q1453": [
+      "childhood",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1455": [
+      "freedom",
+      "self-education"
+    ],
+    "q1456": [
+      "self-education",
+      "work"
+    ],
+    "q1457": [
+      "compliance",
+      "test culture"
+    ],
+    "q1462": [
+      "self-education",
+      "freedom"
+    ],
+    "q1465": [
+      "freedom",
+      "self-education"
+    ],
+    "q1468": [
+      "work",
+      "self-education",
+      "freedom"
+    ],
+    "q1479": [
+      "freedom",
+      "childhood",
+      "self-education"
+    ],
+    "q1482": [
+      "compliance",
+      "self-education"
+    ],
+    "q1483": [
+      "fear",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1487": [
+      "compliance",
+      "self-education"
+    ],
+    "q1488": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1496": [
+      "fear",
+      "childhood",
+      "mental health"
+    ],
+    "q1502": [
+      "self-education",
+      "institutional waste",
+      "compliance"
+    ],
+    "q1503": [
+      "childhood",
+      "freedom",
+      "institutional waste"
+    ],
+    "q1504": [
+      "inequality",
+      "institutional waste",
+      "childhood"
+    ],
+    "q1507": [
+      "freedom",
+      "childhood",
+      "institutional waste"
+    ],
+    "q1508": [
+      "inequality",
+      "childhood",
+      "institutional waste"
+    ],
+    "q1521": [
+      "parenting",
+      "compliance",
+      "mental health"
+    ],
+    "q1524": [
+      "mental health",
+      "compliance"
+    ],
+    "q1525": [
+      "childhood",
+      "emotional health"
+    ],
+    "q1547": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1548": [
+      "freedom",
+      "self-education",
+      "inequality"
+    ],
+    "q1549": [
+      "compliance",
+      "inequality",
+      "self-education"
+    ],
+    "q1551": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1552": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1553": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q1555": [
+      "childhood",
+      "self-education"
+    ],
+    "q1564": [
+      "compliance",
+      "self-education",
+      "childhood"
+    ],
+    "q1567": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q1568": [
+      "compliance",
+      "self-education",
+      "childhood"
+    ],
+    "q1570": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1571": [
+      "freedom",
+      "self-education",
+      "childhood"
+    ],
+    "q1572": [
+      "compliance",
+      "self-education",
+      "childhood"
+    ],
+    "q1573": [
+      "compliance",
+      "childhood",
+      "self-education"
+    ],
+    "q1574": [
+      "compliance",
+      "self-education",
+      "childhood"
+    ],
+    "q1575": [
+      "compliance",
+      "self-education",
+      "childhood"
+    ],
+    "q1577": [
+      "self-education",
+      "freedom",
+      "childhood"
+    ],
+    "q1579": [
+      "censorship",
+      "self-education"
+    ],
+    "q1581": [
+      "cruelty",
+      "emotional repression"
+    ],
+    "q1583": [
+      "mental health",
+      "abuse"
+    ],
+    "q1584": [
+      "freedom",
+      "self-acceptance"
+    ],
+    "q1586": [
+      "violence",
+      "cycle of abuse"
+    ],
+    "q1587": [
+      "criminality",
+      "societal failure"
+    ],
+    "q1589": [
+      "emotional health",
+      "institutional waste"
+    ],
+    "q1590": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1591": [
+      "emotional health",
+      "stress"
+    ],
+    "q1592": [
+      "freedom",
+      "self-education"
+    ],
+    "q1594": [
+      "therapy",
+      "childhood",
+      "self-awareness"
+    ],
+    "q1595": [
+      "self-reliance",
+      "schooling",
+      "childhood"
+    ],
+    "q1602": [
+      "authority",
+      "freedom",
+      "self-governance"
+    ],
+    "q1605": [
+      "fear",
+      "self-education"
+    ],
+    "q1614": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1620": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1623": [
+      "parenting",
+      "institutional waste"
+    ],
+    "q1624": [
+      "freedom",
+      "self-education"
+    ],
+    "q1625": [
+      "self-education",
+      "stress"
+    ],
+    "q1627": [
+      "parenting",
+      "institutional waste"
+    ],
+    "q1632": [
+      "freedom",
+      "self-education",
+      "health"
+    ],
+    "q1633": [
+      "compliance",
+      "fear",
+      "institutional waste"
+    ],
+    "q1635": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1637": [
+      "inequality",
+      "self-education"
+    ],
+    "q1640": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1643": [
+      "self-education",
+      "compliance",
+      "boredom"
+    ],
+    "q1645": [
+      "health",
+      "self-education",
+      "freedom"
+    ],
+    "q1648": [
+      "health",
+      "self-education",
+      "freedom"
+    ],
+    "q1652": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q1657": [
+      "freedom",
+      "self-education"
+    ],
+    "q1659": [
+      "self-education",
+      "compliance"
+    ],
+    "q1664": [
+      "freedom",
+      "self-education"
+    ],
+    "q1675": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1677": [
+      "boredom",
+      "self-education"
+    ],
+    "q1678": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q1679": [
+      "freedom",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1684": [
+      "freedom",
+      "compliance",
+      "self-education"
+    ],
+    "q1686": [
+      "freedom",
+      "self-education"
+    ],
+    "q1688": [
+      "family",
+      "institutional waste",
+      "compliance"
+    ],
+    "q1689": [
+      "health",
+      "self-education",
+      "freedom"
+    ],
+    "q1693": [
+      "class",
+      "family",
+      "social pressure"
+    ],
+    "q1698": [
+      "freedom",
+      "self-education"
+    ],
+    "q1699": [
+      "freedom",
+      "self-education"
+    ],
+    "q1703": [
+      "freedom",
+      "self-education"
+    ],
+    "q1704": [
+      "freedom",
+      "self-education"
+    ],
+    "q1707": [
+      "fear",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1709": [
+      "compliance",
+      "emotional needs"
+    ],
+    "q1710": [
+      "compliance",
+      "emotional needs"
+    ],
+    "q1712": [
+      "emotional needs",
+      "compliance"
+    ],
+    "q1713": [
+      "childhood",
+      "emotional needs"
+    ],
+    "q1715": [
+      "compliance",
+      "emotional needs"
+    ],
+    "q1718": [
+      "creativity",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1720": [
+      "compliance",
+      "inequality",
+      "institutional waste"
+    ],
+    "q1723": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1732": [
+      "compliance",
+      "inequality",
+      "institutional waste"
+    ],
+    "q1739": [
+      "health",
+      "stress",
+      "self-education"
+    ],
+    "q1741": [
+      "institutional waste",
+      "test culture",
+      "boredom"
+    ],
+    "q1745": [
+      "security",
+      "mental health",
+      "childhood"
+    ],
+    "q1747": [
+      "family",
+      "step-parenting",
+      "risk"
+    ],
+    "q1753": [
+      "freedom",
+      "self-education"
+    ],
+    "q1754": [
+      "institutional waste",
+      "parenting",
+      "inequality"
+    ],
+    "q1755": [
+      "freedom",
+      "self-education"
+    ],
+    "q1759": [
+      "freedom",
+      "self-education"
+    ],
+    "q1760": [
+      "compliance",
+      "self-education"
+    ],
+    "q1761": [
+      "freedom",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1763": [
+      "work",
+      "self-education"
+    ],
+    "q1766": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q1767": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1768": [
+      "work",
+      "test culture",
+      "boredom"
+    ],
+    "q1769": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1770": [
+      "self-education",
+      "freedom"
+    ],
+    "q1771": [
+      "self-education",
+      "freedom"
+    ],
+    "q1772": [
+      "self-education",
+      "freedom"
+    ],
+    "q1773": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1774": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q1775": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1776": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q1777": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1783": [
+      "compliance",
+      "test culture"
+    ],
+    "q1785": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1786": [
+      "freedom",
+      "control",
+      "play"
+    ],
+    "q1787": [
+      "mental health",
+      "stress",
+      "responsibility"
+    ],
+    "q1790": [
+      "freedom",
+      "self-education"
+    ],
+    "q1791": [
+      "freedom",
+      "self-education"
+    ],
+    "q1792": [
+      "self-education",
+      "freedom"
+    ],
+    "q1794": [
+      "freedom",
+      "self-education"
+    ],
+    "q1795": [
+      "self-education",
+      "freedom"
+    ],
+    "q1797": [
+      "self-education",
+      "work"
+    ],
+    "q1799": [
+      "forced schooling",
+      "institutional waste"
+    ],
+    "q1800": [
+      "self-education",
+      "freedom"
+    ],
+    "q1802": [
+      "work",
+      "child labor"
+    ],
+    "q1809": [
+      "test culture",
+      "compliance"
+    ],
+    "q1813": [
+      "control",
+      "state power"
+    ],
+    "q1815": [
+      "compliance",
+      "control"
+    ],
+    "q1816": [
+      "self-direction",
+      "inequality"
+    ],
+    "q1819": [
+      "test culture",
+      "compliance"
+    ],
+    "q1820": [
+      "forced schooling",
+      "freedom"
+    ],
+    "q1823": [
+      "freedom",
+      "self-education"
+    ],
+    "q1828": [
+      "family",
+      "institutional waste"
+    ],
+    "q1829": [
+      "freedom",
+      "self-education"
+    ],
+    "q1830": [
+      "compliance",
+      "test culture",
+      "boredom"
+    ],
+    "q1835": [
+      "freedom",
+      "self-education"
+    ],
+    "q1836": [
+      "self-education",
+      "compliance"
+    ],
+    "q1837": [
+      "freedom",
+      "self-education"
+    ],
+    "q1839": [
+      "freedom",
+      "self-education"
+    ],
+    "q1840": [
+      "compliance",
+      "test culture"
+    ],
+    "q1844": [
+      "self-education",
+      "curiosity"
+    ],
+    "q1846": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1847": [
+      "self-education",
+      "freedom"
+    ],
+    "q1848": [
+      "curiosity",
+      "playfulness"
+    ],
+    "q1849": [
+      "compliance",
+      "self-education"
+    ],
+    "q1850": [
+      "curiosity",
+      "self-education"
+    ],
+    "q1865": [
+      "test culture",
+      "compliance"
+    ],
+    "q1866": [
+      "stress",
+      "test culture",
+      "compliance"
+    ],
+    "q1867": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1873": [
+      "freedom",
+      "self-education",
+      "boredom"
+    ],
+    "q1874": [
+      "fear",
+      "freedom",
+      "self-education"
+    ],
+    "q1876": [
+      "freedom",
+      "self-education"
+    ],
+    "q1879": [
+      "freedom",
+      "self-education"
+    ],
+    "q1880": [
+      "freedom",
+      "self-education"
+    ],
+    "q1881": [
+      "freedom",
+      "self-education"
+    ],
+    "q1883": [
+      "self-education",
+      "freedom",
+      "social skills"
+    ],
+    "q1884": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q1886": [
+      "self-education",
+      "social skills"
+    ],
+    "q1887": [
+      "self-education",
+      "social skills"
+    ],
+    "q1891": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1894": [
+      "inequality",
+      "compliance",
+      "self-education"
+    ],
+    "q1895": [
+      "compliance",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1896": [
+      "freedom",
+      "self-education"
+    ],
+    "q1898": [
+      "freedom",
+      "self-education",
+      "health"
+    ],
+    "q1899": [
+      "parenting",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1901": [
+      "parenting",
+      "psychological control",
+      "fear"
+    ],
+    "q1903": [
+      "school",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1905": [
+      "school",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1906": [
+      "school",
+      "institutional waste",
+      "compliance"
+    ],
+    "q1908": [
+      "self-education",
+      "compliance"
+    ],
+    "q1910": [
+      "inequality",
+      "stress",
+      "mental health"
+    ],
+    "q1913": [
+      "self-education",
+      "freedom",
+      "alternatives"
+    ],
+    "q1914": [
+      "self-education",
+      "freedom",
+      "alternatives"
+    ],
+    "q1915": [
+      "freedom",
+      "stress",
+      "family life"
+    ],
+    "q1917": [
+      "self-education",
+      "institutional waste",
+      "freedom"
+    ],
+    "q1919": [
+      "community",
+      "freedom",
+      "self-education"
+    ],
+    "q1920": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q1921": [
+      "inequality",
+      "freedom",
+      "self-education"
+    ],
+    "q1922": [
+      "childhood",
+      "compliance",
+      "institutional waste"
+    ],
+    "q1923": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1924": [
+      "self-education",
+      "freedom"
+    ],
+    "q1927": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1928": [
+      "childhood",
+      "self-education"
+    ],
+    "q1931": [
+      "childhood",
+      "self-education"
+    ],
+    "q1932": [
+      "compliance",
+      "forced schooling"
+    ],
+    "q1933": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q1935": [
+      "self-education",
+      "freedom"
+    ],
+    "q1937": [
+      "test culture",
+      "inequality"
+    ],
+    "q1938": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1941": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q1943": [
+      "self-education",
+      "freedom"
+    ],
+    "q1944": [
+      "institutional waste",
+      "oppression"
+    ],
+    "q1949": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1950": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q1951": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1953": [
+      "freedom",
+      "self-education"
+    ],
+    "q1956": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1964": [
+      "struggle",
+      "self-liberation",
+      "awareness"
+    ],
+    "q1974": [
+      "self-esteem",
+      "internalization"
+    ],
+    "q1975": [
+      "class",
+      "self-esteem"
+    ],
+    "q1977": [
+      "compliance",
+      "boredom",
+      "test culture"
+    ],
+    "q1979": [
+      "compliance",
+      "inequality",
+      "institutional waste"
+    ],
+    "q1980": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q1981": [
+      "compliance",
+      "critical thinking",
+      "institutional waste"
+    ],
+    "q1986": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q1988": [
+      "compliance",
+      "freedom",
+      "institutional waste"
+    ],
+    "q1989": [
+      "freedom",
+      "inequality",
+      "self-education"
+    ],
+    "q1990": [
+      "freedom",
+      "self-education",
+      "transformation"
+    ],
+    "q1994": [
+      "inequality",
+      "self-education"
+    ],
+    "q1996": [
+      "oppression",
+      "self-awareness"
+    ],
+    "q1997": [
+      "self-education",
+      "inequality"
+    ],
+    "q2000": [
+      "silence",
+      "limit-situations",
+      "compliance"
+    ],
+    "q2001": [
+      "self-education",
+      "awareness",
+      "liberation"
+    ],
+    "q2002": [
+      "surveillance",
+      "objectification",
+      "critical thinking"
+    ],
+    "q2003": [
+      "existence",
+      "critical thinking",
+      "action"
+    ],
+    "q2004": [
+      "inequality",
+      "oppression",
+      "cultural loss"
+    ],
+    "q2005": [
+      "inequality",
+      "myth of freedom",
+      "work"
+    ],
+    "q2006": [
+      "education",
+      "inequality",
+      "myth of equality"
+    ],
+    "q2007": [
+      "oppression",
+      "critical thinking",
+      "self-education"
+    ],
+    "q2010": [
+      "oppression",
+      "control",
+      "manipulation"
+    ],
+    "q2012": [
+      "class conflict",
+      "oppression",
+      "unity"
+    ],
+    "q2015": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2019": [
+      "cultural invasion",
+      "inequality"
+    ],
+    "q2020": [
+      "cultural invasion",
+      "inequality"
+    ],
+    "q2021": [
+      "cultural invasion",
+      "inequality"
+    ],
+    "q2024": [
+      "compliance",
+      "freedom",
+      "institutional waste"
+    ],
+    "q2025": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2027": [
+      "freedom",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2030": [
+      "stress",
+      "health",
+      "institutional waste"
+    ],
+    "q2033": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2035": [
+      "freedom",
+      "self-education"
+    ],
+    "q2037": [
+      "inequality",
+      "forced schooling",
+      "disinheritance"
+    ],
+    "q2038": [
+      "pathology",
+      "system",
+      "forced schooling"
+    ],
+    "q2039": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2040": [
+      "compliance",
+      "programming",
+      "forced schooling"
+    ],
+    "q2041": [
+      "control",
+      "punishment",
+      "compliance"
+    ],
+    "q2048": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2049": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2050": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2051": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2055": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2059": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2060": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2061": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2062": [
+      "freedom",
+      "self-education"
+    ],
+    "q2065": [
+      "psychological violence",
+      "humiliation"
+    ],
+    "q2071": [
+      "self-education",
+      "freedom"
+    ],
+    "q2072": [
+      "freedom",
+      "societal norms"
+    ],
+    "q2074": [
+      "surveillance",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2076": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2077": [
+      "work",
+      "class",
+      "institutional waste"
+    ],
+    "q2085": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2087": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2089": [
+      "freedom",
+      "self-education"
+    ],
+    "q2092": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2093": [
+      "self-education",
+      "freedom",
+      "compliance"
+    ],
+    "q2094": [
+      "self-education",
+      "freedom",
+      "class"
+    ],
+    "q2095": [
+      "self-education",
+      "freedom"
+    ],
+    "q2097": [
+      "childhood",
+      "self-education"
+    ],
+    "q2098": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2099": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2101": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2104": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2107": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2108": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2111": [
+      "boredom",
+      "self-education"
+    ],
+    "q2113": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2117": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2118": [
+      "childhood",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2119": [
+      "self-education",
+      "freedom"
+    ],
+    "q2120": [
+      "test culture",
+      "compliance"
+    ],
+    "q2122": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2125": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2128": [
+      "freedom",
+      "self-education",
+      "inequality"
+    ],
+    "q2129": [
+      "test culture",
+      "compliance"
+    ],
+    "q2130": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2133": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2134": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2135": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2137": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2140": [
+      "inequality",
+      "self-education"
+    ],
+    "q2142": [
+      "compliance",
+      "self-education"
+    ],
+    "q2143": [
+      "freedom",
+      "self-education"
+    ],
+    "q2144": [
+      "test culture",
+      "compliance"
+    ],
+    "q2147": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2149": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2152": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2154": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2156": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2157": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2159": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2160": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q2161": [
+      "freedom",
+      "self-education"
+    ],
+    "q2162": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2166": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2167": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2168": [
+      "test culture",
+      "boredom"
+    ],
+    "q2170": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2171": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2173": [
+      "institutional waste",
+      "surveillance"
+    ],
+    "q2174": [
+      "freedom",
+      "self-education"
+    ],
+    "q2176": [
+      "freedom",
+      "self-education"
+    ],
+    "q2177": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2178": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2179": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2180": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q2181": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q2182": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q2183": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2184": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2185": [
+      "institutional waste",
+      "test culture",
+      "boredom"
+    ],
+    "q2189": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q2190": [
+      "dehumanization",
+      "institutional waste"
+    ],
+    "q2191": [
+      "parental authority",
+      "state control"
+    ],
+    "q2193": [
+      "state control",
+      "family",
+      "childhood"
+    ],
+    "q2194": [
+      "compulsory schooling",
+      "reform",
+      "control"
+    ],
+    "q2195": [
+      "compliance",
+      "control",
+      "education"
+    ],
+    "q2196": [
+      "resistance",
+      "family",
+      "self-education"
+    ],
+    "q2197": [
+      "utopia",
+      "philosophy",
+      "control"
+    ],
+    "q2199": [
+      "parental authority",
+      "compulsory schooling"
+    ],
+    "q2201": [
+      "institutional waste",
+      "critique of schooling"
+    ],
+    "q2203": [
+      "institutional waste",
+      "control"
+    ],
+    "q2204": [
+      "inequality",
+      "control"
+    ],
+    "q2206": [
+      "freedom",
+      "self-education"
+    ],
+    "q2207": [
+      "control",
+      "institutional waste"
+    ],
+    "q2209": [
+      "compliance",
+      "test culture"
+    ],
+    "q2210": [
+      "compliance",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2211": [
+      "institutional waste",
+      "inequality",
+      "compliance"
+    ],
+    "q2212": [
+      "self-education",
+      "inequality",
+      "freedom"
+    ],
+    "q2214": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2215": [
+      "institutional waste",
+      "class",
+      "inequality"
+    ],
+    "q2216": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2227": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q2228": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2229": [
+      "compliance",
+      "self-education",
+      "fear"
+    ],
+    "q2230": [
+      "surveillance",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2231": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2235": [
+      "self-education",
+      "freedom"
+    ],
+    "q2245": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2248": [
+      "work",
+      "institutional waste"
+    ],
+    "q2250": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2252": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2253": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2256": [
+      "institutional waste",
+      "failure"
+    ],
+    "q2257": [
+      "failure",
+      "institutional waste"
+    ],
+    "q2258": [
+      "failure",
+      "institutional waste"
+    ],
+    "q2259": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2260": [
+      "failure",
+      "institutional waste"
+    ],
+    "q2262": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2263": [
+      "inequality",
+      "class",
+      "institutional waste"
+    ],
+    "q2265": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2267": [
+      "compliance",
+      "self-education"
+    ],
+    "q2268": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2270": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q2271": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2272": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2273": [
+      "inequality",
+      "work",
+      "institutional waste"
+    ],
+    "q2274": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q2277": [
+      "work",
+      "institutional waste"
+    ],
+    "q2278": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2279": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2280": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2282": [
+      "self-education",
+      "family"
+    ],
+    "q2284": [
+      "class",
+      "self-education"
+    ],
+    "q2285": [
+      "compliance",
+      "self-education",
+      "institutional waste"
+    ],
+    "q2286": [
+      "compliance",
+      "boredom",
+      "institutional waste"
+    ],
+    "q2287": [
+      "freedom",
+      "self-education"
+    ],
+    "q2288": [
+      "test culture",
+      "self-education",
+      "work"
+    ],
+    "q2289": [
+      "work",
+      "self-education"
+    ],
+    "q2290": [
+      "self-education",
+      "freedom"
+    ],
+    "q2296": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2300": [
+      "compliance",
+      "self-education",
+      "institutional waste"
+    ],
+    "q2302": [
+      "self-education",
+      "intellectual growth"
+    ],
+    "q2303": [
+      "intellectual growth",
+      "compliance"
+    ],
+    "q2305": [
+      "freedom",
+      "inequality",
+      "self-education"
+    ],
+    "q2306": [
+      "institutional waste",
+      "critique of schooling"
+    ],
+    "q2307": [
+      "self-education",
+      "work",
+      "freedom"
+    ],
+    "q2310": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2313": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2314": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2316": [
+      "labeling",
+      "test culture"
+    ],
+    "q2317": [
+      "compliance",
+      "test culture"
+    ],
+    "q2324": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2325": [
+      "forced schooling",
+      "inequality"
+    ],
+    "q2328": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2329": [
+      "class",
+      "institutional waste"
+    ],
+    "q2330": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2332": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2337": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2338": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2340": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2342": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2343": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2345": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q2346": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2350": [
+      "childhood",
+      "compliance",
+      "self-education"
+    ],
+    "q2352": [
+      "identity",
+      "institutional waste",
+      "compliance"
+    ],
+    "q2354": [
+      "socialization",
+      "institutional waste"
+    ],
+    "q2355": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2356": [
+      "compliance",
+      "self-education"
+    ],
+    "q2358": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2359": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2365": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2366": [
+      "inequality",
+      "test culture"
+    ],
+    "q2368": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2369": [
+      "compliance",
+      "test culture"
+    ],
+    "q2374": [
+      "compliance",
+      "fear",
+      "self-education"
+    ],
+    "q2376": [
+      "freedom",
+      "spirituality",
+      "institutional waste"
+    ],
+    "q2379": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2380": [
+      "institutional waste",
+      "class"
+    ],
+    "q2383": [
+      "control",
+      "compliance"
+    ],
+    "q2385": [
+      "humiliation",
+      "control"
+    ],
+    "q2386": [
+      "self-education",
+      "alienation"
+    ],
+    "q2389": [
+      "surveillance",
+      "control"
+    ],
+    "q2391": [
+      "self-education",
+      "freedom"
+    ],
+    "q2392": [
+      "self-education",
+      "compliance"
+    ],
+    "q2393": [
+      "self-education",
+      "compliance"
+    ],
+    "q2402": [
+      "freedom",
+      "self-education"
+    ],
+    "q2403": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2404": [
+      "freedom",
+      "self-education"
+    ],
+    "q2405": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2406": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2410": [
+      "labeling",
+      "self-esteem"
+    ],
+    "q2412": [
+      "childhood",
+      "self-education",
+      "stress"
+    ],
+    "q2413": [
+      "boredom",
+      "self-education"
+    ],
+    "q2416": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2419": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2421": [
+      "institutional waste",
+      "intellectual development"
+    ],
+    "q2426": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2427": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2428": [
+      "freedom",
+      "self-education"
+    ],
+    "q2429": [
+      "freedom",
+      "self-education"
+    ],
+    "q2430": [
+      "institutional waste",
+      "stress"
+    ],
+    "q2431": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2433": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2434": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2435": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2436": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2437": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2442": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2443": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2446": [
+      "inequality",
+      "work",
+      "institutional waste"
+    ],
+    "q2447": [
+      "work",
+      "class",
+      "institutional waste"
+    ],
+    "q2448": [
+      "work",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2449": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2450": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2451": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2452": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2456": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2460": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q2462": [
+      "inequality",
+      "work",
+      "institutional waste"
+    ],
+    "q2463": [
+      "compliance",
+      "class",
+      "institutional waste"
+    ],
+    "q2464": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2465": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q2466": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2467": [
+      "freedom",
+      "self-education"
+    ],
+    "q2468": [
+      "inequality",
+      "work",
+      "institutional waste"
+    ],
+    "q2469": [
+      "self-education",
+      "work",
+      "freedom"
+    ],
+    "q2472": [
+      "freedom",
+      "self-education"
+    ],
+    "q2475": [
+      "self-education",
+      "freedom"
+    ],
+    "q2479": [
+      "surveillance",
+      "control",
+      "freedom"
+    ],
+    "q2480": [
+      "self-education",
+      "childhood",
+      "independence"
+    ],
+    "q2482": [
+      "mistrust",
+      "control",
+      "student agency"
+    ],
+    "q2483": [
+      "compliance",
+      "control",
+      "protest"
+    ],
+    "q2484": [
+      "childhood",
+      "control",
+      "development"
+    ],
+    "q2486": [
+      "compliance",
+      "work",
+      "institutional waste"
+    ],
+    "q2488": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2490": [
+      "test culture",
+      "boredom",
+      "compliance"
+    ],
+    "q2491": [
+      "compliance",
+      "self-education"
+    ],
+    "q2492": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2493": [
+      "self-education",
+      "work"
+    ],
+    "q2495": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q2496": [
+      "self-education",
+      "compliance"
+    ],
+    "q2497": [
+      "self-education",
+      "freedom"
+    ],
+    "q2498": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2501": [
+      "self-education",
+      "institutional waste",
+      "freedom"
+    ],
+    "q2502": [
+      "freedom",
+      "self-education"
+    ],
+    "q2503": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2504": [
+      "freedom",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2505": [
+      "compliance",
+      "stress",
+      "institutional waste"
+    ],
+    "q2506": [
+      "compliance",
+      "boredom",
+      "institutional waste"
+    ],
+    "q2509": [
+      "self-education",
+      "freedom"
+    ],
+    "q2511": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2512": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q2513": [
+      "test culture",
+      "fear",
+      "labeling"
+    ],
+    "q2516": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2518": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2524": [
+      "provisional self-esteem",
+      "compliance"
+    ],
+    "q2525": [
+      "inequality",
+      "self-esteem"
+    ],
+    "q2529": [
+      "inequality",
+      "class",
+      "self-education"
+    ],
+    "q2530": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2531": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2534": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2536": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2539": [
+      "self-education",
+      "freedom"
+    ],
+    "q2540": [
+      "freedom",
+      "self-education"
+    ],
+    "q2541": [
+      "self-education",
+      "freedom"
+    ],
+    "q2542": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2543": [
+      "self-education",
+      "community",
+      "freedom"
+    ],
+    "q2544": [
+      "family",
+      "institutional waste"
+    ],
+    "q2545": [
+      "institutional waste",
+      "compliance",
+      "freedom"
+    ],
+    "q2546": [
+      "stress",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2547": [
+      "childhood",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2549": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2551": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2555": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2558": [
+      "compliance",
+      "test culture",
+      "institutional waste"
+    ],
+    "q2559": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2561": [
+      "values",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2563": [
+      "compliance",
+      "inequality",
+      "test culture"
+    ],
+    "q2564": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q2565": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2566": [
+      "freedom",
+      "self-education"
+    ],
+    "q2573": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2574": [
+      "childhood",
+      "freedom",
+      "self-education"
+    ],
+    "q2575": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2576": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2577": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2578": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2580": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2581": [
+      "freedom",
+      "self-education"
+    ],
+    "q2582": [
+      "test culture",
+      "prison atmosphere",
+      "relevance"
+    ],
+    "q2585": [
+      "freedom",
+      "institutional control"
+    ],
+    "q2586": [
+      "institutional waste",
+      "fear",
+      "relevance"
+    ],
+    "q2588": [
+      "compliance",
+      "test culture"
+    ],
+    "q2590": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q2591": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2593": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2595": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2598": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2599": [
+      "freedom",
+      "self-education"
+    ],
+    "q2602": [
+      "freedom",
+      "self-education"
+    ],
+    "q2604": [
+      "self-education",
+      "freedom"
+    ],
+    "q2605": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2606": [
+      "inequality",
+      "test culture",
+      "institutional waste"
+    ],
+    "q2608": [
+      "test culture",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2609": [
+      "test culture",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2610": [
+      "test culture",
+      "inequality"
+    ],
+    "q2611": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2612": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2613": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2614": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2615": [
+      "work",
+      "institutional waste"
+    ],
+    "q2618": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2620": [
+      "self-education",
+      "freedom"
+    ],
+    "q2621": [
+      "self-education",
+      "inequality"
+    ],
+    "q2622": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q2623": [
+      "freedom",
+      "self-education"
+    ],
+    "q2625": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2630": [
+      "self-education",
+      "freedom"
+    ],
+    "q2631": [
+      "compliance",
+      "test culture",
+      "boredom"
+    ],
+    "q2632": [
+      "freedom",
+      "self-education"
+    ],
+    "q2633": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2634": [
+      "childhood",
+      "institutional waste"
+    ],
+    "q2636": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q2637": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2638": [
+      "self-education",
+      "freedom"
+    ],
+    "q2639": [
+      "institutional waste",
+      "economic critique"
+    ],
+    "q2640": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2641": [
+      "compliance",
+      "family dynamics"
+    ],
+    "q2642": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2643": [
+      "self-education",
+      "freedom"
+    ],
+    "q2646": [
+      "self-education",
+      "compliance"
+    ],
+    "q2648": [
+      "self-education",
+      "freedom"
+    ],
+    "q2651": [
+      "compliance",
+      "institutional waste",
+      "boredom"
+    ],
+    "q2653": [
+      "institutional waste",
+      "boredom",
+      "freedom"
+    ],
+    "q2655": [
+      "institutional critique",
+      "indoctrination",
+      "social order"
+    ],
+    "q2656": [
+      "dumbness",
+      "education",
+      "social categorization"
+    ],
+    "q2657": [
+      "education",
+      "social categorization",
+      "myth"
+    ],
+    "q2658": [
+      "misconceptions",
+      "schooling",
+      "individuality"
+    ],
+    "q2659": [
+      "inequality",
+      "education",
+      "social structure"
+    ],
+    "q2660": [
+      "labeling",
+      "special education",
+      "inequality"
+    ],
+    "q2665": [
+      "self-education",
+      "boredom"
+    ],
+    "q2666": [
+      "inequality",
+      "class",
+      "institutional waste"
+    ],
+    "q2667": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2668": [
+      "inequality",
+      "information access"
+    ],
+    "q2671": [
+      "compliance",
+      "self-education"
+    ],
+    "q2672": [
+      "test culture",
+      "boredom"
+    ],
+    "q2675": [
+      "self-education",
+      "freedom"
+    ],
+    "q2676": [
+      "freedom",
+      "self-education"
+    ],
+    "q2678": [
+      "institutional waste",
+      "health",
+      "inequality"
+    ],
+    "q2681": [
+      "test culture",
+      "compliance"
+    ],
+    "q2682": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2685": [
+      "self-education",
+      "freedom"
+    ],
+    "q2687": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2688": [
+      "compliance",
+      "freedom",
+      "self-education"
+    ],
+    "q2689": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2690": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2694": [
+      "self-education",
+      "freedom"
+    ],
+    "q2696": [
+      "time",
+      "self-education",
+      "institutional waste"
+    ],
+    "q2697": [
+      "testing",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2698": [
+      "test culture",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2699": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2700": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2701": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q2702": [
+      "inequality",
+      "test culture",
+      "compliance"
+    ],
+    "q2704": [
+      "institutional waste",
+      "compliance",
+      "freedom"
+    ],
+    "q2706": [
+      "self-education",
+      "boredom",
+      "compliance"
+    ],
+    "q2708": [
+      "self-education",
+      "freedom"
+    ],
+    "q2711": [
+      "self-education",
+      "freedom"
+    ],
+    "q2712": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2713": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2714": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2717": [
+      "freedom",
+      "self-education"
+    ],
+    "q2719": [
+      "compliance",
+      "self-education"
+    ],
+    "q2720": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2722": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2725": [
+      "stress",
+      "test culture"
+    ],
+    "q2726": [
+      "self-education",
+      "freedom"
+    ],
+    "q2727": [
+      "self-education",
+      "freedom"
+    ],
+    "q2728": [
+      "inequality",
+      "test culture"
+    ],
+    "q2729": [
+      "self-education",
+      "freedom"
+    ],
+    "q2730": [
+      "test culture",
+      "compliance",
+      "inequality"
+    ],
+    "q2731": [
+      "inequality",
+      "institutional waste",
+      "work"
+    ],
+    "q2732": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q2733": [
+      "test culture",
+      "institutional waste",
+      "stress"
+    ],
+    "q2735": [
+      "test culture",
+      "stress",
+      "inequality"
+    ],
+    "q2742": [
+      "inequality",
+      "class",
+      "institutional waste"
+    ],
+    "q2743": [
+      "consumerism",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2745": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q2749": [
+      "institutional waste"
+    ],
+    "q2750": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2753": [
+      "compliance",
+      "test culture"
+    ],
+    "q2756": [
+      "institutional waste",
+      "class",
+      "health"
+    ],
+    "q2757": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q2758": [
+      "freedom",
+      "self-education"
+    ],
+    "q2761": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2763": [
+      "inequality",
+      "education",
+      "institutional waste"
+    ],
+    "q2764": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2766": [
+      "childhood",
+      "self-education"
+    ],
+    "q2770": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2779": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2780": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2783": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2784": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2787": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2795": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2796": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q2797": [
+      "institutional waste",
+      "health"
+    ],
+    "q2800": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2801": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2802": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2805": [
+      "inequality",
+      "school",
+      "dropout rate"
+    ],
+    "q2808": [
+      "institutional waste",
+      "teacher quality"
+    ],
+    "q2809": [
+      "inequality",
+      "dropout rate",
+      "work"
+    ],
+    "q2813": [
+      "institutional waste",
+      "funding"
+    ],
+    "q2814": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2817": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2819": [
+      "institutional waste",
+      "teacher quality"
+    ],
+    "q2823": [
+      "dropout",
+      "inequality"
+    ],
+    "q2825": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2826": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2841": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2843": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2851": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2855": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2856": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2857": [
+      "labeling",
+      "self-education"
+    ],
+    "q2858": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2860": [
+      "inequality",
+      "dropout rates"
+    ],
+    "q2861": [
+      "inequality",
+      "race",
+      "institutional waste"
+    ],
+    "q2865": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2866": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2868": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2870": [
+      "dropout rates",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2871": [
+      "inequality",
+      "institutional waste",
+      "surveillance"
+    ],
+    "q2872": [
+      "dropout rates",
+      "inequality",
+      "surveillance"
+    ],
+    "q2873": [
+      "inequality",
+      "institutional waste",
+      "childhood"
+    ],
+    "q2877": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2878": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2879": [
+      "inequality",
+      "class",
+      "education funding"
+    ],
+    "q2880": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2881": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2882": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2885": [
+      "race",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2886": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2887": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2888": [
+      "inequality",
+      "self-interest"
+    ],
+    "q2890": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2892": [
+      "test culture",
+      "compliance"
+    ],
+    "q2893": [
+      "inequality",
+      "self-education",
+      "institutional waste"
+    ],
+    "q2894": [
+      "test culture",
+      "compliance"
+    ],
+    "q2895": [
+      "institutional waste",
+      "surveillance"
+    ],
+    "q2896": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2898": [
+      "surveillance",
+      "institutional waste"
+    ],
+    "q2899": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2900": [
+      "test culture",
+      "compliance"
+    ],
+    "q2901": [
+      "test culture",
+      "compliance"
+    ],
+    "q2904": [
+      "dropout rates",
+      "failure"
+    ],
+    "q2905": [
+      "inequality",
+      "funding disparities"
+    ],
+    "q2906": [
+      "self-worth",
+      "inequality"
+    ],
+    "q2907": [
+      "resource scarcity",
+      "inequality"
+    ],
+    "q2908": [
+      "environmental health",
+      "economic decline"
+    ],
+    "q2910": [
+      "dreams",
+      "labeling",
+      "self-education"
+    ],
+    "q2911": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2912": [
+      "test culture",
+      "compliance"
+    ],
+    "q2913": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2915": [
+      "dropout rates",
+      "inequality"
+    ],
+    "q2917": [
+      "institutional waste",
+      "stress"
+    ],
+    "q2918": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2920": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2921": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2923": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2925": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2927": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2931": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2932": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2939": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2941": [
+      "education",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2943": [
+      "race",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2944": [
+      "education",
+      "inequality",
+      "institutional waste"
+    ],
+    "q2945": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2947": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2950": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2951": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2952": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2955": [
+      "inequality",
+      "local control",
+      "freedom"
+    ],
+    "q2958": [
+      "control",
+      "curriculum",
+      "inequality"
+    ],
+    "q2959": [
+      "inequality",
+      "wealth",
+      "local control"
+    ],
+    "q2960": [
+      "inequality",
+      "legal battles",
+      "education"
+    ],
+    "q2973": [
+      "inequality",
+      "institutional waste",
+      "freedom"
+    ],
+    "q2974": [
+      "work",
+      "institutional waste",
+      "inequality"
+    ],
+    "q2977": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q2978": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q2979": [
+      "inequality",
+      "dropout rates"
+    ],
+    "q2981": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2982": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q2988": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q2989": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q2997": [
+      "test culture",
+      "compliance"
+    ],
+    "q2998": [
+      "self-education",
+      "inequality"
+    ],
+    "q3003": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3010": [
+      "institutional waste",
+      "education"
+    ],
+    "q3015": [
+      "consumerism",
+      "institutional waste"
+    ],
+    "q3017": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3018": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3023": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3024": [
+      "freedom",
+      "self-education"
+    ],
+    "q3028": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3031": [
+      "boredom",
+      "self-education"
+    ],
+    "q3032": [
+      "work",
+      "self-education"
+    ],
+    "q3034": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3036": [
+      "self-education",
+      "freedom"
+    ],
+    "q3037": [
+      "institutional waste",
+      "self-education",
+      "freedom"
+    ],
+    "q3038": [
+      "work",
+      "play",
+      "institutional waste"
+    ],
+    "q3040": [
+      "self-education",
+      "freedom",
+      "inequality"
+    ],
+    "q3042": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3046": [
+      "freedom",
+      "self-education"
+    ],
+    "q3047": [
+      "inequality",
+      "freedom",
+      "self-education"
+    ],
+    "q3048": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3052": [
+      "peer relationships",
+      "barriers",
+      "compliance"
+    ],
+    "q3053": [
+      "inequality",
+      "class",
+      "institutional waste"
+    ],
+    "q3054": [
+      "inequality",
+      "class",
+      "education access"
+    ],
+    "q3055": [
+      "inequality",
+      "institutional waste",
+      "education access"
+    ],
+    "q3057": [
+      "inequality",
+      "class",
+      "institutional waste"
+    ],
+    "q3058": [
+      "freedom",
+      "self-education",
+      "education access"
+    ],
+    "q3059": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q3060": [
+      "inequality",
+      "class",
+      "education access"
+    ],
+    "q3061": [
+      "inequality",
+      "institutional waste",
+      "education access"
+    ],
+    "q3062": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q3063": [
+      "self-education",
+      "freedom",
+      "boredom"
+    ],
+    "q3066": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3067": [
+      "freedom",
+      "self-education"
+    ],
+    "q3071": [
+      "freedom",
+      "self-education"
+    ],
+    "q3073": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3075": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3076": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3077": [
+      "self-education",
+      "work"
+    ],
+    "q3079": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3080": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q3081": [
+      "self-education",
+      "freedom"
+    ],
+    "q3084": [
+      "childhood",
+      "education",
+      "dropout"
+    ],
+    "q3085": [
+      "privilege",
+      "education",
+      "social mobility"
+    ],
+    "q3086": [
+      "freedom",
+      "self-education",
+      "justice"
+    ],
+    "q3087": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3088": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3093": [
+      "freedom",
+      "self-education"
+    ],
+    "q3094": [
+      "boredom",
+      "self-education"
+    ],
+    "q3095": [
+      "self-education",
+      "freedom"
+    ],
+    "q3099": [
+      "institutional waste",
+      "control"
+    ],
+    "q3108": [
+      "institutional waste",
+      "boredom",
+      "stress"
+    ],
+    "q3110": [
+      "freedom",
+      "self-education"
+    ],
+    "q3111": [
+      "freedom",
+      "self-education"
+    ],
+    "q3113": [
+      "freedom",
+      "self-education"
+    ],
+    "q3114": [
+      "freedom",
+      "self-education"
+    ],
+    "q3117": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q3121": [
+      "freedom",
+      "self-education"
+    ],
+    "q3122": [
+      "freedom",
+      "self-education"
+    ],
+    "q3134": [
+      "freedom",
+      "self-education"
+    ],
+    "q3139": [
+      "childhood",
+      "inequality",
+      "emotional health"
+    ],
+    "q3140": [
+      "self-education",
+      "inequality"
+    ],
+    "q3141": [
+      "institutional waste",
+      "compliance",
+      "boredom"
+    ],
+    "q3142": [
+      "compliance",
+      "surveillance",
+      "institutional waste"
+    ],
+    "q3143": [
+      "stress",
+      "test culture",
+      "boredom"
+    ],
+    "q3144": [
+      "freedom",
+      "self-education",
+      "health"
+    ],
+    "q3146": [
+      "labeling",
+      "institutional waste",
+      "self-education"
+    ],
+    "q3147": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3148": [
+      "boredom",
+      "stress",
+      "institutional waste"
+    ],
+    "q3149": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3150": [
+      "inequality",
+      "self-education"
+    ],
+    "q3151": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q3153": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q3157": [
+      "institutional waste",
+      "freedom"
+    ],
+    "q3158": [
+      "compliance",
+      "institutional waste",
+      "test culture"
+    ],
+    "q3159": [
+      "compliance",
+      "institutional waste",
+      "stress"
+    ],
+    "q3161": [
+      "childhood",
+      "inequality",
+      "self-education"
+    ],
+    "q3162": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3164": [
+      "compliance",
+      "institutional waste",
+      "freedom"
+    ],
+    "q3166": [
+      "self-education",
+      "freedom"
+    ],
+    "q3167": [
+      "self-education",
+      "freedom"
+    ],
+    "q3168": [
+      "freedom",
+      "lack of guidance",
+      "structure",
+      "childhood"
+    ],
+    "q3169": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3170": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3171": [
+      "self-education",
+      "childhood"
+    ],
+    "q3172": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3173": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3174": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3176": [
+      "conflict",
+      "self-education"
+    ],
+    "q3178": [
+      "freedom",
+      "self-education"
+    ],
+    "q3179": [
+      "freedom",
+      "self-education"
+    ],
+    "q3186": [
+      "self-education",
+      "compliance"
+    ],
+    "q3190": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q3202": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q3203": [
+      "institutional waste",
+      "stress"
+    ],
+    "q3204": [
+      "freedom",
+      "self-education"
+    ],
+    "q3209": [
+      "institutional waste",
+      "failure",
+      "education"
+    ],
+    "q3210": [
+      "institutional waste",
+      "education",
+      "needs"
+    ],
+    "q3214": [
+      "compliance",
+      "self-education",
+      "needs"
+    ],
+    "q3220": [
+      "self-education",
+      "support"
+    ],
+    "q3221": [
+      "fear",
+      "self-education"
+    ],
+    "q3222": [
+      "self-education",
+      "freedom"
+    ],
+    "q3223": [
+      "self-education",
+      "test culture"
+    ],
+    "q3225": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3226": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3227": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3233": [
+      "childhood",
+      "behavior",
+      "institutional waste"
+    ],
+    "q3234": [
+      "freedom",
+      "self-education",
+      "compliance"
+    ],
+    "q3235": [
+      "identity",
+      "social dynamics",
+      "freedom"
+    ],
+    "q3237": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3246": [
+      "childhood",
+      "emotional distress"
+    ],
+    "q3247": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3250": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3251": [
+      "surveillance",
+      "institutional waste"
+    ],
+    "q3253": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3255": [
+      "inequality",
+      "institutional waste",
+      "compliance"
+    ],
+    "q3257": [
+      "freedom",
+      "self-education"
+    ],
+    "q3258": [
+      "freedom",
+      "self-education",
+      "institutional waste"
+    ],
+    "q3259": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q3261": [
+      "compliance",
+      "surveillance",
+      "institutional waste"
+    ],
+    "q3262": [
+      "freedom",
+      "institutional waste"
+    ],
+    "q3264": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3266": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q3268": [
+      "institutional waste",
+      "community"
+    ],
+    "q3274": [
+      "freedom",
+      "self-education"
+    ],
+    "q3276": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3277": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3278": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3279": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q3280": [
+      "freedom",
+      "self-education"
+    ],
+    "q3282": [
+      "labeling",
+      "self-education"
+    ],
+    "q3284": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3285": [
+      "institutional waste",
+      "self-education"
+    ],
+    "q3289": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3294": [
+      "compliance",
+      "self-education"
+    ],
+    "q3298": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3300": [
+      "labeling",
+      "compliance",
+      "classroom environment"
+    ],
+    "q3301": [
+      "institutional waste",
+      "boredom",
+      "curriculum"
+    ],
+    "q3302": [
+      "language",
+      "institutional waste"
+    ],
+    "q3303": [
+      "self-education",
+      "language"
+    ],
+    "q3304": [
+      "freedom",
+      "self-education"
+    ],
+    "q3307": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3315": [
+      "education",
+      "teacher quality",
+      "engagement"
+    ],
+    "q3316": [
+      "education",
+      "boredom",
+      "teaching methods"
+    ],
+    "q3319": [
+      "education",
+      "history",
+      "self-expression"
+    ],
+    "q3320": [
+      "history",
+      "cultural perspective",
+      "bias"
+    ],
+    "q3322": [
+      "self-education",
+      "curiosity",
+      "engagement"
+    ],
+    "q3323": [
+      "inequality",
+      "social justice",
+      "education"
+    ],
+    "q3324": [
+      "childhood",
+      "freedom",
+      "institutional waste"
+    ],
+    "q3326": [
+      "freedom",
+      "self-education"
+    ],
+    "q3329": [
+      "institutional waste",
+      "boredom"
+    ],
+    "q3330": [
+      "freedom",
+      "self-education",
+      "boredom"
+    ],
+    "q3331": [
+      "stress",
+      "self-education"
+    ],
+    "q3332": [
+      "childhood",
+      "self-education"
+    ],
+    "q3333": [
+      "childhood",
+      "self-education"
+    ],
+    "q3334": [
+      "self-education",
+      "childhood"
+    ],
+    "q3335": [
+      "childhood",
+      "work",
+      "self-education"
+    ],
+    "q3336": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3338": [
+      "childhood",
+      "self-education"
+    ],
+    "q3340": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3341": [
+      "childhood",
+      "self-education"
+    ],
+    "q3345": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3346": [
+      "compliance",
+      "self-education"
+    ],
+    "q3348": [
+      "childhood",
+      "self-education"
+    ],
+    "q3349": [
+      "self-education",
+      "test culture"
+    ],
+    "q3350": [
+      "institutional waste",
+      "test culture"
+    ],
+    "q3351": [
+      "self-education"
+    ],
+    "q3355": [
+      "compliance",
+      "self-education"
+    ],
+    "q3356": [
+      "self-education",
+      "freedom"
+    ],
+    "q3357": [
+      "self-education",
+      "freedom"
+    ],
+    "q3358": [
+      "inequality",
+      "self-education"
+    ],
+    "q3363": [
+      "self-education",
+      "freedom"
+    ],
+    "q3365": [
+      "inequality",
+      "compliance",
+      "institutional waste"
+    ],
+    "q3366": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3368": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3370": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3372": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3373": [
+      "test culture",
+      "inequality"
+    ],
+    "q3374": [
+      "inequality",
+      "stress",
+      "test culture"
+    ],
+    "q3375": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3376": [
+      "test culture",
+      "institutional waste"
+    ],
+    "q3377": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3378": [
+      "test culture",
+      "compliance"
+    ],
+    "q3380": [
+      "abuse",
+      "institutional waste"
+    ],
+    "q3383": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3384": [
+      "institutional waste",
+      "health"
+    ],
+    "q3386": [
+      "failure",
+      "institutional waste"
+    ],
+    "q3388": [
+      "compliance",
+      "teacher frustration"
+    ],
+    "q3390": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3391": [
+      "self-education",
+      "teacher frustration"
+    ],
+    "q3392": [
+      "self-education",
+      "freedom"
+    ],
+    "q3393": [
+      "freedom",
+      "self-education"
+    ],
+    "q3397": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3404": [
+      "self-education",
+      "institutional waste"
+    ],
+    "q3407": [
+      "despair",
+      "self-education"
+    ],
+    "q3412": [
+      "work",
+      "self-education"
+    ],
+    "q3415": [
+      "freedom",
+      "self-education"
+    ],
+    "q3417": [
+      "alienation",
+      "inequality",
+      "social critique"
+    ],
+    "q3418": [
+      "inequality",
+      "institutional waste",
+      "education"
+    ],
+    "q3419": [
+      "teacher's role",
+      "support",
+      "education"
+    ],
+    "q3421": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3422": [
+      "self-education",
+      "compliance"
+    ],
+    "q3425": [
+      "self-education",
+      "compliance"
+    ],
+    "q3426": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3428": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3431": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3435": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3436": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3437": [
+      "health",
+      "institutional waste"
+    ],
+    "q3438": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3442": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3443": [
+      "freedom",
+      "self-education"
+    ],
+    "q3444": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3445": [
+      "self-education",
+      "inequality"
+    ],
+    "q3447": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3450": [
+      "stress",
+      "self-education"
+    ],
+    "q3451": [
+      "test culture",
+      "inequality"
+    ],
+    "q3453": [
+      "compliance",
+      "institutional waste"
+    ],
+    "q3454": [
+      "freedom",
+      "self-education"
+    ],
+    "q3459": [
+      "freedom",
+      "self-education",
+      "identity"
+    ],
+    "q3465": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3468": [
+      "compliance",
+      "test culture",
+      "institutional waste"
+    ],
+    "q3470": [
+      "self-education",
+      "compliance"
+    ],
+    "q3471": [
+      "self-education",
+      "stress"
+    ],
+    "q3475": [
+      "work",
+      "freedom",
+      "self-education"
+    ],
+    "q3477": [
+      "inequality",
+      "school",
+      "dropout"
+    ],
+    "q3480": [
+      "compliance",
+      "self-education"
+    ],
+    "q3481": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q3482": [
+      "self-education",
+      "inequality"
+    ],
+    "q3486": [
+      "boredom",
+      "institutional waste"
+    ],
+    "q3487": [
+      "freedom",
+      "self-education"
+    ],
+    "q3489": [
+      "identity",
+      "self-education"
+    ],
+    "q3490": [
+      "compliance",
+      "fear",
+      "self-education"
+    ],
+    "q3491": [
+      "institutional waste",
+      "youth"
+    ],
+    "q3492": [
+      "freedom",
+      "self-education"
+    ],
+    "q3494": [
+      "inequality",
+      "institutional waste"
+    ],
+    "q3498": [
+      "institutional waste",
+      "youth"
+    ],
+    "q3501": [
+      "inequality",
+      "self-education",
+      "institutional waste"
+    ],
+    "q3502": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3504": [
+      "institutional waste",
+      "compliance"
+    ],
+    "q3507": [
+      "institutional waste",
+      "inequality"
+    ],
+    "q3509": [
+      "self-education",
+      "boredom"
+    ]
+  }
+}

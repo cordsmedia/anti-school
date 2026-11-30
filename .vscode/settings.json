@@ -1,0 +1,10 @@
+{
+  "files.watcherExclude": {
+    "**/videos/**": true,
+    "**/reference_videos/**": true
+  },
+  "search.exclude": {
+    "**/videos": true,
+    "**/reference_videos": true
+  }
+}
