@@ -36,6 +36,7 @@ Pull requests and issues are welcome: **better citations**, **fact-checks**, **d
 
 
 **Recommended Documentaries:**
+
 Race to Nowhere: https://amzn.to/4u16ujz
 
 The War on Kids: https://amzn.to/4trLCCi
@@ -43,6 +44,7 @@ The War on Kids: https://amzn.to/4trLCCi
 Class Dismissed: https://amzn.to/425zZFb
 
 **Recommended Books:**
+
 How Children Learn: https://amzn.to/4trIgz8
 
 Dumbing Us Down: https://amzn.to/4sHBALV
