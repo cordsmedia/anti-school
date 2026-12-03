@@ -3,7 +3,7 @@
 
 **Angle:** Great discoveries now come years later in life than they did a century ago. The years when breakthroughs used to happen are spent in classrooms, on material far from the frontier. Children who were left to chase their own interests, or who were moved through school faster, started real work sooner and produced more. If a generation spent its sixteen school years on its own questions instead, the lost research years could go to problems like cancer. That last step is the project's argument, built on the evidence and labeled as an argument.
 
-**Production note:** ~130–145 words/min. Spoken narration is ~**1,470** words, inside the 1,450–1,600 target.
+**Production note:** ~130–145 words/min. Spoken narration is ~**1,500** words, inside the 1,450–1,600 target.
 
 **Accuracy note:** Ages-of-discovery figures come from Benjamin Jones and Bruce Weinberg's peer-reviewed work. Jones explains the delay by the growing "burden of knowledge," not by schooling as such; the VO states his explanation and then makes the project's case against school's use of those years. The cancer passage is framed in the VO as a counterfactual, not a prediction. Case studies are checked against MacTutor, the Dictionary of Scientific Biography and published reporting; anything unconfirmed is listed at the end.
 
@@ -423,6 +423,16 @@ Most of that time goes to lessons chosen by someone else,
 
 studied for a test, and forgotten.
 
+**[PAUSE 0.4s]**
+
+John Taylor Gatto taught in New York City public schools for nearly thirty years.
+
+In ***Dumbing Us Down***, he wrote:
+
+> "Right now we are taking from our children all the time that they need to develop self-knowledge. That has to stop."
+
+**[PAUSE 0.5s]**
+
 **[B-ROLL: rows of identical desks, then a child's hands on a microscope]**
 
 Give a curious twelve-year-old the lab instead of a desk,
@@ -551,6 +561,10 @@ School is where we spend it.
 17. **Riley, G., & Gray, P. (2015).** Grown unschoolers' experiences with higher education and employment: Report II on a survey of 75 unschooled adults. *Other Education, 4*(2), 33–53. https://cdn3.psychologytoday.com/assets/Published%20Grown%20Unschooles%20II.pdf — 83% some higher education; 77% careers matching childhood interests; 53% self-employed/entrepreneurs; 29% STEM (50% of men).
 18. **Thiel Fellowship** — Dylan Field awarded May 2012, left Brown, co-founded Figma (Wikipedia). *Fortune* (Aug 16, 2025): fellows "have founded over 11 unicorns with a combined worth of over $100 billion." https://fortune.com/2025/08/16/gen-z-millennial-founders-college-dropout-entrepreneurs-peter-thiel-fellowship/
 
+**Critics of schooling**
+
+19. **Gatto, J. T. (1992).** *Dumbing Us Down: The Hidden Curriculum of Compulsory Schooling.* New Society Publishers. Quote taken from the project quote bank (`books/quotes/anti_school_quotes.md`, *Dumbing Us Down* section). The same passage ran in Gatto's 1990 *Christian Science Monitor* piece "Self-Knowledge, True Education": https://csmonitor.com/1990/0910/uteach.html — the passage continues "We have to invent school experiences that give a lot of that time back…" (continuation not used). Gatto taught in New York City public schools 1961–1991.
+
 ### Claim checklist
 
 | Claim in VO | Anchor |
@@ -573,6 +587,7 @@ School is where we spend it.
 | Wilson, Rao, Deming, Andraka facts | Wikipedia; Snopes; KSJ |
 | 77% / 53% / 83% grown unschoolers | Riley & Gray 2015 |
 | Thiel: 11+ unicorns | *Fortune* 2025 |
+| Gatto "taking from our children all the time…"; taught ~30 years in NYC | *Dumbing Us Down* (1992), via quote bank |
 | "Reaching the frontier at twenty instead of thirty"; cures "may be sitting in classrooms" | **Project argument, framed as such in VO** |
 
 ### Notes for ElevenLabs / delivery
