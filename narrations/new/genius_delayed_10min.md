@@ -7,6 +7,7 @@
 
 **Accuracy note:** Ages-of-discovery figures come from Benjamin Jones and Bruce Weinberg's peer-reviewed work. Jones explains the delay by the growing "burden of knowledge," not by schooling as such; the VO states his explanation and then makes the project's case against school's use of those years. The cancer passage is framed in the VO as a counterfactual, not a prediction. Case studies are checked against MacTutor, the Dictionary of Scientific Biography and published reporting; anything unconfirmed is listed at the end.
 
+im adding some test text
 ---
 
 ## VOICEOVER
