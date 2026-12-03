@@ -41,7 +41,7 @@ began to root them out.
 
 **[PAUSE 0.8s]**
 
-This video follows that tree.
+This video follows what happened to Indian learning.
 
 What India had.
 
@@ -275,7 +275,7 @@ Four years earlier, he had written that this kind of learning
 
 **[VOICE: analytical | pace 0.95]**
 
-Today, the machine Macaulay started reaches nearly everyone.
+Today, the school system Macaulay started reaches nearly every child.
 
 **[PAUSE 0.4s]**
 
@@ -321,7 +321,7 @@ still could not read that second-grade paragraph.
 
 **[PAUSE 0.6s]**
 
-And the paper at the end often buys nothing.
+And the degree at the end often leads to no job.
 
 **[PAUSE 0.4s]**
 
@@ -429,7 +429,7 @@ The philosopher Jiddu Krishnamurti,
 
 born in Andhra Pradesh,
 
-had warned about it decades earlier,
+had warned about this kind of schooling decades earlier,
 
 in ***Education and the Significance of Life***, in 1953.
 

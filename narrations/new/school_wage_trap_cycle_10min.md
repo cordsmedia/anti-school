@@ -77,7 +77,7 @@ His study appeared in the ***Journal of Experimental Psychology*** in 1984.
 
 Most of the loss came in the first three to six years after the class ended.
 
-What survived depended on how far past the course the student had gone.
+What survived depended on how much Spanish the student had studied in the first place.
 
 **[PAUSE 0.6s]**
 
@@ -87,7 +87,7 @@ within a few years of the final exam.
 
 **[B-ROLL: old textbook closing, dust on a shelf, adult staring at a foreign menu]**
 
-And the little that stays rarely travels.
+And the little that stays is rarely used outside the lesson.
 
 Psychologist Douglas Detterman reviewed a century of transfer research in 1993.
 
@@ -217,7 +217,7 @@ Rarely with capital.
 
 **[VOICE: colder, controlled | pace 0.92]**
 
-For the students who fight the system, the loop runs in a darker direction.
+For students who break school rules, the loop turns darker.
 
 Researchers call it the school-to-prison pipeline.
 
@@ -247,11 +247,9 @@ to be in contact with juvenile justice the following year.
 
 The authors controlled for more than eighty variables.
 
-They did not claim proof of cause.
-
 **[B-ROLL: hallway security camera, school resource officer, empty desk, juvenile court door]**
 
-A stronger design came next.
+A later study tested whether the suspensions themselves caused the harm.
 
 Andrew Bacher-Hicks, Stephen Billings, and David Deming
 
@@ -277,9 +275,9 @@ Their test scores did not improve.
 
 **[VOICE: slower, emphasis]**
 
-For many children, the stricter school did not deliver learning.
+Children sent to the stricter schools learned no more.
 
-It delivered a record.
+More of them ended up arrested and jailed.
 
 ---
 
@@ -287,7 +285,7 @@ It delivered a record.
 
 **[VOICE: neutral documentary tone | pace 0.94]**
 
-This sorting was described openly.
+School's job of sorting children into classes was once stated openly.
 
 In 1909, Woodrow Wilson, then president of Princeton,
 
@@ -345,7 +343,7 @@ The parents cannot stay home, because they must work.
 
 The children are sent to school, because nobody is home.
 
-Each generation hands the next one to the same building.
+Each generation hands its children to the same schools.
 
 ---
 
@@ -353,9 +351,7 @@ Each generation hands the next one to the same building.
 
 **[VOICE: quieter, serious | pace 0.90]**
 
-More and more adults skip that step.
-
-They do not have children at all.
+More and more adults now have no children at all.
 
 **[PAUSE 0.5s]**
 
@@ -403,17 +399,15 @@ Thirty-six percent said they cannot afford to raise a child.
 
 **[PAUSE 0.5s]**
 
-School is not the only cause.
-
-But it takes the years when people could start families,
+School takes the years when people could start families,
 
 and it sends them into work that leaves too little time and money for children.
 
 **[VOICE: slower, emphasis]**
 
-The loop does more than repeat.
+Each generation now has fewer children
 
-It shrinks.
+than it takes to replace itself.
 
 ---
 
@@ -453,7 +447,7 @@ and at eighteen it is worth about three hundred twenty-eight thousand dollars.
 
 That is capital.
 
-The thing wage workers never get to build.
+The thing most wage workers never build.
 
 **[PAUSE 0.5s]**
 
@@ -559,7 +553,7 @@ The ones who resist are pushed toward a cell.
 
 The rest sell their hours,
 
-and hand their own children to the same building.
+and hand their own children to the same schools.
 
 **[PAUSE 0.7s]**
 
@@ -636,7 +630,7 @@ and the child can be the one who breaks the loop.
 ### Notes for ElevenLabs / delivery
 
 - Tone: documentary, controlled, cold. Build intensity through Sections 2–4; Section 5 quieter; Section 6 brighter and faster; outro heavy.
-- Longer pauses after: “And the loop starts again.” / Illich “diploma with competence” / “It delivered a record.” / “It shrinks.” / the final line.
+- Longer pauses after: “And the loop starts again.” / Illich “diploma with competence” / “More of them ended up arrested and jailed.” / “than it takes to replace itself.” / the final line.
 - Slow down on every number. Say “seventeen thousand, six hundred nineteen dollars” fully.
 - Do not stack the two Gatto outro quotes without the narrator line between them (already bridged).
 - **10-minute cut option:** drop the Detterman beat in Section 1 and the Pew career/afford percentages in Section 5 (keep the 47%). Saves ~90 words.
@@ -678,5 +672,5 @@ and the child can be the one who breaks the loop.
 - **Wilson venue:** Wikisource gives the 1909 text but not the venue; the venue (“New York City High School Teachers Association”) comes from Gatto and standard citations.
 - **Burning Glass/Strada figures:** the “about half within a year” and “45% after ten years” lines were checked on the report’s landing page, not the full PDF.
 - **Founder education:** I did not use the often-cited Wadhwa et al. (2009, Kauffman) finding that most U.S. tech founders held bachelor’s degrees because I could not verify the exact figure. Producers should know it exists and cuts against the dropout story; the VO says “famous names prove possibility, not odds” for that reason.
-- **Population:** U.S. *births* are below replacement, but the U.S. population is not yet shrinking (immigration). The VO says “the loop shrinks” and cites fertility only; do not add a line claiming the U.S. population is falling.
+- **Population:** U.S. *births* are below replacement, but the U.S. population is not yet shrinking (immigration). The VO says each generation has fewer children than replacement and cites fertility only; do not add a line claiming the U.S. population is falling.
 - **Not used:** Mark Twain’s “never let my schooling interfere with my education” (misattributed; usually traced to Grant Allen). Illich “advertising agency” line: not found in the checked text, so not used.

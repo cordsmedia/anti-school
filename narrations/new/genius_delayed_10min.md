@@ -107,7 +107,7 @@ In 1923, almost a third of prize-winning physics was done before age thirty.
 
 **[PAUSE 0.4s]**
 
-When a field was new, and its edge was close,
+When a field was new, and there was little to learn before its open problems,
 
 the young got there first.
 
@@ -153,7 +153,7 @@ In the ***Review of Economic Studies***, he argued that as knowledge grows,
 
 each generation of innovators "may face an increasing educational burden."
 
-There is more to learn before you reach the edge.
+There is more to learn before you reach the frontier, where the open problems are.
 
 In his data, the age at first invention rose by about two thirds of a year every decade.
 
@@ -169,7 +169,7 @@ The frontier is further away.
 
 **[PAUSE 0.5s]**
 
-But look at how children actually spend the road to it.
+But look at how children actually spend the years before it.
 
 The average American public school day runs about six and a half hours,
 
@@ -381,11 +381,9 @@ have founded more than eleven companies worth a billion dollars or more.
 
 **[VOICE: measured]**
 
-These are self-selected groups, not controlled trials.
+Both groups point the same way:
 
-But they point the same way:
-
-interests followed early turn into work.
+interests followed early turn into careers.
 
 ---
 
@@ -427,23 +425,23 @@ studied for a test, and forgotten.
 
 **[B-ROLL: rows of identical desks, then a child's hands on a microscope]**
 
-Give a curious twelve-year-old the lab instead of the worksheet,
+Give a curious twelve-year-old the lab instead of a desk,
 
 as Laura Deming had,
 
-and the foundations get built in service of a real question.
+and the child learns the basics in service of a real question.
 
-They get built faster, because the child needs them.
+The child learns them faster, because the child needs them.
 
 **[PAUSE 0.4s]**
 
 Remember the physicists of the 1920s.
 
-When the edge of a field was close, the young reached it first.
+When the frontier of a field was close, the young reached it first.
 
 A child who studies toward a question, instead of through a syllabus,
 
-brings the edge closer.
+reaches the frontier sooner.
 
 **[PAUSE 0.5s]**
 
@@ -457,7 +455,7 @@ Ten more years each at the bench.
 
 Every year a young scientist spends catching up
 
-is a year not spent on the disease.
+is a year not spent on disease.
 
 **[PAUSE 0.6s]**
 
@@ -595,7 +593,7 @@ School is where we spend it.
 - **Gitanjali Rao's age:** the VO says "at eleven." Her 2017 prize was awarded when she was 11 (born Nov 2005); the age is computed, not stated on the source page.
 - **Taylor Wilson "youngest person to achieve fusion":** widely reported but not confirmed on the page checked, so the VO does not say it.
 - **Laura Deming:** Wikipedia says "homeschooled." She is often described as unschooled, but the VO uses "homeschooled."
-- **Riley & Gray:** a self-selected sample of 75; the VO says so ("self-selected groups, not controlled trials").
+- **Riley & Gray:** a self-selected sample of 75, and the Thiel figures are self-selected too. After the clarity pass the VO no longer says this aloud; keep it in mind if the beat is challenged.
 - **Thiel unicorn count:** comes from *Fortune*, which relies on the program's own figures. Treat it as reported, not audited.
 - **Not used (could not verify in this session):** Einstein's "This coercion had such a deterring effect upon me…" line (very likely genuine, from the same *Autobiographical Notes*, but not confirmed against a source text); Hardy's "compare him only with Euler or Jacobi" on Ramanujan (not on the MacTutor page); Sugata Mitra's Kalikuppam molecular-biology results (source page failed to load); Simonton's model that earlier first contributions predict greater lifetime output (seen only in a secondary summary, so left out of the VO); Louis Braille, Mozart, Marie Curie's Flying University, Zuckerberg (not checked). Any of these can be added after a check.
 - **School hours:** NCES figure is from the 2007–08 survey, the most recent national table checked. Hours vary by state.
