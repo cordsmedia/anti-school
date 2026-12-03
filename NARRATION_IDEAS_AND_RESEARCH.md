@@ -1119,11 +1119,13 @@ Ideas for anti-school mini-documentary narrations with **possible supporting res
 ---
 
 ### 68. School is ruining your child's eyes: education and myopia
-**Angle (project framing):** Genetic evidence shows that years in school *cause* nearsightedness; each extra year of education adds measurable myopia, helping explain a global epidemic. Pair with **§37** (indoor confinement), which covers mental health. Core value: physical health. **Key quote:** "we found strong evidence that more time spent in education is a causal risk factor for myopia." (Mountjoy et al., 2018). **Caution:** Only one source verified and it is from 2018; add a 2020+ study (e.g. pandemic or near-work myopia) before scripting.
+**Angle (project framing):** Genetic evidence shows that years in school *cause* nearsightedness; each extra year of education adds measurable myopia, helping explain a global epidemic. Pair with **§37** (indoor confinement), which covers mental health. Core value: physical health. **Key quote:** "we found strong evidence that more time spent in education is a causal risk factor for myopia." (Mountjoy et al., 2018). **Caution:** Wang et al. (2021) is cross-sectional and the authors say "numerous limitations warrant caution"; home confinement mixed screen time, home schooling and lost outdoor play, so say "associated with," not "caused." Causal support comes from Mountjoy (MR) and He (randomised trial). Used in `review/school_destroys_child_health_10min.md`.
 
 | Source | Link |
 |--------|------|
 | Mountjoy et al., "Education and myopia: assessing the direction of causality by mendelian randomisation," *BMJ* 361:k2022 (2018): −0.27 dioptres per year of education, ~68,000 UK Biobank participants | https://orca.cardiff.ac.uk/111260/8/bmj.k2022.full.pdf |
+| He et al., "Effect of time spent outdoors at school on the development of myopia among children in China: a randomized clinical trial," *JAMA* 314(11):1142–1148 (2015): 12 Guangzhou primary schools, grade 1; one extra 40-minute outdoor class per school day; 3-year myopia incidence 30.4% vs 39.5% (23% relative reduction) | https://doi.org/10.1001/jama.2015.10803 |
+| Wang et al., "Progression of myopia in school-aged children after COVID-19 home confinement," *JAMA Ophthalmology* 139(3):293–300 (2021): 123,535 children aged 6–13, Feicheng, China; myopia prevalence in 2020 vs highest of 2015–2019: age 6, 21.5% vs 5.7%; age 7, 26.2% vs 16.2%; age 8, 37.2% vs 27.7% | https://pmc.ncbi.nlm.nih.gov/articles/PMC7809617/ |
 
 ---
 
