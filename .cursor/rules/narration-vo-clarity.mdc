@@ -1,0 +1,20 @@
+---
+description: Clarity / anti-AI-slop pass for narration VO (plain English, agents, causation)
+globs: narrations/**/*.md
+alwaysApply: false
+---
+
+# Narration VO clarity
+
+When drafting or editing spoken narration under `narrations/`, also follow the **fix-narration-vo** skill (`.cursor/skills/fix-narration-vo/SKILL.md`).
+
+Before handing off a VO edit:
+
+1. Run `python scripts/lint_narration_vo_clarity.py <file.md>` and clear hits.
+2. No invented metaphors (`wreckage`, `shutdown`, `exam fear`, `habit of mind`…).
+3. No “This is not X / it is Y” rhetoric — state the point once.
+4. Clear **who did what**; name objects (`schoolwork`, emotions, who mistook).
+5. Keep causal order honest (often shame/scores → feel stupid → fear — do not reverse without evidence).
+6. Kids are trying; do not write hold back / freeze / blank as laziness.
+7. Narrator: prefer **feel stupid**; keep “learn to be stupid” only inside Holt quotes.
+8. Attribute critics accurately; do not invent “teachers named…”.
