@@ -5,7 +5,7 @@
 
 ---
 
-## INTRO — LEARNED STUPIDITY (0:00–1:10)
+## INTRO — LEARNED STUPIDITY (0:00–0:40)
 
 **[VOICE: slow, serious, controlled | pace 0.86]**
 
@@ -31,31 +31,19 @@ of being wrong again in front of the room.
 
 John Holt taught fifth grade for years.
 
-In his classrooms, shame and fear took most of children’s attention, energy, and intelligence.
+Shame and fear took most of the child’s attention.
 
 Only a small part reached the schoolwork.
 
-His conclusion:
+His conclusion: school teaches children to feel stupid —
 
-school teaches children to feel stupid —
+and to treat that feeling as who they are.
 
-and to treat that feeling as who they are:
-
-**I am not smart.**
-
-**I am behind.**
-
-**I am the problem.**
-
-**[PAUSE 0.7s]**
-
-This video is about how compulsory school manufactures that story —
-
-and what it does to a developing mind.
+**[PAUSE 0.6s]**
 
 ---
 
-## SECTION 1 — FEAR IS HOW THE ROOM RUNS (1:10–3:20)
+## SECTION 1 — FEAR IS HOW THE ROOM RUNS (0:40–2:25)
 
 **[VOICE: neutral documentary tone | pace 0.94]**
 
@@ -65,7 +53,7 @@ In ***How Children Fail***, Holt wrote:
 
 > "They fail because they are afraid, bored, and confused. They are afraid, above all else, of failing, of disappointing or displeasing the many anxious adults around them, whose limitless hopes and expectations for them hang over their heads like a cloud."
 
-**[PAUSE 0.8s]**
+**[PAUSE 0.7s]**
 
 **[B-ROLL: teacher at front, child staring at worksheet, red pen marks]**
 
@@ -75,33 +63,23 @@ In ***Instead of Education***, Holt wrote:
 
 > "Most of the children I knew at that school suffered, even as ten-year-olds and younger. They lived a large part of their school lives in constant anxiety, fear, and shame."
 
-**[PAUSE 0.7s]**
+**[PAUSE 0.6s]**
 
 Fear and shame were the normal condition of the room.
 
 **[VOICE: slightly sharper | pace 0.92]**
 
-Seth Godin, in ***Stop Stealing Dreams***, wrote:
+Seth Godin, in ***Stop Stealing Dreams***:
 
 **[PAUSE 0.4s]**
 
 > "The shortcut to compliance… is to induce fear, to activate the amygdala."
 
-**[PAUSE 0.6s]**
+**[PAUSE 0.5s]**
 
-In plain terms: scare the child into obedience.
-
-Do not persuade.
+School scares the child into obedience.
 
 **[B-ROLL: hallway line, silent classroom, raised hands, detention door]**
-
-A. S. Neill, in ***Summerhill***, wrote the same chain:
-
-**[PAUSE 0.4s]**
-
-> "Discipline, dogmatically imposed, and punishment create fear; and fear creates hostility."
-
-**[PAUSE 0.6s]**
 
 Peter Gray, in ***Free to Learn***, wrote that guilt and shame can hit harder than open punishment:
 
@@ -119,11 +97,11 @@ and the child cannot leave.
 
 ---
 
-## SECTION 2 — THEN THE CHILD LEARNS TO FEEL STUPID (3:20–5:40)
+## SECTION 2 — THEN THE CHILD LEARNS TO FEEL STUPID (2:25–5:30)
 
 **[VOICE: controlled, colder | pace 0.90]**
 
-Fear does not stay as a temporary spike before a quiz.
+That fear does not stay as a temporary spike before a quiz.
 
 The child gets stuck in fear of failure and self-contempt —
 
@@ -149,7 +127,7 @@ Then Dennison sits beside him for a reading lesson and watches what school has d
 
 > "His attention is so centered in himself—in his fear of failure, his resentment, his self-contempt—that quite literally he cannot see what is under his nose. The words on the paper, the words of the teachers, books, pictures, events of the past—all these belong to school, not to the world at large, and certainly not, by prior right, to himself."
 
-**[PAUSE 0.7s]**
+**[PAUSE 0.6s]**
 
 **[B-ROLL: child at desk beside adult, printed words on a page, eraser shreds]**
 
@@ -165,23 +143,13 @@ School reduced all of that to a “reading problem.”
 
 **[VOICE: emphasis | pace 0.88]**
 
-John Holt, in ***How Children Fail***, wrote:
+John Holt, in ***How Children Fail***:
 
 **[PAUSE 0.4s]**
 
 > "To a very great degree, school is a place where children learn to be stupid. A dismal thought, but hard to escape. Infants are not stupid. Children of one, two, or even three throw the whole of themselves into everything they do."
 
-**[PAUSE 0.8s]**
-
-Holt’s point: give a child a school task —
-
-whether they fear it, resist it, or are only bored by it —
-
-and they do it with only a small part of their attention, energy, and intelligence.
-
 **[PAUSE 0.6s]**
-
-And the feeling that follows is not neutral.
 
 In ***Teach Your Own***, Holt wrote:
 
@@ -189,33 +157,19 @@ In ***Teach Your Own***, Holt wrote:
 
 > "In fact, most of what happens in school makes children feel the exact opposite—stupid, incompetent, ashamed."
 
-**[PAUSE 0.5s]**
-
-Holt also wrote:
-
-> "He was struck dumb by his school-learned fear of doing it wrong, making a mistake, looking foolish or stupid."
-
 **[B-ROLL: graded paper with low score, child hiding face, blurred ability-group labels]**
 
-John Taylor Gatto named what the system produces.
-
-In ***Weapons of Mass Instruction***, he wrote:
+John Taylor Gatto, in ***Weapons of Mass Instruction***:
 
 **[PAUSE 0.4s]**
 
 > "Ordinary people send their children to school to get smart, but what modern schooling teaches is dumbness. Old-fashioned dumbness used to be simple ignorance. Now it’s been transformed into permanent mathematical categories of relative stupidity, such as 'gifted and talented,' 'mainstream,' and 'special ed.'"
 
-**[PAUSE 0.7s]**
+**[PAUSE 0.5s]**
 
-Labels that stick.
+Labels that stick —
 
-Categories the child starts to treat as facts about who they are.
-
-Paul Goodman, in ***Compulsory Mis-Education***, wrote:
-
-**[PAUSE 0.4s]**
-
-> "A child is confused. And he is also anxious, because if the information is not correctly parroted, he will fall off the school ladder and be a drop-out… At a childish level, all this adds up to brainwashing. The components are (a) a uniform world-view, (b) the absence of any viable alternative, (c) confusion about the relevance of one's own experience and feelings, and (d) a chronic anxiety, so that one clings to the one world-view as the only security."
+treated as facts about who the child is.
 
 **[VOICE: slower, hard]**
 
@@ -225,7 +179,7 @@ The child learns:
 
 ---
 
-## SECTION 3 — WHAT THE RESEARCH MEASURES (5:40–8:40)
+## SECTION 3 — WHAT THE RESEARCH MEASURES (5:30–8:00)
 
 **[VOICE: clear documentary, slightly faster | pace 0.96]**
 
@@ -237,7 +191,7 @@ They do not mean ordinary nerves before a quiz.
 
 They mean fear of failing and being judged so strong
 
-that it stops clear thinking during the test,
+that it stops clear thinking,
 
 attacks the student’s sense of worth,
 
@@ -247,93 +201,53 @@ and shows up as lower scores.
 
 **[PAUSE 0.5s]**
 
-Ray Hembree’s classic meta-analysis
+Ray Hembree’s meta-analysis
 
 in the ***Review of Educational Research*** (1988)
 
-integrated hundreds of studies on that fear of failing and being judged.
-
-**[PAUSE 0.4s]**
+integrated hundreds of studies on that fear.
 
 Hembree’s conclusion was blunt:
 
-that fear causes poor performance.
+that fear causes poor performance —
 
-It also tied to lower self-esteem,
+and ties to lower self-esteem.
 
-defensiveness,
-
-and other forms of anxiety —
-
-the child’s worth and the child’s score
-
-damaged together.
-
----
-
-Decades later,
+**[PAUSE 0.5s]**
 
 Nathaniel von der Embse and colleagues
 
-published a thirty-year meta-analytic review
+confirmed it across thirty years of studies
 
-in the ***Journal of Affective Disorders*** (2018).
+in the ***Journal of Affective Disorders*** (2018):
 
-Two hundred thirty-eight studies.
+more of that fear,
 
-**[PAUSE 0.5s]**
+lower scores on standardized tests, entrance exams, and grade-point average.
 
-Students with more of that fear of failing and being judged
+**[PAUSE 0.4s]**
 
-scored lower on standardized tests,
+Davina Robson and colleagues
 
-entrance exams,
+found the same pattern in primary-school children
 
-and grade-point average.
+in the ***Journal of School Psychology*** (2023):
 
-Students who already thought less of themselves
-
-felt more of that fear.
-
-High stakes and tests students found harder made it worse.
-
----
-
-And it starts early.
-
-Davina Robson, Stuart Johnstone, David Putwain, and Steven Howard
-
-reviewed twenty years of research on primary-school children
-
-in the ***Journal of School Psychology*** (2023).
-
-Seventy-six studies.
-
-More than fifty thousand children.
-
-**[PAUSE 0.5s]**
-
-Children with more of that fear of failing and being judged
-
-had lower academic achievement,
+lower achievement,
 
 weaker belief in themselves as learners,
 
-and lower confidence that they could do the work.
+more social anxiety and depression.
 
-They also had more social anxiety and more depression.
+**[PAUSE 0.5s]**
 
 Shame enters the same loop.
 
 Reinhard Pekrun and colleagues
 
-followed thousands of German students
-
-across five years of mathematics schooling
+followed thousands of German students across five years of mathematics
 
 in ***Child Development*** (2017).
-
-**[PAUSE 0.4s]**
 
 Anxiety, shame, boredom, and hopelessness
 
@@ -343,73 +257,35 @@ And lower achievement predicted more anxiety, shame, boredom, and hopelessness l
 
 **[B-ROLL: calendar flipping school years, same desk style, child older in similar seat]**
 
-A feedback cycle across years of schooling.
+**[PAUSE 0.5s]**
 
----
+Thomas Steare and colleagues
 
-Now look past one test
-
-to academic pressure as a whole.
-
-Thomas Steare, Carolina Gutiérrez Muñoz, Alice Sullivan, and Gemma Lewis
-
-systematically reviewed the international literature
+reviewed the international literature on academic pressure
 
 in the ***Journal of Affective Disorders*** (2023).
 
-**[PAUSE 0.4s]**
+Almost all studies found the same pattern:
 
-Across the studies they reviewed,
+higher pressure,
 
-almost all found the same pattern:
-
-when academic pressure was higher,
-
-adolescents showed more depression,
-
-more anxiety,
-
-more self-harm,
-
-and more suicidality.
-
-**[PAUSE 0.6s]**
-
-The pattern was consistent enough
-
-that the authors treated academic pressure
-
-as a serious public-health risk.
-
----
-
-Then came stronger longitudinal evidence.
-
-In ***The Lancet Child & Adolescent Health***,
-
-a UCL-linked team using the Avon cohort in England
-
-followed thousands of adolescents.
+more depression, anxiety, self-harm, and suicidality.
 
 **[PAUSE 0.5s]**
 
-Adolescents facing higher academic pressure at age fifteen
+In ***The Lancet Child & Adolescent Health***,
 
-had more depressive symptoms
+a UCL-linked Avon cohort study in England
 
-across follow-ups into the early twenties —
+followed thousands of adolescents.
 
-strongest near sixteen,
+Higher academic pressure at fifteen
 
-still present at twenty-two —
+meant more depressive symptoms into the early twenties —
 
 and higher odds of self-harm over time.
 
 **[VOICE: slower | pace 0.88]**
-
-So fear, shame, and feeling stupid
-
-name a measurable sequence.
 
 The child is threatened with judgment.
 
@@ -419,17 +295,17 @@ Belief in their own ability falls.
 
 Performance and mental health get worse.
 
-Then school lines up the next test, the next score, the next ranking —
+Then school lines up the next test —
 
 and the cycle starts again.
 
 ---
 
-## SECTION 4 — THE SYSTEM CALLS THE HARM SUCCESS (8:40–10:20)
+## SECTION 4 — THE SYSTEM CALLS THE HARM SUCCESS (8:00–9:15)
 
 **[VOICE: hard, steady | pace 0.88]**
 
-John Taylor Gatto, in ***The Underground History of American Education***, wrote:
+John Taylor Gatto, in ***The Underground History of American Education***:
 
 **[PAUSE 0.4s]**
 
@@ -439,57 +315,15 @@ John Taylor Gatto, in ***The Underground History of American Education***, wrote
 
 **[B-ROLL: bell ringing, children filing, hallway camera, report cards stacked]**
 
-Children sorted by age into year groups.
-
 Children ranked against each other.
 
 Emotional harm accepted as the price of putting children in line.
 
-**[PAUSE 0.6s]**
-
-Ivan Illich, in ***Deschooling Society***, wrote:
-
-**[PAUSE 0.4s]**
-
-> "School fuses the growth in humiliating dependence on a master with the growth in the futile sense of omnipotence that is so typical of the pupil who wants to go out and teach all nations to save themselves."
-
 **[PAUSE 0.5s]**
 
-In plain English:
+In school, failure is recorded, compared, reported, and remembered.
 
-school trains the child to need a teacher’s approval to feel valid —
-
-and at the same time teaches false confidence,
-
-as if repeating school lessons were the same as understanding the world.
-
-**[PAUSE 0.5s]**
-
-Paulo Freire, in ***Pedagogy of the Oppressed***, wrote:
-
-**[PAUSE 0.4s]**
-
-> "The oppressed, having internalized the image of the oppressor and adopted his guidelines, are fearful of freedom."
-
-**[PAUSE 0.6s]**
-
-In play, a child is not terrified of failure —
-
-because a wrong try does not become a label on who they are.
-
-In school, failure is recorded,
-
-compared,
-
-reported,
-
-and remembered.
-
-**[PAUSE 0.5s]**
-
-So of course curiosity stops.
-
-Peter Gray, in ***Free to Learn***, wrote:
+Peter Gray, in ***Free to Learn***:
 
 **[PAUSE 0.4s]**
 
@@ -501,21 +335,13 @@ A child who is afraid of looking stupid
 
 will not risk the question that would have made them smarter.
 
-That is how feeling stupid becomes a rational response
-
-to a room the child cannot leave.
-
 ---
 
-## OUTRO — THE STORY THAT STICKS (10:20–11:20)
+## OUTRO — THE STORY THAT STICKS (9:15–10:30)
 
 **[VOICE: slow, reflective | pace 0.84]**
 
 The damage does not end when the last bell rings.
-
-Fear trained for years stays.
-
-Shame trained for years stays.
 
 A child can leave the building
 
@@ -527,9 +353,7 @@ years after they leave school.
 
 **[PAUSE 0.7s]**
 
-John Holt named how that damage is made.
-
-In ***How Children Fail***:
+John Holt, in ***How Children Fail***:
 
 > "We adults destroy most of the intellectual and creative capacity of children by the things we do to them or make them do. We destroy this capacity above all by making them afraid, afraid of not doing what other people want, of not pleasing, of making mistakes, of failing, of being wrong."
 
@@ -541,19 +365,9 @@ School trained the fear.
 
 It trained the shame.
 
-Then it scored both
+Then it scored the child’s work under that pressure
 
-as if they were proof of who the child was.
-
-**[PAUSE 0.8s]**
-
-The studies followed the trail into adulthood:
-
-collapsed self-worth,
-
-lower achievement fed by shame and hopelessness,
-
-academic pressure tied to depression and self-harm years later.
+and treated the mark as proof of who the child was.
 
 **[PAUSE 1.0s]**
 
@@ -571,7 +385,6 @@ A. S. Neill, in ***Summerhill***:
 
 - Overall tone: documentary, controlled, serious. Build cold intensity; do not start angry.
 - Longer pauses after:
-  - “I am the problem.”
   - “the mark means this is who I am.”
   - the Holt “learn to be stupid” quote
   - the Godin fear/compliance quote
@@ -613,7 +426,8 @@ A. S. Neill, in ***Summerhill***:
 
 - Guo, X., Mueller, M. A. E., Armitage, J. M., et al. (incl. Sullivan, A., Lewis, G.). (2026).  
   *The association between academic pressure and adolescent depressive symptoms and self-harm: a longitudinal, prospective study in England.*  
-  The Lancet Child & Adolescent Health.  
+  The Lancet Child & Adolescent Health, 10(4), 265–272.  
+  https://doi.org/10.1016/S2352-4642(25)00342-6  
   https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(25)00342-6/fulltext
 
 - Brumariu, L. E., Waslin, S. M., Gastelle, M., Kochendorfer, L. B., & Kerns, K. A. (2023).  
@@ -626,17 +440,18 @@ A. S. Neill, in ***Summerhill***:
 
 ### Books & Primary Source Quotes
 
-- Holt, J. — *How Children Fail* (afraid/bored/confused; learn to be stupid) — quote bank **q28**, **q47**
+- Holt, J. — *How Children Fail* (afraid/bored/confused; learn to be stupid; destroy capacity by fear) — **q28**, **q47**, **q49**
 - Holt, J. — *Instead of Education* (anxiety, fear, shame climate) — **q1054**
-- Holt, J. — *Teach Your Own* (stupid/incompetent/ashamed; struck dumb) — **q66**, **q865**
+- Holt, J. — *Teach Your Own* (stupid/incompetent/ashamed) — **q66**
 - Godin, S. — *Stop Stealing Dreams* (fear as compliance shortcut) — **q6**, **q470**
-- Gray, P. — *Free to Learn* (guilt/shame; curiosity needs freedom) — **q1901**, **q1852**
-- Neill, A. S. — *Summerhill* (discipline → fear → hostility) — **q1400**
-- Dennison, G. — *The Lives of Children* (self-contempt) — **q3160**
-- Gatto, J. T. — *Weapons of Mass Instruction* / *Underground History* (dumbness; psychic violence) — **q338**, **q2656**, **q220**
-- Goodman, P. — *Compulsory Mis-Education* (childhood brainwashing) — **q444**
-- Illich, I. — *Deschooling Society* (humiliating dependence) — **q1353**
-- Freire, P. — *Pedagogy of the Oppressed* (fearful of freedom) — **q1959**
+- Gray, P. — *Free to Learn* (guilt/shame harder than rod; curiosity needs freedom) — **q1901**, **q1852** / **q206**
+- Neill, A. S. — *Summerhill* (worst of all crimes) — **q1561**
+- Dennison, G. — *The Lives of Children* (José literacy loss; growing stupider; self-contempt / cannot see) — **q3211**, **q3151**, **q3160**
+- Gatto, J. T. — *Weapons of Mass Instruction* (dumbness / labels) — **q338**
+- Gatto, J. T. — *The Underground History of American Education* (psychic violence / place) — **q220**
+- Illich, I. — *Deschooling Society* (humiliating dependence) — **q1353** *(cut from VO for length)*
+
+*(Also cut for length/duplication: Neill discipline→fear→hostility **q1400**; Goodman brainwashing; Freire fear of freedom; Holt “struck dumb” — still in quote bank if needed.)*
 
 ---
 
@@ -647,13 +462,18 @@ A. S. Neill, in ***Summerhill***:
 | Children fail from fear of failing / disappointing adults | Holt q28; Hembree 1988 (fear of negative evaluation) |
 | Daily anxiety / fear / shame climate | Holt q1054 |
 | Fear as compliance tool | Godin q6 / q470 |
-| Learn to feel stupid / ashamed | Holt q47, q66, q865; Gatto q338 |
+| Guilt/shame as harder than open punishment | Gray q1901 |
+| Learn to feel stupid / ashamed | Holt q47, q66; Gatto q338 |
+| José: literacy loss / growing stupider / self-contempt blocks attention | Dennison q3211, q3151, q3160 |
 | Test anxiety ↔ lower self-esteem / evaluation fear | Hembree 1988 |
 | Test anxiety ↔ worse performance | von der Embse et al. 2018; Hembree 1988 |
 | Primary-age TA ↔ worse self-concept / depression | Robson et al. 2023 |
 | Shame / anxiety / hopelessness ↔ later lower achievement | Pekrun et al. 2017 |
 | Academic pressure ↔ adolescent MH harm | Steare et al. 2023 (assoc.); Guo et al. 2026 (longitudinal assoc.) |
 | Psychic violence can serve system goals | Gatto q220 (critic / institutional framing) |
+| Curiosity thwarted without freedom | Gray q1852 / q206 |
+| Adults destroy capacity by making children afraid | Holt q49 |
+| Introducing fear is the worst of crimes | Neill q1561 |
 
 ---
 
