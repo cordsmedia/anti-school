@@ -425,11 +425,11 @@ studied for a test, and forgotten.
 
 **[PAUSE 0.4s]**
 
-John Taylor Gatto taught in New York City public schools for nearly thirty years.
+John Holt, a teacher who became one of school's sharpest critics,
 
-In ***Dumbing Us Down***, he wrote:
+wrote this about schools in ***Instead of Education***, in 1976:
 
-> "Right now we are taking from our children all the time that they need to develop self-knowledge. That has to stop."
+> "They take much more of children's time, and more all the time. They give children less and less time to live their own lives, pursue their own interests..."
 
 **[PAUSE 0.5s]**
 
@@ -563,7 +563,7 @@ School is where we spend it.
 
 **Critics of schooling**
 
-19. **Gatto, J. T. (1992).** *Dumbing Us Down: The Hidden Curriculum of Compulsory Schooling.* New Society Publishers. Quote taken from the project quote bank (`books/quotes/anti_school_quotes.md`, *Dumbing Us Down* section). The same passage ran in Gatto's 1990 *Christian Science Monitor* piece "Self-Knowledge, True Education": https://csmonitor.com/1990/0910/uteach.html — the passage continues "We have to invent school experiences that give a lot of that time back…" (continuation not used). Gatto taught in New York City public schools 1961–1991.
+19. **Holt, J. (1976).** *Instead of Education: Ways to Help People Do Things Better.* Dutton. Quote taken verbatim from the project quote bank (`books/quotes/anti_school_quotes.md`, *Instead of Education* section, extracted from the book text). The full sentence continues "…or perhaps find ways outside of school to make up for the failures, fears, and boredom of school" (continuation cut with an ellipsis). The passage opens "Even if it were true… that S-chools today are somewhat less cruel…", so "They" refers to schools; the VO says so in the intro line.
 
 ### Claim checklist
 
@@ -587,7 +587,7 @@ School is where we spend it.
 | Wilson, Rao, Deming, Andraka facts | Wikipedia; Snopes; KSJ |
 | 77% / 53% / 83% grown unschoolers | Riley & Gray 2015 |
 | Thiel: 11+ unicorns | *Fortune* 2025 |
-| Gatto "taking from our children all the time…"; taught ~30 years in NYC | *Dumbing Us Down* (1992), via quote bank |
+| Holt "They take much more of children's time…" | *Instead of Education* (1976), via quote bank |
 | "Reaching the frontier at twenty instead of thirty"; cures "may be sitting in classrooms" | **Project argument, framed as such in VO** |
 
 ### Notes for ElevenLabs / delivery
@@ -611,4 +611,5 @@ School is where we spend it.
 - **Riley & Gray:** a self-selected sample of 75, and the Thiel figures are self-selected too. After the clarity pass the VO no longer says this aloud; keep it in mind if the beat is challenged.
 - **Thiel unicorn count:** comes from *Fortune*, which relies on the program's own figures. Treat it as reported, not audited.
 - **Not used (could not verify in this session):** Einstein's "This coercion had such a deterring effect upon me…" line (very likely genuine, from the same *Autobiographical Notes*, but not confirmed against a source text); Hardy's "compare him only with Euler or Jacobi" on Ramanujan (not on the MacTutor page); Sugata Mitra's Kalikuppam molecular-biology results (source page failed to load); Simonton's model that earlier first contributions predict greater lifetime output (seen only in a secondary summary, so left out of the VO); Louis Braille, Mozart, Marie Curie's Flying University, Zuckerberg (not checked). Any of these can be added after a check.
+- **Holt quote:** wording checked against the quote bank's book extract only; no online copy of the passage was found in this session.
 - **School hours:** NCES figure is from the 2007–08 survey, the most recent national table checked. Hours vary by state.
