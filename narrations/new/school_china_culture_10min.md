@@ -71,7 +71,7 @@ They farmed, traded and passed on crafts inside the family and the clan.
 
 **[PAUSE 0.5s]**
 
-And Chinese scholars already knew what exam drilling did to the mind.
+And Chinese scholars already knew that exam drilling ruined talent.
 
 In the 1600s, the scholar Gu Yanwu wrote, in his ***Record of Daily Knowledge***:
 
@@ -133,7 +133,7 @@ Fei called them village sons who cannot go home.
 
 **[PAUSE 0.6s]**
 
-Then the state took the schools out of the villages entirely.
+Then the state began closing the village schools themselves.
 
 **[B-ROLL: abandoned village schoolhouse, weeds through a courtyard, faded slogans on a wall]**
 
@@ -167,7 +167,7 @@ The institute's founder, education scholar Yang Dongping, described the outcome:
 
 **[PAUSE 0.6s]**
 
-The same report measured the distance.
+The same report measured how far children now lived from school.
 
 A rural primary pupil now lived, on average, more than five kilometers from school.
 
@@ -195,7 +195,9 @@ Nutrition. Health. Learning. All worse.
 
 **[B-ROLL: rows of bunk beds, young children carrying bedding, a small child alone at a gate]**
 
-And the closures did not even raise schooling.
+The closures were supposed to improve education.
+
+For many girls, they cut it short.
 
 Sociologist Emily Hannum and her co-authors tracked villages that lost their school.
 
@@ -227,7 +229,9 @@ Then its children.
 
 **[VOICE: colder, controlled | pace 0.92]**
 
-What replaced village life was a single ladder.
+What replaced village life was one path:
+
+exam after exam, ending in a single test.
 
 **[PAUSE 0.4s]**
 
@@ -285,13 +289,11 @@ and banned for-profit tutoring in core school subjects.
 
 But the gaokao stayed.
 
-So the ladder stayed.
-
-So the race stayed.
+So the race to win it stayed.
 
 **[PAUSE 0.5s]**
 
-And families pay for every rung.
+And families pay for every step of that race.
 
 In 2024, the YuWa Population Research Institute estimated
 
@@ -307,7 +309,7 @@ among the highest ratios in the world.
 
 **[VOICE: analytical | pace 0.95]**
 
-At the top of the ladder, what is waiting?
+At the end of that race, what is waiting?
 
 **[PAUSE 0.4s]**
 
@@ -349,13 +351,13 @@ State media and the Communist Youth League answered with a lecture.
 
 Their advice was to take any work available.
 
-The system that spent twelve years telling children the gown was everything
+The system that spent twelve years telling children a degree was everything
 
-now blamed them for wearing it.
+now blamed them for wanting jobs that matched it.
 
 **[PAUSE 0.7s]**
 
-The ones who skip university fare no better.
+Students pushed into vocational high school fare no better.
 
 Economist Prashant Loyalka and colleagues studied China's vocational high schools.
 
@@ -415,7 +417,7 @@ Learning was tied to a place, to a family, and to real work.
 
 **[PAUSE 0.6s]**
 
-Even inside the modern era, Chinese reformers tried to rebuild that link.
+Even inside the modern era, Chinese reformers tried to tie learning back to real work.
 
 Tao Xingzhi rejected the classroom cut off from life.
 
@@ -481,7 +483,7 @@ The children were left with homework.
 
 **[PAUSE 0.6s]**
 
-And the degree at the end buys a seat in the next line.
+And the degree at the end buys a place in a long line for scarce jobs.
 
 **[B-ROLL: empty village lane at dusk, then a city skyline, then a single lit dorm window]**
 
@@ -489,7 +491,7 @@ In 1918, Lu Xun ended ***A Madman's Diary***,
 
 the first great story of modern Chinese literature,
 
-with four words.
+with one plea.
 
 **[PAUSE 0.8s]**
 

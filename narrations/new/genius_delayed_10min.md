@@ -107,7 +107,7 @@ In 1923, almost a third of prize-winning physics was done before age thirty.
 
 **[PAUSE 0.4s]**
 
-When a field was new, and its edge was close,
+When a field was new, and there was little to learn before its open problems,
 
 the young got there first.
 
@@ -153,7 +153,7 @@ In the ***Review of Economic Studies***, he argued that as knowledge grows,
 
 each generation of innovators "may face an increasing educational burden."
 
-There is more to learn before you reach the edge.
+There is more to learn before you reach the frontier, where the open problems are.
 
 In his data, the age at first invention rose by about two thirds of a year every decade.
 
@@ -169,7 +169,7 @@ The frontier is further away.
 
 **[PAUSE 0.5s]**
 
-But look at how children actually spend the road to it.
+But look at how children actually spend the years before it.
 
 The average American public school day runs about six and a half hours,
 
@@ -381,11 +381,9 @@ have founded more than eleven companies worth a billion dollars or more.
 
 **[VOICE: measured]**
 
-These are self-selected groups, not controlled trials.
+Both groups point the same way:
 
-But they point the same way:
-
-interests followed early turn into work.
+interests followed early turn into careers.
 
 ---
 
@@ -427,23 +425,23 @@ studied for a test, and forgotten.
 
 **[B-ROLL: rows of identical desks, then a child's hands on a microscope]**
 
-Give a curious twelve-year-old the lab instead of the worksheet,
+Give a curious twelve-year-old the lab instead of a desk,
 
 as Laura Deming had,
 
-and the foundations get built in service of a real question.
+and the child learns the basics in service of a real question.
 
-They get built faster, because the child needs them.
+The child learns them faster, because the child needs them.
 
 **[PAUSE 0.4s]**
 
 Remember the physicists of the 1920s.
 
-When the edge of a field was close, the young reached it first.
+When the frontier of a field was close, the young reached it first.
 
 A child who studies toward a question, instead of through a syllabus,
 
-brings the edge closer.
+reaches the frontier sooner.
 
 **[PAUSE 0.5s]**
 
@@ -457,7 +455,7 @@ Ten more years each at the bench.
 
 Every year a young scientist spends catching up
 
-is a year not spent on the disease.
+is a year not spent on disease.
 
 **[PAUSE 0.6s]**
 

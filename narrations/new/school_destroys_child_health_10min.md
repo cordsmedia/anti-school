@@ -273,9 +273,7 @@ The child pays in sleep.
 
 **[VOICE: quieter, serious | pace 0.92]**
 
-Lost sleep does not stay in the body.
-
-It moves into the mind.
+Lost sleep also harms the mind.
 
 **[PAUSE 0.5s]**
 
@@ -409,7 +407,7 @@ in one hundred forty-six countries
 
 found that more than eighty percent of school-going adolescents
 
-did not get it.
+did not get that hour.
 
 **[PAUSE 0.5s]**
 
@@ -425,7 +423,7 @@ and that share is falling.
 
 **[B-ROLL: rows of desks from above, a locked gym door, an empty playground at noon]**
 
-When test scores became the priority, movement was cut first.
+When test scores became the priority, schools cut the time children had to move.
 
 After No Child Left Behind,
 
@@ -445,7 +443,7 @@ In 2013, it called recess
 
 **[PAUSE 0.6s]**
 
-What happens when a school gives the movement back?
+What happens when schools give children that time back?
 
 In Svendborg, Denmark, six schools tripled physical education
 
@@ -473,9 +471,9 @@ The authors concluded:
 
 **[VOICE: slower, emphasis]**
 
-The children did not need a lecture on health.
+The children needed one thing:
 
-They needed to be let out of their chairs.
+to be let out of their chairs.
 
 ---
 
@@ -499,9 +497,7 @@ Hours in a chair take away the movement a growing body needs.
 
 Here is the project's argument.
 
-These are not four separate problems with four separate fixes.
-
-They are one schedule.
+The four harms come from one schedule.
 
 The same hours that keep a child indoors keep the child still.
 
@@ -539,9 +535,9 @@ means giving children back time that school now owns.
 
 **[FINAL LINE | flat, final, no lift]**
 
-A child's health is not a side issue in the school day.
+Every school day is paid for
 
-It is what the school day spends.
+with a child's health.
 
 ---
 
