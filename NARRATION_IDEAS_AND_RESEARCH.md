@@ -1049,6 +1049,104 @@ Ideas for anti-school mini-documentary narrations with **possible supporting res
 
 ---
 
+### 61. Summer saves lives: what happened when school stopped
+**Angle (project framing):** Teen suicides follow the school calendar. They fall in summer, they fell when schools closed in March 2020, and they rose again when classrooms reopened. Uses school closures as a **natural experiment**, which sets it apart from **§40** (US adolescent suicide). Core value: health. **Key quote:** "returning from online to in-person schooling was associated with a 12-to-18 percent increase [in] teen suicides." (Hansen, Sabia & Schaller, NBER abstract). **Caution:** Widnall et al. is a report, not a peer-reviewed paper, and girls' depression rose slightly (+3%) in it.
+
+| Source | Link |
+|--------|------|
+| Hansen, Sabia & Schaller, "In-Person Schooling and Youth Suicide," NBER w30795 (2022); *Journal of Human Resources* 59(S) (2024) | https://www.nber.org/papers/w30795 |
+| Widnall et al., *Young people's mental health during the COVID-19 pandemic*, NIHR SPHR / Univ. of Bristol (2020): girls 13–14 at risk of anxiety fell 54%→45%, boys 26%→18% during lockdown | https://www.bristol.ac.uk/news/2020/august/young-people-mental-health.html |
+
+---
+
+### 62. Drilled for death: lockdown drills and fear
+**Angle (project framing):** Children are rehearsed for their own massacre several times a year, and measured anxiety and depression in school communities rise sharply afterward. Core values: prison, health. **Key quote:** "anxiety, stress, and depression increased by 39–42% following the drills" (ElSherief et al., abstract). **Caution:** Mental health was measured from the language of social media posts, not clinical diagnosis; say "signs of anxiety and depression."
+
+| Source | Link |
+|--------|------|
+| ElSherief et al., "Impacts of school shooter drills on the psychological well-being of American K-12 school communities," *Humanities and Social Sciences Communications* 8:315 (2021): 54M posts, 114 schools, 33 states | https://link.springer.com/article/10.1057/s41599-021-00993-6 |
+| Everytown / Georgia Tech summary of the same study (2021) | https://everytownresearch.org/school-safety-drills/ |
+
+---
+
+### 63. The algorithm hall monitor: AI surveillance of students
+**Angle (project framing):** AI software reads millions of students' essays, chats and photos around the clock. It mostly produces false alarms, and there is no evidence it saves lives. Pair with **§19** (police in schools). Core value: prison / surveillance. **Key quote:** "There's no independent research showing it measurably lowers student suicide rates or reduces violence." (AP / Seattle Times, 2025). **Caution:** The lawsuit's claims are allegations; later reporting (2025–26) says the district switched vendors and lost an open-records ruling. Check the case's status before scripting.
+
+| Source | Link |
+|--------|------|
+| Bryan (Seattle Times) & Lurye (AP), "Schools use AI to monitor kids, hoping to prevent violence. Our investigation found security risks," Mar 12, 2025: Gaggle covers ~6M students in ~1,500 districts; ~3,500 unredacted student documents released in error | https://www.ksat.com/tech/2025/03/12/schools-use-ai-to-monitor-kids-hoping-to-prevent-violence-our-investigation-found-security-risks/ |
+| Lawrence Journal-World, "Lawrence school district sued in federal court... Gaggle," Aug 7, 2025: 1,200+ alerts in 10 months, almost two-thirds nonissues | https://www2.ljworld.com/news/schools/2025/aug/07/lawrence-school-district-sued-in-federal-court-for-use-of-ai-powered-surveillance-system-students-claim-gaggle-results-in-illegal-searches |
+
+---
+
+### 64. Still legal to hit children: corporal punishment in schools
+**Angle (project framing):** In 2026, schools in 15 US states may still legally paddle children, an act that would be called assault if done to an adult anywhere else. Cross-link **§15** (racial discipline gap) and **§42** (bodily autonomy). Core value: prison / punishment. **Key quote:** "An NPR analysis found that 15 states allow schools to employ corporal punishment" (NPR, 2026). **Caution:** The CRDC figure was verified through NPR, not the PDF itself. Pair with *Ingraham v. Wright* (1977) for legal history.
+
+| Source | Link |
+|--------|------|
+| NPR, "15 states have laws that allow corporal punishment in schools. Here's where, and why," Aug 19, 2026 | https://www.npr.org/2026/08/19/nx-s1-5803505/school-corporal-punishment-policy-tracker |
+| US Dept. of Education Civil Rights Data Collection 2021–22 (NPR reports ~32,000 incidents, concentrated in eight Southern states) | https://civilrightsdata.ed.gov/assets/downloads/Corporal_Punishment_Part4.pdf |
+
+---
+
+### 65. More school, worse kids: the Tennessee pre-K shock
+**Angle (project framing):** In a randomized lottery study, children given an extra year of state pre-K were *worse* off by sixth grade, academically and behaviorally. A major review finds fade-out of school gains is the norm. Core values: no success value, superficial learning. **Key quotes:** "By the end of sixth grade, the state pre-K cohort fared worse than the non-pre-K group, both academically and behaviorally." (Chalkbeat, 2022); "fade-out appears to be widespread." (Bailey et al., 2020). **Caution:** One state program; advocates point to others with better results, so describe it as one rigorous study.
+
+| Source | Link |
+|--------|------|
+| Durkin, Lipsey, Farran & Wiesen, "Effects of a statewide pre-kindergarten program on children's achievement and behavior through sixth grade," *Developmental Psychology* (2022), doi 10.1037/dev0001301, N = 2,990 (via Chalkbeat) | https://chalkbeat.org/tennessee/2022/1/27/22905401/pre-k-study-effectiveness-fade-tennessee-vanderbilt |
+| Bailey, Duncan, Cunha, Foorman & Yeager, "Persistence and Fade-Out of Educational Intervention Effects," *Psychological Science in the Public Interest* 21(2) (2020) | https://www.psychologicalscience.org/publications/fade-out-of-educational-interventions.html |
+
+---
+
+### 66. A semester in 49 minutes: AI tutors expose wasted school hours
+**Angle (project framing):** In RCTs, one-to-one AI tutoring produced bigger gains in far less time than classroom teaching, which makes the seven-hour school day look like storage rather than learning. Cross-link **§36** (wasted time). Core value: wasted life. **Key quote:** "students learn significantly more in less time when using the AI tutor" (Kestin et al., 2025). **Caution:** The Harvard participants were undergraduates, not children. The World Bank result was a blog post on an evaluation not yet published, and the "two years" equivalence is the authors' conversion.
+
+| Source | Link |
+|--------|------|
+| Kestin, Miller, Klales, Milbourne & Ponti, "AI tutoring outperforms in-class active learning," *Scientific Reports* 15:17458 (2025): median gains more than double, median 49 minutes on task | https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/ |
+| De Simone et al., World Bank, "From chalkboards to chatbots," Jan 2025: six-week Nigeria pilot ~0.3 SD, "nearly two years of typical learning" | https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria |
+
+---
+
+### 67. One day less: the four-day school week experiment
+**Angle (project framing):** Hundreds of districts cut a fifth of the school week. Parents overwhelmingly prefer it and the academic difference was small, so what are the missing days actually for? Core value: wasted life. **Key quote:** "student achievement improved in 4dsw (four-day school week) districts, but the improvement was slower" (RAND, 2021). **Caution:** Weakest on evidence for the channel. RAND found 0.14–0.23 SD lower scores after eight years and calls this "some evidence of educational harm"; say so honestly. A second source (e.g. Morton, *Education Finance and Policy*) still needs checking.
+
+| Source | Link |
+|--------|------|
+| Kilburn et al., *Does Four Equal Five?*, RAND RR-A373-1 / brief RB-A373-1 (2021): 146 vs 171 days; 69% of elementary parents "definitely four days" | https://www.rand.org/pubs/research_briefs/RBA373-1.html |
+
+---
+
+### 68. School is ruining your child's eyes: education and myopia
+**Angle (project framing):** Genetic evidence shows that years in school *cause* nearsightedness; each extra year of education adds measurable myopia, helping explain a global epidemic. Pair with **§37** (indoor confinement), which covers mental health. Core value: physical health. **Key quote:** "we found strong evidence that more time spent in education is a causal risk factor for myopia." (Mountjoy et al., 2018). **Caution:** Only one source verified and it is from 2018; add a 2020+ study (e.g. pandemic or near-work myopia) before scripting.
+
+| Source | Link |
+|--------|------|
+| Mountjoy et al., "Education and myopia: assessing the direction of causality by mendelian randomisation," *BMJ* 361:k2022 (2018): −0.27 dioptres per year of education, ~68,000 UK Biobank participants | https://orca.cardiff.ac.uk/111260/8/bmj.k2022.full.pdf |
+
+---
+
+### 69. The great walkout: families quietly leaving school
+**Angle (project framing):** Post-pandemic, about 1 in 4 students is chronically absent and homeschooling has grown by half; millions of families are voting with their feet. Tell it as a **national, demographic** story to keep it distinct from **§14** and `narrations/new/school_refusal_exit_signal_8min.md`. Core values: wasted life, prison. **Key quote:** "Nationally, since the 2017-2018 school year, homeschooling has increased by 51 percent" (Reason, summarizing the Washington Post, 2023). **Caution:** Both sources are secondhand summaries; cite the AEI and Washington Post originals in the script.
+
+| Source | Link |
+|--------|------|
+| Malkus, AEI, "From Attendance Crisis to Chronic Condition" (2025/26), via Chalkbeat, Jun 30, 2026: 22.6% chronically absent in 2024–25; kindergarten 48% above 2019 | https://www.chalkbeat.org/2026/06/30/chronic-absenteeism-crisis-not-just-due-to-pandemic-study-finds/ |
+| *Washington Post* homeschooling analysis (Nov 2023), via Reason, Nov 1, 2023: homeschooling +51% since 2017–18 vs +7% private schools | https://reason.com/2023/11/01/homeschooling-has-increased-by-over-50-percent-since-2018/ |
+
+---
+
+### 70. Genius delayed: how schooling eats the most creative years
+**Angle (project framing):** Great discoveries now arrive about eight years later in life than a century ago, because ever-longer training consumes the young years when breakthroughs used to happen. Cross-link **§6** (creativity) and **§11** (credentialism). Core value: obstacle to science. **Key quote:** "Over the past century the average age at which individuals produce notable inventions and ideas has increased steadily." (NBER Digest, 2005). **Caution:** Sources are 2005–2010. Jones attributes the delay to the growing burden of knowledge, not schooling as such, so blaming school must be framed as the channel's stance. The Burden of Knowledge paper itself has not been read yet.
+
+| Source | Link |
+|--------|------|
+| Benjamin F. Jones, "Age and Great Invention," NBER w11359 (2005); *Review of Economics and Statistics* (2010): ~30% decline in lifetime innovation potential over the 20th century | https://www.nber.org/digest/dec05/great-inventions-come-later-life |
+| Jones, "The Burden of Knowledge and the 'Death of the Renaissance Man'," *Review of Economic Studies* (2009) | https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/BurdenOfKnowledge.pdf |
+
+---
+
 *Use **§42–§50** for narrations that are explicitly **argument-driven** (philosophy / named critics). Use **§51–§58** for **historical and comparative** narrations: cite **historians and primary contexts**, avoid present-day causal claims without separate empirical sources, and do not idealize past practices. Keep **factual** claims (statistics, causal effects) tethered to peer-reviewed or primary legal/statistical sources. Cross-link **§9** (compulsory attendance), **§26** (factory-model origins), **§59–§60** (unpaid child labor / extraction of output) where useful.*
 
 ---
@@ -1245,7 +1343,7 @@ Each episode = one narration. Work on **one episode at a time**.
 1. **Pick one episode or theme** — Work on a single narration at a time.
 2. **Check INTENT_AND_VALUES.md** — Align with project values and scholarly-backing requirement.
 3. **Use the links** — Verify URLs; prefer peer-reviewed and official sources; cite accurately.
-4. **Add new ideas** — Append to “Additional narration ideas” with brief research pointers and links as you find them.
+4. **Add new ideas** — This is the single central ideas document. Append new ideas here (next number after the last §) with brief research pointers and links; do not create separate idea files.
 5. **Philosophy & thinkers (§42–§50)** — Attribute normative claims to named authors; verify historians’ empirical claims independently; pair with **§9** or empirical themes when you assert harms or causation.
 6. **Historical models (§51–§58)** — Use historians and context-specific sources; avoid romanticizing traditional systems or over-unifying “Asia” or “Islam”; pair **§57** with Indigenous-led archives where possible.
 
