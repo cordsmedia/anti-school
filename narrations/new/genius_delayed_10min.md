@@ -17,7 +17,7 @@
 
 In the summer of 1665, plague reached Cambridge.
 
-The university shut its doors.
+Forcing university to shut its doors.
 
 **[PAUSE 0.6s]**
 
@@ -39,17 +39,17 @@ and began thinking about gravity.
 
 **[PAUSE 0.7s]**
 
-Decades later, he described those two plague years like this:
-
-> "I was in the prime of my age for invention & minded Mathematicks & Philosophy more then at any time since."
+Decades later, he would later described those two plague years as his prime of his age age for invention & minded Mathematics & Philosophy more then at any time since.
 
 **[PAUSE 0.8s]**
 
 **[VOICE: slightly sharper | pace 0.92]**
 
-The prime of his age for invention.
+The prime of his age for invention. with all the limited source and far from any great technology yet still creating a great and useful invention.
 
-Today, that same age is spent finishing a degree.
+Today, that same age spent in school with no specialized skill. 
+ 
+spending their time to be good at every subject. 
 
 This video asks what that costs.
 
@@ -85,7 +85,7 @@ Before 1905, about one in five Nobel-winning discoveries
 
 was made by someone under thirty.
 
-By the end of the century, that share was close to zero.
+By the end of the century, that number had dropped to nearly zero.
 
 **[B-ROLL: Nobel medal, then archival photos of young physicists, fading to grey-haired lab heads]**
 
@@ -133,7 +133,7 @@ For scientists trained as medical doctors, it is higher still.
 
 **[VOICE: slower, emphasis]**
 
-Many of the people who could cure a disease
+Many of the people who could cure a disease.
 
 do not run their own research until their forties.
 
@@ -173,11 +173,11 @@ But look at how children actually spend the years before it.
 
 The average American public school day runs about six and a half hours,
 
-for one hundred eighty days a year.
+that amount of time spent for student to be good at every subject without any specialization. or without giving a skill that would be useful after they jump into the real world.
 
-Over thirteen years, that is more than fifteen thousand hours.
+copying books to their note for the answer thats already lay there 
 
-Nearly eight years of full-time work.
+and spent Over thirteen years, that is equal to eight years of full-time work.
 
 **[B-ROLL: wall clock in a classroom, worksheets stacking up, a hand copying from a board]**
 
@@ -207,9 +207,11 @@ The authors wrote:
 
 **[PAUSE 0.5s]**
 
-They also reached those milestones earlier,
+younger generation are having clear ideas to improve where the mind is clear to start on their research and make a great discovery, without a long await or delaying their time. 
 
-and in the oldest group, piled up more citations by age fifty.
+starting early makes it easier to recognize the mistake and correct it quickly. 
+
+making them one step ahead to the frontier.
 
 **[VOICE: slower, emphasis]**
 
@@ -257,7 +259,7 @@ G. H. Hardy, the Cambridge mathematician who brought him to England, wrote:
 
 **[PAUSE 0.4s]**
 
-He had skipped much of the standard course.
+He had chase his dream and free himself from the standard course.
 
 He reached the frontier anyway,
 
@@ -421,7 +423,9 @@ From first grade to a bachelor's degree is sixteen years.
 
 Most of that time goes to lessons chosen by someone else,
 
-studied for a test, and forgotten.
+and happen to fulfil the society standard
+
+get a degree then hit by reality doing whats available that is completely different from their major and skill or interest.
 
 **[PAUSE 0.4s]**
 
@@ -449,7 +453,7 @@ Remember the physicists of the 1920s.
 
 When the frontier of a field was close, the young reached it first.
 
-A child who studies toward a question, instead of through a syllabus,
+A child who studies toward a question with pure interest in a subject, and develop their research
 
 reaches the frontier sooner.
 
