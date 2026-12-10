@@ -8,6 +8,11 @@ Does not edit files. Exit 0 if clean, 1 if findings.
 Usage:
   python scripts/lint_narration_vo_clarity.py path/to/narration.md
   python scripts/lint_narration_vo_clarity.py narrations/new/formatted/*.md
+
+When adding rules: only pattern classes that recur across scripts.
+Do not add one-off bans from a single chat/topic (no script-specific
+thesis wording or phrase lists). Abstract first; see fix-narration-vo
+skill section "When updating this skill".
 """
 from __future__ import annotations
 
@@ -131,14 +136,15 @@ RULES: list[Rule] = [
         "Unclear or non-English phrasing — use ordinary words.",
     ),
     (
-        "learn_to_be_stupid_narrator",
+        "author_metaphor_as_narrator_fact",
         re.compile(
             r"(?<!\")\b(learn to be stupid|learning to be stupid|"
             r"children learn to be stupid)\b(?!\")",
             re.IGNORECASE,
         ),
-        "Narrator must not assert 'learn to be stupid' as fact — paraphrase "
-        "as feel stupid, or keep only inside a Holt quote.",
+        "Narrator asserting an author's vivid metaphor as fact — "
+        "paraphrase in ordinary terms that match this script's framing, "
+        "or keep only inside the quote.",
     ),
     (
         "teachers_named_critique",

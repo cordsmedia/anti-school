@@ -7,7 +7,7 @@
 - **New narration skeleton:** `narrations/TEMPLATE_voiceover.md`
 - **Structural reference for timestamps and cues:** `narrations/new/formatted/school_profits_formatted.md`
 - **Format check:** Project hook in **`.cursor/hooks.json`** runs after Agent/Tab edits when the file contains `## VOICEOVER` (see Hooks output). Manual: `python scripts/check_narration_format.py <file.md>`
-- **Clarity / anti-AI-slop pass:** Skill **`fix-narration-vo`** (`.cursor/skills/fix-narration-vo/SKILL.md`). Lint: `python scripts/lint_narration_vo_clarity.py <file.md>`. Rule: `.cursor/rules/narration-vo-clarity.mdc` (globs `narrations/**/*.md`).
+- **Clarity / anti-AI-slop pass:** Skill **`fix-narration-vo`** (`.cursor/skills/fix-narration-vo/SKILL.md`). Lint: `python scripts/lint_narration_vo_clarity.py <file.md>`. Rule: `.cursor/rules/narration-vo-clarity.mdc` (globs `narrations/**/*.md`). General for any anti-school script. When updating that skill/rule/lint from a chat: abstract corrections into cross-topic concepts — never paste one video’s thesis or phrase bans into them (see skill section **“When updating this skill”**). Finished scripts: `narrations/completed_videos/`.
 
 Do not run `git commit` / `git push` unless the user asks. Work on one narration at a time under `narrations/`.
 

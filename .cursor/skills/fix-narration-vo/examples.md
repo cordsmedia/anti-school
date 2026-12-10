@@ -1,5 +1,9 @@
 # Fix narration VO — examples
 
+Illustrations of **general** rules. Do not treat any one script’s topic words as universal bans or required phrasing.
+
+When adding examples from a chat: label the **general** failure mode in the heading; use a concrete bad/good pair only as illustration. Never copy those concrete phrases into `SKILL.md` or the lint as global bans.
+
 ## Invented noun → concrete
 
 **Bad**
@@ -26,54 +30,122 @@ That is fear and shame as the normal condition of the room.
 Fear and shame were the normal condition of the room.
 ```
 
-## Academic correlation → plain verb
+## Paper voice / field jargon → plain speech
 
 **Bad**
 ```text
-Test anxiety related inversely to students’ self-esteem.
-Higher test anxiety went with lower self-esteem.
+Trait X still predicted the outcome after competence was accounted for.
+In one model, the test-score path was basically flat.
 ```
 
 **Good**
 ```text
-Students with more of that fear of failing and being judged had lower self-esteem.
+Even after they already knew how much the student could do,
+classroom behavior still predicted the mark.
+Test scores barely moved those marks —
+in one model, almost not at all.
 ```
 
-## Reversed causation
+## Institution as speaker → real actors
 
 **Bad**
 ```text
-School trains children to feel stupid.
-It does it with fear —
-fear of failing,
-fear of looking stupid…
+School talks as if the report card reads the child’s mind.
 ```
 
 **Good**
 ```text
-School scores children in public.
-Ranks them against each other.
-Shames them for being wrong.
-
-Shame teaches the child they are stupid.
-Then fear follows —
-of the next score,
-of the adults watching,
-of being wrong again in front of the room.
+Adults treat the report card as if it reads the child’s mind.
 ```
 
-## Missing agent
+## Floating referent / end of sentence forgot the start
 
 **Bad**
 ```text
-A habit school trained into them,
-then mistook for who they are.
+keeps finding the same result.
+
+What they later achieved as adults
+was predicted better by hard work on their own time
+than by the report card.
 ```
 
 **Good**
 ```text
-A habit school trained into them —
-then the child mistook that habit for who they are.
+Those studies keep finding the same result.
+
+Later adult achievement lined up more with hard work
+on their own time
+than with the report card.
+```
+
+## Reversed or circular causation
+
+**Bad**
+```text
+The system trains the wound with fear of the wound.
+```
+
+**Good**
+```text
+Name the mechanism in order:
+public mark / ranking / compulsory judgment first,
+then the belief or harm it produces,
+then fear of the next round.
+```
+
+## Off-thesis research pile
+
+**Bad**
+```text
+[core claim]
+[long stack of related-sounding studies that do not prove that claim]
+```
+
+**Good**
+```text
+Keep only studies that carry the claim on screen.
+Move or cut the rest — “also about school harm” is not enough.
+```
+
+## Weak proxy / half-measure evidence
+
+**Bad**
+```text
+User asks for evidence of claim A.
+Agent adds a soft adjacent study and calls it done.
+```
+
+**Good**
+```text
+Find sources that actually support claim A,
+or cut the beat. Do not pad.
+```
+
+## Quote needs prior context
+
+**Bad**
+```text
+Author wrote:
+> "…the exact opposite…"
+```
+
+**Good**
+```text
+Set up what the first thing was.
+Then the quote’s “opposite” has a referent.
+```
+
+## Author metaphor as narrator fact
+
+**Bad (narrator)**
+```text
+School is a place where children [author’s vivid metaphor].
+```
+
+**Good (narrator)**
+```text
+Paraphrase in ordinary language that matches this script’s framing.
+Keep the vivid line inside the quote.
 ```
 
 ## Kids “holding back”
@@ -90,27 +162,7 @@ Shame and fear took most of their attention, energy, and intelligence.
 Only a small part reached the schoolwork.
 ```
 
-## Narrator asserting “learn to be stupid”
-
-**Bad (narrator)**
-```text
-His conclusion:
-school is a place where children learn to be stupid.
-```
-
-**Good (narrator)**
-```text
-His conclusion:
-school teaches children to feel stupid —
-and to treat that feeling as who they are.
-```
-
-**OK (quote)**
-```text
-> "To a very great degree, school is a place where children learn to be stupid…"
-```
-
-## Soft outro → permanent damage + hard quote
+## Soft outro → lasting harm + hard quote
 
 **Bad**
 ```text
@@ -121,9 +173,6 @@ That is fear training sold as school.
 **Good**
 ```text
 The damage does not end when the last bell rings.
-Fear trained for years stays.
-Shame trained for years stays.
 …
-A. S. Neill, in Summerhill:
-> "To introduce fear into a child’s life is the worst of all crimes."
+One hard closing quote. Full stop.
 ```

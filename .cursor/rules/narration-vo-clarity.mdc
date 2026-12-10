@@ -6,15 +6,19 @@ alwaysApply: false
 
 # Narration VO clarity
 
-When drafting or editing spoken narration under `narrations/`, also follow the **fix-narration-vo** skill (`.cursor/skills/fix-narration-vo/SKILL.md`).
+When drafting or editing spoken narration under `narrations/`, also follow the **fix-narration-vo** skill (`.cursor/skills/fix-narration-vo/SKILL.md`). Rules are **general** for any anti-school script.
+
+When updating this rule, the skill, the lint, or examples: abstract chat corrections into concepts that apply across topics. Do **not** paste one script’s thesis, required lines, or banned phrase lists into these files (see **“When updating this skill”** in the skill).
 
 Before handing off a VO edit:
 
-1. Run `python scripts/lint_narration_vo_clarity.py <file.md>` and clear hits.
-2. No invented metaphors (`wreckage`, `shutdown`, `exam fear`, `habit of mind`…).
-3. No “This is not X / it is Y” rhetoric — state the point once.
-4. Clear **who did what**; name objects (`schoolwork`, emotions, who mistook).
-5. Keep causal order honest (often shame/scores → feel stupid → fear — do not reverse without evidence).
-6. Kids are trying; do not write hold back / freeze / blank as laziness.
-7. Narrator: prefer **feel stupid**; keep “learn to be stupid” only inside Holt quotes.
-8. Attribute critics accurately; do not invent “teachers named…”.
+1. Re-read the file from disk before patching; surgical edits only; never wipe user-locked lines.
+2. Run `python scripts/lint_narration_vo_clarity.py <file.md>` and clear hits.
+3. No invented metaphors or paper/field jargon — ordinary spoken English.
+4. No “This is not X / it is Y” rhetoric — state the point once.
+5. Clear **who did what**; name objects; repeat subjects so pronouns/verbs are never floating.
+6. Institutions are not speakers — name adults, the system, the mark, researchers.
+7. Keep causal order honest; keep the user’s stated fundamentals central; cut off-thesis research piles.
+8. Strong evidence for the claim on screen, or cut the beat — no weak proxies.
+9. Honor the user’s exact framing (do not swap near-synonyms they rejected).
+10. Kids are trying; attribute critics accurately; sync refs after VO changes.

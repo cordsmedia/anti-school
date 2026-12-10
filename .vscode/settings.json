@@ -6,5 +6,12 @@
   "search.exclude": {
     "**/videos": true,
     "**/reference_videos": true
+  },
+  "editor.wordWrap": "on",
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  },
+  "workbench.editorAssociations": {
+    "*.md": "default"
   }
 }
