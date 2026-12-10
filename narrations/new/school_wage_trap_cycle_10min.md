@@ -27,15 +27,17 @@ No savings.
 
 No trade they can sell on their own.
 
+Not having the asset they can use as a kickstart of their job or business. 
+
 **[B-ROLL: graduation caps in the air, then an empty parking lot, then a time clock]**
 
-So they do what almost everyone does.
+So instead of building they career 
 
-They sell their hours to an employer.
+They busy building somebody else career and work hours to complete employer achievements
 
 **[PAUSE 0.7s]**
 
-Years later, they have children of their own.
+Years later, the cycle continue. they have children of their own.
 
 But both parents are at work all day.
 
@@ -55,7 +57,7 @@ what school fails to give,
 
 what it takes,
 
-and what the same money could buy instead.
+and what the same time and money could give you instead
 
 ---
 
@@ -75,7 +77,7 @@ His study appeared in the ***Journal of Experimental Psychology*** in 1984.
 
 **[PAUSE 0.4s]**
 
-Most of the loss came in the first three to six years after the class ended.
+it is explained that most of the loss came in the first three to six years after the class ended.
 
 What survived depended on how much Spanish the student had studied in the first place.
 
@@ -165,17 +167,21 @@ Caplan wrote:
 
 > "Academic success is a great way to get a good job, but a poor way to learn how to do a good job."
 
+even after claimed to have a good degree equal to having a good job, many graduate still having a hard time to land a promising job.
+
 **[PAUSE 0.6s]**
 
 Sociologist Randall Collins made the same case in ***The Credential Society*** in 1979.
 
 Employers raised degree requirements far beyond what the jobs needed.
 
-The paper became a ticket to stand in line.
+the more requirements listed by the employers and the harder it gets to fill all the boxes.
+
+The chance for a good job become smaller.
 
 **[B-ROLL: stack of résumés, job posting with “bachelor’s required”, barista in a cap and gown]**
 
-And the paper often fails even at that.
+And the paper often fails even before the personal interview happen.
 
 The Burning Glass Institute and Strada tracked millions of graduates in 2024.
 
@@ -183,15 +189,17 @@ About half did not land a job that needed their degree within a year.
 
 Ten years out, forty-five percent still held jobs that did not need it.
 
+end up doing a job that is unmatched with their degree and skills even have to learn the jobdesk all over again.
+
 **[PAUSE 0.5s]**
 
-They paid for it anyway.
+The tradition continue anyway.
 
 At the end of 2025,
 
 about forty-five million Americans owed roughly one point seven trillion dollars
 
-in federal student loans.
+in federal student loans. Put them in debt.
 
 **[PAUSE 0.5s]**
 
@@ -297,9 +305,7 @@ told an audience of New York teachers:
 
 **[PAUSE 0.7s]**
 
-A very much larger class.
-
-Fitted for tasks.
+A very much larger class. All the time that spent for copying books or answering the question that the answers is probably already there can be directed to a more specialized task and skill. giving them experience and ability to use whenever it is required.
 
 **[B-ROLL: archival factory floor, then a modern warehouse, then a kitchen at 6 a.m.]**
 
