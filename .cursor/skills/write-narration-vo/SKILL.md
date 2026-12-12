@@ -41,16 +41,19 @@ If instructions conflict:
 ## Procedure
 
 1. Save-first / Pass 0: protect unsaved user edits; re-read disk; surgical edits only.
-2. Apply **script-writing** + **human-writing** to the spoken lines.
-3. Apply **fix-narration-vo** passes (agents, causation, attribution, **natural English / verb–object fit**, lint).
-4. **Hard gate before shipping any new line:**
+2. **Skeleton from the user’s thesis:** section titles, title/filename intent, and first-30s claim before drafting prose. Mechanism/cost → proof → measurement. No researcher-frame spine.
+3. Apply **script-writing** + **human-writing** to the spoken lines.
+4. Apply **fix-narration-vo** passes (thesis/spine, agents, causation, attribution, quote budget, **natural English / verb–object fit**, lint).
+5. **Spoken quotes:** before web hunting, run `python books/search_quotes.py` (see `AGENTS.md` and `books/quotes/OUTRO_QUERY_CHEATSHEET.md`). Use full bank text with id cited; no ellipsis mush; do not reuse a quote already in this VO unless the user asks. Default one strong quote per beat + narrator land line.
+6. **Hard gate before shipping any new line:**
    - Say it aloud. Verb–object fit? Collocation finished?
    - Can a listener name every “that / those / the same / that age” from nearby lines?
    - Turn/bridge lines: full sentence that states **what happens**, not a topic pointer or bare setup.
    - If the user said replace / say something else / do not rephrase: ship a **different claim**, not a synonym.
    - No hollow “something …” placeholders; no false match between a study’s population and the people you name next.
-5. Run `python scripts/lint_narration_vo_clarity.py <file.md>` when editing a full file or large span; clear hits.
-6. Spot-check that user-authored neighboring lines are still present unchanged.
+   - Off-thesis research blocks: delete, do not park.
+7. Run `python scripts/lint_narration_vo_clarity.py <file.md>` when editing a full file or large span; clear hits.
+8. Spot-check that user-authored neighboring lines are still present unchanged.
 
 ## One narration at a time
 

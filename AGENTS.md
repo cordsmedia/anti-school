@@ -21,6 +21,7 @@ VO skill Pass 0: `.cursor/skills/fix-narration-vo/SKILL.md`.
 
 ---
 
+- **Quotes (local first, spoken VO):** Before any web quote hunt, run `python books/search_quotes.py` on `books/quotes/anti_school_quotes.jsonl` (`--q`, `--author`, `--theme`, `--intent`, `--limit`, `--json`; see `--help`). Paste **full quote text only** — no ellipsis mush, no paraphrase-as-quote. Do **not** recycle a quote already in the current VO unless the user asks. If nothing fits, add a source or a manual verified row — do not invent lines. Theme query examples: `books/quotes/OUTRO_QUERY_CHEATSHEET.md`. **Default outro query:** `--intent high` plus themes such as `coercion`, `freedom`, `childhood`, `curiosity`, `institutional_waste`, `school_vs_learning` (example: `python books/search_quotes.py --intent high --theme curiosity --limit 20`).
 - **Project values and narration substance:** `INTENT_AND_VALUES.md`, `.cursor/rules/anti-school-narrations.mdc`
 - **Voiceover file shape (VO vs appendix, cues, template):** `narrations/README.md`, `.cursor/rules/narration-voiceover-format.mdc`
 - **VO rhythm (no academic paragraph dumps; stagger quotes; layer research beats):** `.cursor/rules/narration-voiceover-format.mdc` → section **“VO rhythm and research blocks”** — applies when editing **any** narration markdown, including legacy `formatted/` scripts without `## VOICEOVER`.

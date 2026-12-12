@@ -116,13 +116,26 @@ Kill narrator coinages that are not normal English or have no clear referent.
 
 ## Pass 3 — Thesis, causation, and evidence scope
 
-**Keep the user’s fundamentals central.** When they name a core claim for the script, that claim stays structural — intro, spine, research, outro, **filename/title, and section order**. Do not lead with a secondary frame (e.g. “later / delayed / postponed”) when they said the point is loss, waste, or another primary claim. Reorder and rename to match their framing.
+**Skeleton before prose.** Before drafting full VO, write the section titles from the **user’s** indictment. Title, filename, intro, spine, research, and outro must all serve that same claim. If a section is named after a researcher’s frame, a secondary metaphor, or “what the literature measures,” kill or rename it until the outline only advances the user’s point.
+
+**Keep the user’s fundamentals central.** When they name a core claim for the script, that claim stays structural — intro, spine, research, outro, **filename/title, and section order**. Do not lead with a secondary frame when they named a primary one. Reorder and rename to match their framing. A polished mini-lecture around the wrong center is a failed draft.
+
+**Open on the indictment.** The first spoken lines state the hard claim in plain verbs (what the system does to the child / the years / the mind). No atmosphere tour, no “this video asks,” no brochure warm-up, unless the user asked for that shape.
+
+**Spine order (default):**
+
+1. **Mechanism / concrete cost early** — what school does, and the life/time cost the listener can picture, before journal theater or century trends.
+2. **Proof of the mechanism** — cases, critics, or lived pattern that make *free of school → result* (or *system act → harm*) unmistakable.
+3. **Measurement that serves that claim** — studies and stats that prove the beat on screen.
+4. **Rival academic explanations are not a section** — name them only if the user wants the contrast; never let the researcher’s preferred frame become the video’s spine.
 
 **Causal order must match the mechanism.** Do not reverse cause and effect. Do not write circular lines (effect explained only by fear of the effect).
 
-**Research must serve the current claim.** Adjacent “school is bad” studies are not automatic fits. If a beat does not advance the claim on screen, cut it — even if the paper is real and harmful-sounding.
+**Research must serve the current claim.** Adjacent “school is bad” studies are not automatic fits. If a beat does not advance the claim on screen, **delete the whole block** — even if the paper is real and harmful-sounding. “Also about school harm” is not enough. Prefer cutting minutes over stacking parallel research piles.
 
-**Stats sections must land the thesis link.** A research block that only reports ages, rates, or trends — with no spoken link to the script’s mechanism (what ate those years, who locked them, what replaced inventing) — is incomplete. Make the correlation explicit. Do **not** invent a false match: an age band, population, or institution in the paper must be the same kind of thing you name in the VO (do not treat adult training ages as “children in classrooms,” or a one-year nudge as proof of a multi-year indictment).
+**No journal theater.** Do not open a research beat with venue, year, affiliation, or “their paper appeared in…”. Lead with the plain claim and the number the ear needs; name the author/venue only as needed for credibility, after the point lands.
+
+**Stats sections must land the thesis link.** A research block that only reports ages, rates, or trends — with no spoken link to the script’s mechanism — is incomplete. Make the correlation explicit. Do **not** invent a false match: an age band, population, or institution in the paper must be the same kind of thing you name in the VO.
 
 **No half-measure evidence.** If the user asks for research that supports a specific claim, find strong sources for that claim, or cut the beat. Do not pad with weak proxies. **Magnitude must match the claim** — a tiny effect is not evidence for a large structural cost.
 
@@ -130,11 +143,11 @@ Kill narrator coinages that are not normal English or have no clear referent.
 
 **Prefer patterns that generalize** over one-off outlier anecdotes unless the user wants the vignette. Cut “examples” that are not impressive enough to carry the claim.
 
-**Case beats prove the mechanism.** For named people: lead with a result the listener respects, then make **free of school / free of the classroom → that result** unmistakable. Do not open on biography logistics alone, and do not dump a genius résumé that never lands the thesis.
+**Case beats prove the mechanism.** For named people: (1) a result the listener respects, (2) free of school / free of the classroom, (3) an explicit land line that ties those years to that result. Do not open on biography logistics alone, and do not dump a résumé that never lands the thesis.
 
 **Numbers: summarize unless the count is the point.** When the user asks for a summary, give the span and the load in a few lines — do not walk the arithmetic on air. When they give the correct inputs (years, day length, homework), use those; do not silently shrink the indictment.
 
-**Do not contradict the project or the script.** Do not write lines that imply school content, ranking, or compulsory study produces the goods the project denies (e.g. that schoolwork “makes them smarter”) unless the user explicitly wants that framing. Do not insert the researcher’s rival explanation as if it were the video’s point, and do not “both-sides” a beat the user told you to cut.
+**Do not contradict the project or the script.** Do not write lines that imply school content, ranking, or compulsory study produces the goods the project denies unless the user explicitly wants that framing. Do not insert the researcher’s rival explanation as if it were the video’s point, and do not “both-sides” a beat the user told you to cut.
 
 **Author metaphors ≠ narrator facts.** Vivid phrases inside quotes stay in quotes. Narrator paraphrase uses ordinary language that matches the script’s framing.
 
@@ -144,19 +157,20 @@ Kill narrator coinages that are not normal English or have no clear referent.
 - State roles accurately once; do not repeat.
 - Paraphrases must match the source; when a claim is surprising, prefer the author’s own sentence as a quote.
 - Quotes that depend on a prior sentence need a **spoken setup** so words like “opposite,” “that,” or “this” have a referent.
+- **Quote budget:** default **one strong quote per beat**. Prefer the full line that carries the claim over a critic montage. After the quote, the narrator lands the thesis in ordinary words (do not leave the quote to do all the work, and do not dilute it with soft paraphrase).
 - Define necessary jargon once in plain words, then use the plain phrase. No journal voice in VO.
 - VO usually does not need exact study counts; say “almost all” unless the number is the point.
 - Do not insert soft caveats the user did not ask for when the beat is meant to hit.
 
 ## Pass 5 — Anti-AI rhetoric
 
-Ban the “This is not X. It is Y.” / “Not a soft… That is…” pattern. State the point once.
+Ban the “This is not X. It is Y.” / “Not a soft… That is…” pattern. State the point once. Costume / “wearing the mask of…” outros fail the same test — end on lasting harm or one hard attributed quote.
 
 Ban soft brochure opens (“Look at a child…”, “Parents are sold…”, toddler-curiosity montages) unless the user asked for that angle. Open on a hard claim.
 
 Kids are **trying**; do not imply laziness (hold back / freeze / won’t try).
 
-Outros: prefer lasting harm and one hard closing quote over name-drop montage + study bullet dump, unless the user wants another shape.
+Outros: prefer lasting harm and **one** hard closing quote over name-drop montage + study bullet dump, unless the user wants another shape.
 
 ## Pass 6 — Still obey existing project rules
 
@@ -171,11 +185,12 @@ Outros: prefer lasting harm and one hard closing quote over name-drop montage + 
 2. Every line has a clear referent and agent — no orphan “that / those / the same / that age.”
 3. Every new/edited line passes the **verb–object / natural English** gate (Pass 2), including finished collocations and full-sentence turn lines.
 4. Causal chain matches the evidence and the user’s stated mechanism; research blocks state the thesis link without false category matches.
-5. The user’s fundamental claims are still central (structure and wording, not only the outro).
-6. Quotes are attributed; surprising claims are sourced; refs match current VO.
-7. Script still sounds spoken (short lines, pauses), not a paper — and not a long hours-arithmetic dump unless asked.
-8. No user-locked lines were overwritten.
-9. Rejected lines were **replaced with a different claim**, not synonym-paraphrased.
+5. The user’s fundamental claims are still central — **title, section order, intro, and first 30s**, not only the outro. No section is built around a rival researcher frame.
+6. Spine order is mechanism/cost → proof → measurement that earns its minutes; off-thesis research blocks were deleted, not parked.
+7. Quotes are attributed, budgeted (not a montage), and followed by a narrator land line where needed; refs match current VO.
+8. Script still sounds spoken (short lines, pauses), not a paper — and not a long hours-arithmetic dump unless asked.
+9. No user-locked lines were overwritten.
+10. Rejected lines were **replaced with a different claim**, not synonym-paraphrased.
 
 ## Examples
 

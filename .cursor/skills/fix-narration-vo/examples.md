@@ -122,7 +122,85 @@ then fear of the next round.
 **Good**
 ```text
 Keep only studies that carry the claim on screen.
-Move or cut the rest — “also about school harm” is not enough.
+Delete the rest — “also about school harm” is not enough.
+```
+
+## Wrong center / researcher frame as spine
+
+**Bad**
+```text
+Title and Section 1 named after a secondary frame or the paper’s preferred explanation.
+User’s indictment only appears in the outro.
+```
+
+**Good**
+```text
+Skeleton first: every section title advances the user’s indictment.
+Researcher’s rival explanation is a side note at most — never the spine.
+```
+
+## Soft open / atmosphere before indictment
+
+**Bad**
+```text
+Look at a child in a normal classroom.
+[body language tour]
+This video is about that story…
+```
+
+**Good**
+```text
+First lines: what the system does (scores, ranks, wastes, locks).
+Plain verbs. Then evidence.
+```
+
+## Journal theater before the claim
+
+**Bad**
+```text
+Economist N of University X
+studied Y.
+Their paper appeared in Journal Z in YEAR.
+[only then the finding]
+```
+
+**Good**
+```text
+[plain finding the ear needs]
+[number]
+Name the researcher if credibility needs it — after the point lands.
+```
+
+## Measurement before mechanism
+
+**Bad**
+```text
+Section 1: century trends / meta-stats.
+Section 3: the people / pattern that prove the mechanism.
+```
+
+**Good**
+```text
+Concrete cost or mechanism early.
+Proof cases next.
+Stats that serve that claim later.
+```
+
+## Quote montage / quote does all the work
+
+**Bad**
+```text
+Author A: [fragment]
+Author B: [fragment]
+Author C: [fragment]
+The studies: [bullet dump]
+```
+
+**Good**
+```text
+One full quote that carries the beat.
+Then narrator lands the thesis in ordinary words.
+Outro: lasting harm + one hard closing quote.
 ```
 
 ## Weak proxy / half-measure evidence

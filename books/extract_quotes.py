@@ -2,7 +2,8 @@
 """
 Extract anti-school quotes from PDFs → JSONL, YouTube segment groupings, and Markdown.
 
-Requires: OPENAI_API_KEY (except --parse-only, --migrate-schema). Loaded from, in merge order:
+Requires: OPENAI_API_KEY (except --parse-only, --migrate-schema, --reclean-parsed,
+--add-surrounding). Loaded from, in merge order:
   - <project>/.env then books/.env (later file wins for duplicate keys)
   - variables already set in the shell are never overwritten
 
@@ -13,8 +14,11 @@ Modes:
   - --score-existing: LLM intent_fit + confidence for rows missing intent_fit.
   - --normalize-themes / --restore-themes: canonical theme labels, reversible (no API).
   - --import-manual FILE [--segment TITLE]: append hand-curated rows from books/manual/ (no API).
+  - --reclean-parsed: fix hyphen/soft-hyphen wrap artifacts in books/parsed/; OCR thin scans.
+  - --add-surrounding: add sentence_before / sentence_after on each JSONL row from source text.
+  - --fix-quotes: realign paraphrased rows to verbatim source spans + surrounding sentences.
 
-Optional: pip install pdfplumber (auto-installed if missing)
+Optional: pip install pdfplumber (auto-installed if missing). OCR fallback needs tesseract CLI.
 """
 
 from __future__ import annotations
@@ -28,6 +32,7 @@ import sys
 import textwrap
 import time
 from pathlib import Path
+from shutil import which as shutil_which
 from typing import Any
 
 # -----------------------------------------------------------------------------
@@ -177,6 +182,32 @@ BOOKS: dict[str, dict[str, str]] = {
             / "How-Europe-Underdeveloped-Africa-by-Recorded-Books-Inc.Rodney-Walter-z-lib.org_.txt"
         ),
     },
+    # Public-domain / open-text pack (M2): Project Gutenberg / Wikisource / IA PD scans under books/texts/.
+    "russell_education_and_the_good_life.txt": {
+        "author": "Bertrand Russell",
+        "source": "Education and the Good Life",
+        "text_path": str(TEXTS_DIR / "russell_education_and_the_good_life.txt"),
+    },
+    "whitehead_organisation_of_thought.txt": {
+        "author": "Alfred North Whitehead",
+        "source": "The Organisation of Thought (incl. The Aims of Education)",
+        "text_path": str(TEXTS_DIR / "whitehead_organisation_of_thought.txt"),
+    },
+    "tolstoy_popular_education.txt": {
+        "author": "Leo Tolstoy",
+        "source": "On Popular Education (Wiener)",
+        "text_path": str(TEXTS_DIR / "tolstoy_popular_education.txt"),
+    },
+    "tagore_education_essays.txt": {
+        "author": "Rabindranath Tagore",
+        "source": "My School; The Parrot's Training",
+        "text_path": str(TEXTS_DIR / "tagore_education_essays.txt"),
+    },
+    "rousseau_emile_books_i_ii.txt": {
+        "author": "Jean-Jacques Rousseau",
+        "source": "Emile (Books I–II)",
+        "text_path": str(TEXTS_DIR / "rousseau_emile_books_i_ii.txt"),
+    },
 }
 
 CHUNK_WORDS = 4000
@@ -208,16 +239,145 @@ def ensure_openai() -> None:
         )
 
 
+MIN_PARSED_CHARS = 100
+
+# Do not glue compound/list hyphens like "middle- and upper" or "knowledge- and skill".
+_MIDLINE_HYPHEN_KEEP_RIGHT = frozenset(
+    {
+        "and",
+        "or",
+        "the",
+        "a",
+        "an",
+        "to",
+        "of",
+        "in",
+        "on",
+        "for",
+        "with",
+        "as",
+        "by",
+        "at",
+        "from",
+        "into",
+        "than",
+        "but",
+        "nor",
+    }
+)
+
+
+def _join_midline_wrap_hyphen(match: re.Match[str]) -> str:
+    left = match.group(1)
+    right_word = match.group(2)
+    if right_word.casefold() in _MIDLINE_HYPHEN_KEEP_RIGHT:
+        return match.group(0)
+    return f"{left}{right_word}"
+
+
+def _split_glued_token(token: str) -> str:
+    """Split overlong glued tokens (e.g. functionofthechild) via wordninja when available."""
+    if len(token) < 18 or not token.isalpha():
+        return token
+    try:
+        import wordninja
+    except ImportError:
+        return token
+    parts = wordninja.split(token.casefold())
+    if len(parts) <= 1:
+        return token
+    # Preserve simple capitalization: first letter of original if it was titled.
+    if token[:1].isupper() and token[1:].islower():
+        return " ".join(parts).capitalize()
+    if token.isupper():
+        return " ".join(parts).upper()
+    return " ".join(parts)
+
+
+def clean_extracted_text(text: str) -> str:
+    """
+    Fix common pdfplumber / OCR line-break artifacts in extracted book text.
+
+    - Drop soft hyphens
+    - Rejoin words split across lines with a trailing hyphen (PDF wrap)
+    - Rejoin accidental mid-line hyphen+space breaks (e.g. "induc- tions")
+    - Split remaining overlong glued words when wordninja is installed
+    - Normalize newline runs
+    """
+    cleaned = text.replace("\u00ad", "")
+    cleaned = cleaned.replace("\r\n", "\n").replace("\r", "\n")
+    # Soft line-wrap hyphenation: "funda-\nmental" → "fundamental"
+    cleaned = re.sub(r"([A-Za-z])-\n\s*([A-Za-z])", r"\1\2", cleaned)
+    # Same break already flattened to spaces: "induc- tions" → "inductions"
+    # Keep real compounds: "middle- and upper", "knowledge- and skill"
+    cleaned = re.sub(
+        r"([A-Za-z])-\s+([A-Za-z]+)",
+        _join_midline_wrap_hyphen,
+        cleaned,
+    )
+    cleaned = re.sub(
+        r"[A-Za-z]{18,}",
+        lambda match: _split_glued_token(match.group(0)),
+        cleaned,
+    )
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+    return cleaned.strip() + ("\n" if cleaned.strip() else "")
+
+
+def ocr_pdf_with_tesseract(pdf_path: Path, *, dpi: int = 200) -> str:
+    """Rasterize PDF pages and OCR with the system tesseract CLI (image-only PDFs)."""
+    import tempfile
+
+    import fitz
+
+    if not shutil_which("tesseract"):
+        raise RuntimeError(
+            "tesseract CLI not found on PATH; install tesseract to OCR image-only PDFs"
+        )
+
+    document = fitz.open(pdf_path)
+    page_texts: list[str] = []
+    try:
+        for page_index in range(document.page_count):
+            page = document[page_index]
+            pixmap = page.get_pixmap(dpi=dpi)
+            with tempfile.NamedTemporaryFile(suffix=".png", delete=True) as tmp_png:
+                pixmap.save(tmp_png.name)
+                result = subprocess.run(
+                    ["tesseract", tmp_png.name, "stdout", "-l", "eng", "--psm", "3"],
+                    capture_output=True,
+                    check=False,
+                )
+            if result.returncode != 0:
+                err = (result.stderr or b"").decode("utf-8", errors="replace")[:400]
+                raise RuntimeError(
+                    f"tesseract failed on {pdf_path.name} page {page_index + 1}: {err}"
+                )
+            page_texts.append(result.stdout.decode("utf-8", errors="replace"))
+    finally:
+        document.close()
+    return clean_extracted_text("\n\n".join(page_texts))
+
+
 def extract_pdf_text(pdf_path: Path, out_txt: Path) -> str:
     import pdfplumber
 
     parts: list[str] = []
     with pdfplumber.open(pdf_path) as pdf:
         for page in pdf.pages:
-            t = page.extract_text() or ""
-            parts.append(t)
-    text = "\n\n".join(parts)
-    text = re.sub(r"\n{3,}", "\n\n", text)
+            # Tight x_tolerance keeps inter-word spaces (default often glues words
+            # on dense scans like Summerhill).
+            page_text = (
+                page.extract_text(x_tolerance=1, y_tolerance=3) or ""
+            )
+            parts.append(page_text)
+    text = clean_extracted_text("\n\n".join(parts))
+    if len(text.strip()) < MIN_PARSED_CHARS:
+        print(
+            f"  pdfplumber empty/thin for {pdf_path.name}; trying tesseract OCR…",
+            file=sys.stderr,
+        )
+        text = ocr_pdf_with_tesseract(pdf_path)
     out_txt.parent.mkdir(parents=True, exist_ok=True)
     out_txt.write_text(text, encoding="utf-8")
     return text
@@ -232,16 +392,468 @@ def book_source_path(name: str) -> Path:
 def load_or_parse_book(pdf_name: str) -> str:
     tp = BOOKS.get(pdf_name, {}).get("text_path")
     if tp:
-        return Path(tp).read_text(encoding="utf-8")
+        return clean_extracted_text(Path(tp).read_text(encoding="utf-8"))
     stem = Path(pdf_name).stem
     txt_path = PARSED_DIR / f"{stem}.txt"
     if txt_path.exists():
-        return txt_path.read_text(encoding="utf-8")
+        existing = txt_path.read_text(encoding="utf-8")
+        if len(existing.strip()) >= MIN_PARSED_CHARS:
+            return clean_extracted_text(existing)
+        print(
+            f"Parsed file too thin ({len(existing.strip())} chars): {txt_path.name}; re-extracting",
+            file=sys.stderr,
+        )
     pdf_path = PDF_DIR / pdf_name
     if not pdf_path.exists():
         raise FileNotFoundError(f"Missing PDF: {pdf_path}")
     print(f"Parsing PDF → {txt_path.name}", file=sys.stderr)
     return extract_pdf_text(pdf_path, txt_path)
+
+
+def reclean_parsed_texts(*, force_reparse_from_pdf: bool = True) -> dict[str, Any]:
+    """
+    Rewrite books/parsed/*.txt with hyphen/soft-hyphen cleanup.
+
+    When the PDF exists, re-extract from it (so prior bad cleans cannot stick).
+    Image-only / thin PDFs fall back to tesseract OCR inside extract_pdf_text.
+    """
+    ensure_pdfplumber()
+    PARSED_DIR.mkdir(parents=True, exist_ok=True)
+    stats: dict[str, Any] = {
+        "cleaned": 0,
+        "reparsed": 0,
+        "eol_hyphens_removed": 0,
+        "errors": [],
+    }
+    # Prefer BOOKS order, then any leftover parsed stems.
+    stems_done: set[str] = set()
+    targets: list[tuple[str, Path | None]] = []
+    for book_key, meta in BOOKS.items():
+        if meta.get("text_path"):
+            continue
+        stem = Path(book_key).stem
+        stems_done.add(stem)
+        pdf_path = PDF_DIR / book_key
+        targets.append((stem, pdf_path if pdf_path.exists() else None))
+    for leftover in sorted(PARSED_DIR.glob("*.txt")):
+        if leftover.stem in stems_done:
+            continue
+        pdf_guess = PDF_DIR / f"{leftover.stem}.pdf"
+        targets.append(
+            (leftover.stem, pdf_guess if pdf_guess.exists() else None)
+        )
+
+    for stem, pdf_path in targets:
+        out_path = PARSED_DIR / f"{stem}.txt"
+        try:
+            raw = out_path.read_text(encoding="utf-8") if out_path.exists() else ""
+            before_breaks = len(re.findall(r"[A-Za-z]-\n\s*[A-Za-z]", raw))
+            before_soft = raw.count("\u00ad")
+            if force_reparse_from_pdf and pdf_path is not None:
+                print(f"Re-parse from PDF: {stem}", file=sys.stderr)
+                extract_pdf_text(pdf_path, out_path)
+                stats["reparsed"] += 1
+            else:
+                cleaned = clean_extracted_text(raw)
+                out_path.write_text(cleaned, encoding="utf-8")
+                stats["cleaned"] += 1
+            stats["eol_hyphens_removed"] += before_breaks + before_soft
+            after = out_path.read_text(encoding="utf-8")
+            after_breaks = len(re.findall(r"[A-Za-z]-\n\s*[A-Za-z]", after))
+            print(
+                f"Cleaned {stem}: wrap hyphens {before_breaks}→{after_breaks}, "
+                f"soft hyphens removed≈{before_soft}, chars={len(after)}",
+                file=sys.stderr,
+            )
+        except Exception as exc:
+            message = f"{stem}: {exc}"
+            stats["errors"].append(message)
+            print(f"ERROR cleaning {message}", file=sys.stderr)
+    return stats
+
+
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+(?=[\"'“‘A-Z0-9])")
+
+
+def split_into_sentences(text: str) -> list[str]:
+    """Split prose into rough sentence units for before/after context."""
+    collapsed = re.sub(r"\s+", " ", text).strip()
+    if not collapsed:
+        return []
+    parts = _SENTENCE_SPLIT_RE.split(collapsed)
+    return [part.strip() for part in parts if part.strip()]
+
+
+_PUNCT_UNIFY = str.maketrans(
+    {
+        "\u2018": "'",
+        "\u2019": "'",
+        "\u201c": '"',
+        "\u201d": '"',
+        "\u2013": "-",
+        "\u2014": "-",
+        "\u00a0": " ",
+    }
+)
+
+
+def _unify_punctuation(text: str) -> str:
+    return text.translate(_PUNCT_UNIFY)
+
+
+def _normalize_for_match(text: str) -> str:
+    cleaned = _unify_punctuation(clean_extracted_text(text))
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def _flatten_with_origin_map(text: str) -> tuple[str, list[int]]:
+    """Collapse whitespace to single spaces; map each flat index → original index."""
+    flat_chars: list[str] = []
+    origin: list[int] = []
+    previous_was_space = False
+    for index, char in enumerate(text):
+        if char.isspace():
+            if flat_chars and not previous_was_space:
+                flat_chars.append(" ")
+                origin.append(index)
+                previous_was_space = True
+            continue
+        previous_was_space = False
+        flat_chars.append(char)
+        origin.append(index)
+    # Trim leading/trailing space that collapse may leave.
+    flat = "".join(flat_chars)
+    start_trim = 0
+    end_trim = len(flat)
+    while start_trim < end_trim and flat[start_trim].isspace():
+        start_trim += 1
+    while end_trim > start_trim and flat[end_trim - 1].isspace():
+        end_trim -= 1
+    return flat[start_trim:end_trim], origin[start_trim:end_trim]
+
+
+def find_quote_span(
+    source_text: str, quote_text: str
+) -> tuple[int, int, str] | None:
+    """
+    Locate quote_text inside source_text (already cleaned preferred).
+
+    Matching is case-insensitive, punctuation-unified, and whitespace-flexible.
+    Returns (start, end, matched_source_span) in cleaned source_text, or None.
+    """
+    if not source_text or not quote_text:
+        return None
+    needle = _normalize_for_match(quote_text)
+    if len(needle) < 20:
+        return None
+
+    cleaned_source = clean_extracted_text(source_text)
+    unified_source = _unify_punctuation(cleaned_source)
+    flat, origin = _flatten_with_origin_map(unified_source)
+    if not flat or not origin:
+        return None
+
+    start_flat = flat.casefold().find(needle.casefold())
+    match_len = len(needle)
+    if start_flat < 0:
+        probe = needle.casefold()[:120]
+        start_flat = flat.casefold().find(probe)
+        if start_flat < 0:
+            return None
+        match_len = min(len(needle), len(flat) - start_flat)
+
+    end_flat = start_flat + match_len
+    if end_flat > len(origin):
+        return None
+    start_orig = origin[start_flat]
+    # end is exclusive: last matched char's origin + 1
+    end_orig = origin[end_flat - 1] + 1
+    matched = cleaned_source[start_orig:end_orig]
+    if not matched.strip():
+        return None
+    return start_orig, end_orig, matched
+
+
+def surrounding_sentences(
+    source_text: str, quote_text: str
+) -> tuple[str | None, str | None, str | None]:
+    """
+    Return (sentence_before, sentence_after, repaired_quote_span).
+
+    repaired_quote_span is the verbatim span from cleaned source when found
+    (fixes leftover wrap hyphens in the quote row).
+    """
+    cleaned_source = clean_extracted_text(source_text)
+    span = find_quote_span(cleaned_source, quote_text)
+    if span is None:
+        return None, None, None
+    start, end, matched = span
+    before_blob = cleaned_source[:start]
+    after_blob = cleaned_source[end:]
+    before_sentences = split_into_sentences(before_blob)
+    after_sentences = split_into_sentences(after_blob)
+    sentence_before = before_sentences[-1] if before_sentences else None
+    sentence_after = after_sentences[0] if after_sentences else None
+    return sentence_before, sentence_after, matched
+
+
+def build_source_corpus() -> dict[tuple[str, str], str]:
+    """Map (author, source) → full cleaned book text for context lookup."""
+    corpus: dict[tuple[str, str], str] = {}
+    for book_key, meta in BOOKS.items():
+        author = meta["author"]
+        source = meta["source"]
+        key = (author, source)
+        try:
+            if meta.get("text_path"):
+                path = Path(meta["text_path"])
+                if not path.exists():
+                    continue
+                corpus[key] = clean_extracted_text(path.read_text(encoding="utf-8"))
+            else:
+                stem = Path(book_key).stem
+                parsed_path = PARSED_DIR / f"{stem}.txt"
+                if parsed_path.exists() and len(parsed_path.read_text(encoding="utf-8").strip()) >= MIN_PARSED_CHARS:
+                    corpus[key] = clean_extracted_text(
+                        parsed_path.read_text(encoding="utf-8")
+                    )
+                elif book_source_path(book_key).exists():
+                    corpus[key] = load_or_parse_book(book_key)
+        except Exception as exc:
+            print(f"WARNING: skip corpus {author!r}/{source!r}: {exc}", file=sys.stderr)
+    return corpus
+
+
+def _ellipsis_stripped(text: str) -> str:
+    stripped = re.sub(r"\.{3}|…", " ", text)
+    return re.sub(r"\s+", " ", stripped).strip()
+
+
+def realign_quote_to_source(
+    source_text: str,
+    quote_text: str,
+    *,
+    min_coverage: float = 0.72,
+) -> tuple[str, float] | None:
+    """
+    Find the best verbatim span in source for a (possibly paraphrased) quote.
+
+    Returns (verbatim_span, coverage) or None if below min_coverage.
+    """
+    from difflib import SequenceMatcher
+
+    cleaned_source = clean_extracted_text(source_text)
+    exact = find_quote_span(cleaned_source, quote_text)
+    if exact is not None:
+        return exact[2], 1.0
+
+    needle = _ellipsis_stripped(_normalize_for_match(quote_text))
+    if len(needle) < 20:
+        return None
+    exact_stripped = find_quote_span(cleaned_source, needle)
+    if exact_stripped is not None:
+        return exact_stripped[2], 1.0
+
+    unified = _unify_punctuation(cleaned_source)
+    flat, origin = _flatten_with_origin_map(unified)
+    if not flat or not origin:
+        return None
+
+    words = needle.split()
+    seed = -1
+    for size in (10, 8, 6, 5, 4):
+        if len(words) < size:
+            continue
+        for offset in range(0, min(8, len(words) - size + 1)):
+            probe = " ".join(words[offset : offset + size])
+            if len(probe) < 16:
+                continue
+            index = flat.casefold().find(probe.casefold())
+            if index >= 0:
+                seed = index
+                break
+        if seed >= 0:
+            break
+    if seed < 0:
+        return None
+
+    needle_len = len(needle)
+    best_score = 0.0
+    best_flat_start = -1
+    best_flat_end = -1
+    for scale in (0.9, 1.0, 1.15, 1.35, 1.6):
+        window = int(needle_len * scale) + 40
+        for start_shift in (0, -20, -40, 20, needle_len // 6):
+            window_start = max(0, seed + start_shift - 10)
+            window_end = min(len(flat), window_start + window)
+            candidate = flat[window_start:window_end]
+            if len(candidate) < 20:
+                continue
+            matcher = SequenceMatcher(
+                None,
+                needle.casefold(),
+                candidate.casefold(),
+                autojunk=False,
+            )
+            blocks = [block for block in matcher.get_matching_blocks() if block.size >= 6]
+            if not blocks:
+                continue
+            cover_start = min(block.b for block in blocks)
+            cover_end = max(block.b + block.size for block in blocks)
+            covered = sum(block.size for block in blocks)
+            coverage = covered / max(len(needle), 1)
+            ratio = matcher.ratio()
+            score = max(coverage, ratio * 0.92)
+            if score > best_score:
+                best_score = score
+                best_flat_start = window_start + cover_start
+                best_flat_end = window_start + cover_end
+
+    if best_score < min_coverage or best_flat_start < 0:
+        return None
+    if best_flat_end > len(origin):
+        return None
+    start_orig = origin[best_flat_start]
+    end_orig = origin[best_flat_end - 1] + 1
+    span = cleaned_source[start_orig:end_orig].strip()
+    if len(span) < 20:
+        return None
+    return span, best_score
+
+
+def expand_span_to_sentences(source_text: str, span_text: str) -> str:
+    """If span is a fragment, expand to full sentence(s) containing it when short."""
+    cleaned = clean_extracted_text(source_text)
+    located = find_quote_span(cleaned, span_text)
+    if located is None:
+        return span_text
+    start, end, matched = located
+    # Already sentence-like.
+    if matched[:1].isupper() and matched.rstrip().endswith((".", "!", "?")):
+        return matched.strip()
+    before = cleaned[:start]
+    after = cleaned[end:]
+    # Walk back to previous sentence end.
+    sentence_start = start
+    for index in range(len(before) - 1, -1, -1):
+        if before[index] in ".!?" and index + 1 < len(before) and before[index + 1].isspace():
+            sentence_start = index + 1
+            break
+        if index == 0:
+            sentence_start = 0
+    sentence_end = end
+    for index, char in enumerate(after):
+        if char in ".!?" :
+            sentence_end = end + index + 1
+            break
+    expanded = cleaned[sentence_start:sentence_end].strip()
+    # Don't explode into huge multi-paragraph dumps.
+    if len(expanded) > max(400, len(matched) * 3):
+        return matched.strip()
+    return expanded or matched.strip()
+
+
+def enrich_surrounding_sentences(
+    *,
+    repair_quote_text: bool = True,
+    realign_paraphrases: bool = False,
+    min_realign_coverage: float = 0.72,
+) -> dict[str, int]:
+    """
+    Add sentence_before / sentence_after to every JSONL row when the quote
+    can be located in its source book text.
+
+    When realign_paraphrases is True, replace near-miss quote text with the
+    verbatim source span (keeps quotes honest to the book).
+    """
+    if not JSONL_PATH.exists():
+        print(f"No quotes file: {JSONL_PATH}", file=sys.stderr)
+        return {"rows": 0, "matched": 0, "repaired": 0, "realigned": 0}
+    corpus = build_source_corpus()
+    rows: list[dict[str, Any]] = []
+    matched = 0
+    repaired = 0
+    realigned = 0
+    for line in JSONL_PATH.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        try:
+            row = json.loads(stripped)
+        except json.JSONDecodeError:
+            continue
+        if not isinstance(row, dict):
+            continue
+        author = str(row.get("author") or "")
+        source = str(row.get("source") or "")
+        quote_text = str(row.get("text") or "")
+        original_quote_text = quote_text
+        book_text = corpus.get((author, source))
+        sentence_before: str | None = None
+        sentence_after: str | None = None
+        if repair_quote_text and re.search(r"[A-Za-z]-\s+[a-z]", quote_text):
+            repaired_text = clean_extracted_text(quote_text).rstrip("\n")
+            if repaired_text != quote_text:
+                row["text"] = repaired_text
+                quote_text = repaired_text
+                repaired += 1
+        if book_text:
+            sentence_before, sentence_after, matched_span = surrounding_sentences(
+                book_text, quote_text
+            )
+            if matched_span is None and realign_paraphrases:
+                aligned = realign_quote_to_source(
+                    book_text,
+                    quote_text,
+                    min_coverage=min_realign_coverage,
+                )
+                if aligned is not None:
+                    new_text, _coverage = aligned
+                    new_text = expand_span_to_sentences(book_text, new_text)
+                    if new_text and new_text != quote_text:
+                        row["text"] = new_text
+                        quote_text = new_text
+                        realigned += 1
+                        # If narration was a copy of the old quote, keep them in sync.
+                        if (row.get("narration") or "").strip() == original_quote_text.strip():
+                            row["narration"] = new_text
+                    sentence_before, sentence_after, matched_span = surrounding_sentences(
+                        book_text, quote_text
+                    )
+            if matched_span is not None:
+                matched += 1
+                # Prefer verbatim source casing/spacing when exact-located.
+                if (
+                    repair_quote_text
+                    and matched_span.strip()
+                    and _normalize_for_match(matched_span)
+                    == _normalize_for_match(quote_text)
+                    and matched_span.strip() != quote_text.strip()
+                ):
+                    row["text"] = matched_span.strip()
+                    repaired += 1
+        row["sentence_before"] = sentence_before
+        row["sentence_after"] = sentence_after
+        rows.append(row)
+
+    tmp = JSONL_PATH.with_suffix(".jsonl.tmp")
+    tmp.write_text(
+        "\n".join(json.dumps(row, ensure_ascii=False) for row in rows)
+        + ("\n" if rows else ""),
+        encoding="utf-8",
+    )
+    tmp.replace(JSONL_PATH)
+    print(
+        f"Surrounding sentences: {matched}/{len(rows)} matched; "
+        f"{repaired} wrap/spacing repairs; {realigned} realigned to source → {JSONL_PATH}",
+        file=sys.stderr,
+    )
+    return {
+        "rows": len(rows),
+        "matched": matched,
+        "repaired": repaired,
+        "realigned": realigned,
+    }
 
 
 def chunk_by_words(text: str, max_words: int) -> list[str]:
@@ -585,7 +1197,7 @@ def import_manual_jsonl(path: Path, segment_title: str | None = None) -> None:
         if not entry:
             skipped += 1
             continue
-        for k in ("verification", "verification_note", "source_url", "page"):
+        for k in ("verification", "verification_note", "source_url", "page", "intent_fit"):
             if raw.get(k) is not None:
                 entry[k] = raw[k]
         rows.append(entry)
@@ -1198,6 +1810,12 @@ def run_markdown_phase() -> None:
         if q.get("source_url"):
             lines.append(f"*Source URL:* {q['source_url']}")
             lines.append("")
+        if q.get("sentence_before"):
+            lines.append(f"*Before:* {q['sentence_before']}")
+            lines.append("")
+        if q.get("sentence_after"):
+            lines.append(f"*After:* {q['sentence_after']}")
+            lines.append("")
         lines.append("---")
         lines.append("")
     MD_PATH.write_text("\n".join(lines), encoding="utf-8")
@@ -1309,6 +1927,27 @@ def main() -> None:
         metavar="TITLE",
         help="With --import-manual: add the imported ids to this youtube_segments.json segment",
     )
+    ap.add_argument(
+        "--reclean-parsed",
+        action="store_true",
+        help="Fix wrap-hyphen/soft-hyphen artifacts in books/parsed/; OCR near-empty scans (no API)",
+    )
+    ap.add_argument(
+        "--add-surrounding",
+        action="store_true",
+        help=(
+            "Add sentence_before / sentence_after to each JSONL row from local source text "
+            "(no API); regenerates markdown"
+        ),
+    )
+    ap.add_argument(
+        "--fix-quotes",
+        action="store_true",
+        help=(
+            "Realign near-miss / paraphrased quote text to verbatim spans in local source "
+            "books, then refresh sentence_before / sentence_after (no API)"
+        ),
+    )
     args = ap.parse_args()
 
     if args.normalize_themes or args.restore_themes or args.import_manual:
@@ -1324,6 +1963,22 @@ def main() -> None:
     if args.migrate_schema:
         QUOTES_DIR.mkdir(parents=True, exist_ok=True)
         migrate_schema_jsonl()
+        return
+
+    if args.reclean_parsed or args.add_surrounding or args.fix_quotes:
+        if args.reclean_parsed:
+            stats = reclean_parsed_texts()
+            print(
+                f"Reclean done: cleaned={stats['cleaned']} reparsed={stats['reparsed']} "
+                f"errors={len(stats['errors'])}",
+                file=sys.stderr,
+            )
+        if args.fix_quotes:
+            enrich_surrounding_sentences(realign_paraphrases=True)
+            run_markdown_phase()
+        elif args.add_surrounding:
+            enrich_surrounding_sentences()
+            run_markdown_phase()
         return
 
     if args.parse_only and args.reextract_book:

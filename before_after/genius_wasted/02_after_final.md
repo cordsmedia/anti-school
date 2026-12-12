@@ -503,17 +503,13 @@ Every one of them pursued their interests and achieved greatness early,
 
 because they were free of school.
 
-**[PAUSE 0.7s]**
-
-Newton said those days were his inventing prime.
-
 **[PAUSE 1.0s]**
 
 **[FINAL LINE | flat, final, no lift]**
 
-Every child has that prime.
+John Taylor Gatto, three-time New York City Teacher of the Year and New York State Teacher of the Year:
 
-School is where they waste it.
+> "Our present system of schooling alienates us so sharply from inner genius, most of us are barred from ever being able to hear our calling. Calling in most of us shrivels to fantasy and daydreams as a remnant of what might have been."
 
 ---
 
@@ -559,6 +555,7 @@ School is where they waste it.
 **Critics of schooling**
 
 19. **Holt, J. (1976).** *Instead of Education: Ways to Help People Do Things Better.* Dutton. Quote bank: (1) "It damages children and ruthlessly suppresses their creative urges and individual identities." (2) "They take much more of children's time…" (schools; prior sentence on less cruelty cut). (3) "The first task is to shut young people out of adult society" (from the "what are they really for?" passage).
+20. **Gatto, J. T.** *The Underground History of American Education.* Outro: "Our present system of schooling alienates us so sharply from inner genius… Calling in most of us shrivels to fantasy and daydreams as a remnant of what might have been."
 
 ### Claim checklist
 
@@ -585,6 +582,7 @@ School is where they waste it.
 | Own-interest / intrinsic motivation → deeper processing, higher scores, more persistence | Vansteenkiste et al. 2004 (JPSP); Deci & Ryan SDT |
 | Topic interest → persistence → learning (reading) | Ainley, Hidi & Berndorff 2002 |
 | Holt: damages/creative urges; takes children's time; shut out of adult society | *Instead of Education* (1976), via quote bank |
+| Gatto outro: schooling alienates from inner genius; calling shrivels to fantasy | *The Underground History of American Education* |
 | Sixteen more years free for real problems; years spent on school do not return after graduation | **Project argument (sixteen = first grade through bachelor's, as stated earlier in VO)** |
 
 ### Notes for ElevenLabs / delivery
@@ -605,4 +603,5 @@ School is where they waste it.
 - **Einstein coercion quote:** Verified in the same *Autobiographical Notes* essay (Schilpp); also printed in the 1949 *Saturday Review* / TIME excerpts. VO omits the bracketed "(upon me)" some editions include.
 - **Not used (could not verify in this session):** Hardy's "compare him only with Euler or Jacobi" on Ramanujan (not on the MacTutor page); Sugata Mitra's Kalikuppam molecular-biology results (source page failed to load); Simonton's model that earlier first contributions predict greater lifetime output (seen only in a secondary summary, so left out of the VO); Louis Braille, Mozart, Marie Curie's Flying University, Zuckerberg (not checked). Any of these can be added after a check.
 - **Holt quotes:** three lines from quote-bank extracts of *Instead of Education* (damage/creative urges; time; shut out of adult society).
+- **Gatto outro quote:** from *The Underground History of American Education* (parsed text in `books/parsed/`); two sentences used as the VO final line.
 - **School hours:** NCES classroom day is from the 2007–08 SASS table (~6.64 hrs, 180 days). The VO's sixteen-year span matches first grade through bachelor's elsewhere in the script. The twelve-hour real day and ~17-year FTE total are a heavy-load calculation (building time + homework/studying), not the NCES average homework figure; Galloway et al. 2013 supports multi-hour nightly homework in high-performing schools.
