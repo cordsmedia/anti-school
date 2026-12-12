@@ -1,0 +1,145 @@
+{
+  "skills": {
+    "art-direction": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "46556590967f1c37b3a63a937ba9c3166c625a4d22eb6669373126995dce0942",
+      "skillPath": "skills/art-direction/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "color-design": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "feb72545d550dfdc1e64151920132ecd2b5be1f2e9adc686d2a9f2d3a0cbddc4",
+      "skillPath": "skills/color-design/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "comedy-writing": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "ac77afdb0874fcfd4bc930951d81ab40ffeb10fc34c91bddc3573106606f5265",
+      "skillPath": "skills/comedy-writing/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "content-research": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "1549a2e21f5a83626301d05277829588c031d932b1aad27fc40588a7a61cc32f",
+      "skillPath": "skills/content-research/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "creative-ideation": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "47c3841bf03ad64288c18e13ff247a4e4ef9857f38be69f5f85776a70b058ddf",
+      "skillPath": "skills/creative-ideation/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "creator": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "160d6c1327b82f0c50afd85edd6c20d28dcf0b3f54c46c50adf87592cf0ecfeb",
+      "skillPath": "skills/creator/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "hook-craft": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "db9e9a7f8c2b1fd3384189587ea8704938b2691a4f92740c0f2f70ea9a5cd264",
+      "skillPath": "skills/hook-craft/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "human-writing": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "689957095e605c18c1a3ccfd5938f81cef07d1f10ed9187fbdb53e090f2e2bdc",
+      "skillPath": "skills/human-writing/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "illustration": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "1b6c08eec1a88096c70bb61da9cc8e36e721d4c4deefac7557eee0fa63eda455",
+      "skillPath": "skills/illustration/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "motion-design": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "9cd9aaffeeb1737f6e89c09905cc78f2992e149163947cb48364ba2352ebf662",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "packaging": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "4c315291b4eaecb40e0dd8c88603c8954812baa87c227f504b938e9ab715395c",
+      "skillPath": "skills/packaging/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "prompt-engineering": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "d88de6a5da0e109de5a9896e0c06df3611a1cbecc496c2f08502768a3b5d1d8a",
+      "skillPath": "skills/prompt-engineering/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "script-writing": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "ff191d6227898409ae0e2bd7b9b9e89a08d459c30aabbc73161f6e485ad8368b",
+      "skillPath": "skills/script-writing/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "series-bible": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "26bf9b7ffb15be71a20308a423e4c9764680d96caa9adbc774681fbad385bf3c",
+      "skillPath": "skills/series-bible/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "sound-design": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "abbb6721807435a38736a2c16a09ab77df3ec216e3de67fe0d8f56355e40450f",
+      "skillPath": "skills/sound-design/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "story-craft": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "92f49c6af1716d22f99c61253dc7ff4528e07f1658aea5dc63ea8e393d579a26",
+      "skillPath": "skills/story-craft/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "storyboarding": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "efdd78a3aedb1966defac3cc3b4fdd9154a6609a20cb7870dc0d22cdff585e50",
+      "skillPath": "skills/storyboarding/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "typography": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "22a35e15b6bcc242f5ffa7048da8b32466a92deb0978218bf8ce76b072482216",
+      "skillPath": "skills/typography/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "visual-prompting": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "738dd09d2694bf76bc0e422458d144010f79017a4230bd61fac9602eca34a011",
+      "skillPath": "skills/visual-prompting/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    },
+    "voice-direction": {
+      "commit": "4c4caf96f29dc82f22819b48a84f34a31f651b30",
+      "computedHash": "b633e33edbb2a0a049fb3f6d77fb0e61134e8f4a6239030e049b2f12f606f0b3",
+      "skillPath": "skills/voice-direction/SKILL.md",
+      "source": "novincode/creator-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

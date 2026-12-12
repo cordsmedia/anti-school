@@ -1,11 +1,11 @@
-# 🎬 Fear, Shame, and Learned Stupidity
+# 🎬 Fear, Shame, and Labelled as Stupid
 
 **~8–9 minute documentary-style narration**  
 **Formatted for ElevenLabs voiceover + timestamps + B-roll + emphasis cues**
 
 ---
 
-## INTRO — LEARNED STUPIDITY (0:00–0:55)
+## INTRO — LABELLED AS STUPID (0:00–0:55)
 
 **[VOICE: slow, serious, controlled | pace 0.86]**
 
@@ -77,7 +77,7 @@ and the grade was how that shame got written down.
 
 ---
 
-## SECTION 2 — THEN THE CHILD LEARNS TO THINK THEY ARE STUPID (2:10–4:00)
+## SECTION 2 — THEN THE CHILD GETS LABELLED STUPID (2:10–4:00)
 
 **[VOICE: controlled, colder | pace 0.90]**
 
@@ -100,7 +100,7 @@ Then he said what school does instead:
 
 **[B-ROLL: graded paper with low score, child hiding face]**
 
-John Taylor Gatto, in ***Weapons of Mass Instruction***:
+John Taylor Gatto, an award winning teacher, said in ***Weapons of Mass Instruction***:
 
 **[PAUSE 0.4s]**
 
@@ -376,42 +376,37 @@ A. S. Neill, in ***Summerhill***:
 ### Academic Studies & Research (in VO)
 
 - Duckworth, A. L., & Seligman, M. E. P. (2005).  
-  *Self-discipline outdoes IQ in predicting academic performance of adolescents.*  
-  Psychological Science.  
-  https://doi.org/10.1111/j.1467-9280.2005.01641.x  
-  **VO:** grades move with self-discipline more than with intelligence-test scores.
-
+*Self-discipline outdoes IQ in predicting academic performance of adolescents.*  
+Psychological Science.  
+https://doi.org/10.1111/j.1467-9280.2005.01641.x  
+**VO:** grades move with self-discipline more than with intelligence-test scores.
 - Duckworth, A. L., Quinn, P. D., & Tsukayama, E. (2012).  
-  *What No Child Left Behind leaves behind: The roles of IQ and self-control in predicting standardized achievement test scores and report card grades.*  
-  Journal of Educational Psychology.  
-  https://doi.org/10.1037/a0026280  
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC3782117/  
-  **VO:** once earlier grades accounted for, intelligence-test scores added almost nothing to later report cards; homework/conduct/self-control moved grades.
-
+*What No Child Left Behind leaves behind: The roles of IQ and self-control in predicting standardized achievement test scores and report card grades.*  
+Journal of Educational Psychology.  
+https://doi.org/10.1037/a0026280  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3782117/  
+**VO:** once earlier grades accounted for, intelligence-test scores added almost nothing to later report cards; homework/conduct/self-control moved grades.
 - Roemer, L., Lechner, C. M., & Rammstedt, B. (2022).  
-  *Beyond competencies: Associations between personality and school grades are largely independent of subject-specific and general cognitive competencies.*  
-  Journal of Intelligence, 10(2), 26.  
-  https://doi.org/10.3390/jintelligence10020026  
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC9149965/  
-  **VO:** same measured competence; more orderly/obedient-to-school-tasks students still got higher grades.
-
+*Beyond competencies: Associations between personality and school grades are largely independent of subject-specific and general cognitive competencies.*  
+Journal of Intelligence, 10(2), 26.  
+https://doi.org/10.3390/jintelligence10020026  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9149965/  
+**VO:** same measured competence; more orderly/obedient-to-school-tasks students still got higher grades.
 - Milgram, R. M., & Hong, E. (1993).  
-  *Creative thinking and creative performance in adolescents as predictors of creative attainments in adults: A follow-up study after 18 years.*  
-  Roeper Review, 15(3), 135–139.  
-  https://doi.org/10.1080/02783199309553487  
-  **VO:** report cards poorly predicted adult achievement; hard creative work on own time predicted it better.
-
+*Creative thinking and creative performance in adolescents as predictors of creative attainments in adults: A follow-up study after 18 years.*  
+Roeper Review, 15(3), 135–139.  
+https://doi.org/10.1080/02783199309553487  
+**VO:** report cards poorly predicted adult achievement; hard creative work on own time predicted it better.
 - Breit, M., Scherrer, V., & Preckel, F. (2024).  
-  *How useful are specific cognitive ability scores? An investigation of their stability and incremental validity beyond general intelligence.*  
-  Intelligence, 103, 101816.  
-  https://doi.org/10.1016/j.intell.2024.101816  
-  **VO:** reasoning → math grades; verbal → language grades; subject knowledge → geography; a math grade is not the whole mind.
-
+*How useful are specific cognitive ability scores? An investigation of their stability and incremental validity beyond general intelligence.*  
+Intelligence, 103, 101816.  
+https://doi.org/10.1016/j.intell.2024.101816  
+**VO:** reasoning → math grades; verbal → language grades; subject knowledge → geography; a math grade is not the whole mind.
 - Kell, H. J., Lubinski, D., Benbow, C. P., & Steiger, J. H. (2013).  
-  *Creativity and technical innovation: Spatial ability’s unique role.*  
-  Psychological Science, 24(9), 1831–1836.  
-  https://doi.org/10.1177/0956797613478615  
-  **VO:** spatial ability predicted patents and STEM publications beyond math and verbal test scores.
+*Creativity and technical innovation: Spatial ability’s unique role.*  
+Psychological Science, 24(9), 1831–1836.  
+https://doi.org/10.1177/0956797613478615  
+**VO:** spatial ability predicted patents and STEM publications beyond math and verbal test scores.
 
 *(Earlier cuts, not in VO: Steare 2023; Guo/Lancet 2026; Bowers 2011; Borghans/Heckman 2016; Roth 2015; test-anxiety stack.)*
 

@@ -3,8 +3,10 @@ name: fix-narration-vo
 description: >-
   Reviews and rewrites anti-school narration voiceover markdown for clear English,
   real causal chains, accurate attribution, and anti-AI-slop style. Use when the user
-  asks to fix, clean, review, or rewrite a narration/script under narrations/; after
-  drafting VO; or when a script sounds vague, circular, academic, or soft.
+  asks to write, draft, fix, clean, review, rewrite, rephrase, punch up, or improve
+  a narration/script under narrations/; after drafting VO; or when a script sounds
+  vague, circular, academic, soft, or AI-written. Pair with script-writing and
+  human-writing via write-narration-vo — user need not name skills.
 ---
 
 # Fix narration VO (clarity pass)
@@ -12,6 +14,11 @@ description: >-
 Work on **one** narration file. Do not soften `INTENT_AND_VALUES.md`.
 
 These rules apply to **any** anti-school script.
+
+When this skill runs as part of a write/rewrite, also load
+`.cursor/skills/script-writing/SKILL.md` and
+`.cursor/skills/human-writing/SKILL.md` first (or use the umbrella
+`write-narration-vo`). The user should not need to name any skill.
 
 ## When updating this skill (or the clarity rule / lint / examples)
 
@@ -34,14 +41,22 @@ Same bar for `narration-vo-clarity.mdc`, `scripts/lint_narration_vo_clarity.py`,
 
 ## Pass 0 — Protect the user’s draft (do this every edit)
 
-User edits get overwritten constantly; stop that.
+User edits get overwritten constantly; stop that. See `docs/NEVER_OVERWRITE_USER_EDITS.md`, `.cursor/rules/never-overwrite-user-edits.mdc`, `AGENTS.md`.
 
-1. **Re-read the file from disk** immediately before every patch. Do not edit from a stale buffer or an earlier turn’s copy.
-2. **Surgical edits only** (`StrReplace` on the exact span). Never rewrite a whole section when fixing one line.
-3. If the user says **KEEP**, pastes exact wording, or locks a line, keep that wording. Clarify around it; do not “improve” it away.
-4. Do **not** hard-wrap blockquotes into one-word / half-phrase lines. Quotes stay readable as normal quoted lines.
-5. Clarifying ≠ lengthening. Prefer a shorter clear line over a longer “explained” one.
-6. After VO changes that add/drop studies or claims: **sync** NOTES, academic refs, books list, and claim checklist in the same turn.
+**Main causes:** (1) large section replaces from memory; (2) **unsaved editor buffer** wiped when agent writes disk — hooks cannot see unsaved text.
+
+1. **Save-first:** if the user may have unsaved editor changes, tell them to Save (Cmd+S) before you edit.
+2. **Re-read the file from disk** immediately before every patch.
+3. **Surgical edits only.** Spelling: `python scripts/surgical_replace.py --file … --old 'typo' --new 'fix'`. Never include neighboring lines.
+4. If `old_string` does not match disk, **stop** — re-read and patch current text.
+5. User-authored / KEEP wording stays **verbatim**.
+6. After the patch, spot-check that their recent lines are still unchanged.
+
+Also while editing VO:
+
+- Do **not** hard-wrap blockquotes into one-word / half-phrase lines. Quotes stay readable as normal quoted lines.
+- Clarifying ≠ lengthening. Prefer a shorter clear line over a longer “explained” one.
+- After VO changes that add/drop studies or claims: **sync** NOTES, academic refs, books list, and claim checklist in the same turn.
 
 ## Run this first
 
@@ -68,11 +83,17 @@ Kill narrator coinages that are not normal English or have no clear referent.
 
 **Referents the listener can hear:** Do not force the listener to remember the start of a long sentence to parse the end. If a verb or pronoun is far from its noun, repeat the noun.
 
+**No orphan demonstratives.** Do not say “that X,” “this Y,” or “the same stretch / those years / that age” unless the listener can name the referent from the lines just above. If they would ask “which one?” or “what age?”, put the noun (and number/range if needed) in the line.
+
+**No hollow placeholders.** Do not park meaning on empty abstractions the ear cannot picture (e.g. “something real,” “something useful,” or a vague stand-in for effort). Either **name the concrete thing** or use a **clear general noun** that still carries content. Vague + soft is not “more general.”
+
+**Poetic time / place metaphors must decode.** Lines about years “waiting,” “going quiet,” being “saved,” and similar only pass if a listener can restate the concrete claim in plain words. If they cannot, state the fact instead of the metaphor.
+
 **Honor the user’s framing.** If they correct belief vs emotion, identity vs mood, or any other precise wording, use **their** words. Do not swap in a softer near-synonym.
 
 **Test:** If a listener asks “what does that mean?” or “what does ‘it/keeps/that’ point to?”, the line fails.
 
-## Pass 2 — Grammar and agents
+## Pass 2 — Grammar, agents, and natural English
 
 - Every sentence needs a clear **who did what**.
 - No dangling “then mistook…”, “named what…”, “changed how they can try”.
@@ -81,21 +102,39 @@ Kill narrator coinages that are not normal English or have no clear referent.
 - When combining studies, state authorship honestly (who ran which study). Do not merge two papers under one name by accident.
 - Strip empty hedges the user rejects (e.g. pointless “just”) when they weaken a hard claim.
 
+**Natural English (hard gate — do this before keeping any new line):**
+
+1. **Verb–object fit.** The verb must be one a native speaker would actually use with that object. If the pairing sounds wrong when said aloud, rewrite the verb (or the object) — do not keep a “clever” parallel that breaks English.
+2. **Finish the collocation.** Phrasal verbs and fixed phrases need their ordinary completion (particle, preposition, or object). A truncated phrase that “almost” sounds right is still broken English.
+3. **No empty possession.** Do not write “got his / got hers / got theirs” + a time-span or abstract noun unless the noun is named in that sentence (what did they get?). Prefer plain “had / spent / was free for …” with the thing named.
+4. **Ordinary collocations over forced symmetry.** Parallel stacks are fine only when each line is grammatical on its own. Never stretch a verb across objects it cannot take just to keep a pattern. Prefer a plain noun + ordinary verb over a forced verb+adverb that no one would say.
+5. **Turn lines state the outcome.** A bridge, button, or pivot after evidence must be a **full spoken sentence that says what happens** — not a tour-guide fragment (“look at X”), not a bare imperative with no result, not a restatement that only echoes the beat above.
+6. **Replace means replace.** When the user rejects a line and says rewrite / replace / say something else / do not rephrase: **do not** ship a synonym of the same claim. Advance the beat with a **different** concrete claim.
+7. **Read-aloud fail = rewrite.** If you would not say the line to a person across a table, it is not VO-ready. Fix it before the user has to. Load this skill stack before shipping; do not guess lines from memory of “what sounds punchy.”
+
+**Test:** For every new or edited spoken line, ask: “Would a careful native speaker say this exact verb with this exact object?” If no, change it. Also ask: “If they ask what ‘that/those/the same’ refers to, can I answer from this line alone?”
+
 ## Pass 3 — Thesis, causation, and evidence scope
 
-**Keep the user’s fundamentals central.** When they name a core claim for the script, that claim stays structural — intro, spine, research, outro. Do not bury it under a secondary theme pile.
+**Keep the user’s fundamentals central.** When they name a core claim for the script, that claim stays structural — intro, spine, research, outro, **filename/title, and section order**. Do not lead with a secondary frame (e.g. “later / delayed / postponed”) when they said the point is loss, waste, or another primary claim. Reorder and rename to match their framing.
 
 **Causal order must match the mechanism.** Do not reverse cause and effect. Do not write circular lines (effect explained only by fear of the effect).
 
 **Research must serve the current claim.** Adjacent “school is bad” studies are not automatic fits. If a beat does not advance the claim on screen, cut it — even if the paper is real and harmful-sounding.
 
-**No half-measure evidence.** If the user asks for research that supports a specific claim, find strong sources for that claim, or cut the beat. Do not pad with weak proxies.
+**Stats sections must land the thesis link.** A research block that only reports ages, rates, or trends — with no spoken link to the script’s mechanism (what ate those years, who locked them, what replaced inventing) — is incomplete. Make the correlation explicit. Do **not** invent a false match: an age band, population, or institution in the paper must be the same kind of thing you name in the VO (do not treat adult training ages as “children in classrooms,” or a one-year nudge as proof of a multi-year indictment).
+
+**No half-measure evidence.** If the user asks for research that supports a specific claim, find strong sources for that claim, or cut the beat. Do not pad with weak proxies. **Magnitude must match the claim** — a tiny effect is not evidence for a large structural cost.
 
 **Match evidence type to the claim.** If the claim is about mind, ability, or real outcomes, prefer measures that fit (domain skill, real-world achievement, subject-specific strength) over stacking more of a narrow proxy the user already rejected as insufficient.
 
-**Prefer patterns that generalize** over one-off outlier anecdotes unless the user wants the vignette.
+**Prefer patterns that generalize** over one-off outlier anecdotes unless the user wants the vignette. Cut “examples” that are not impressive enough to carry the claim.
 
-**Do not contradict the project or the script.** Do not write lines that imply school content, ranking, or compulsory study produces the goods the project denies (e.g. that schoolwork “makes them smarter”) unless the user explicitly wants that framing.
+**Case beats prove the mechanism.** For named people: lead with a result the listener respects, then make **free of school / free of the classroom → that result** unmistakable. Do not open on biography logistics alone, and do not dump a genius résumé that never lands the thesis.
+
+**Numbers: summarize unless the count is the point.** When the user asks for a summary, give the span and the load in a few lines — do not walk the arithmetic on air. When they give the correct inputs (years, day length, homework), use those; do not silently shrink the indictment.
+
+**Do not contradict the project or the script.** Do not write lines that imply school content, ranking, or compulsory study produces the goods the project denies (e.g. that schoolwork “makes them smarter”) unless the user explicitly wants that framing. Do not insert the researcher’s rival explanation as if it were the video’s point, and do not “both-sides” a beat the user told you to cut.
 
 **Author metaphors ≠ narrator facts.** Vivid phrases inside quotes stay in quotes. Narrator paraphrase uses ordinary language that matches the script’s framing.
 
@@ -129,12 +168,14 @@ Outros: prefer lasting harm and one hard closing quote over name-drop montage + 
 ## Done when
 
 1. Lint is clean.
-2. Every line has a clear referent and agent.
-3. Causal chain matches the evidence and the user’s stated mechanism.
-4. The user’s fundamental claims are still central.
-5. Quotes are attributed; surprising claims are sourced; refs match current VO.
-6. Script still sounds spoken (short lines, pauses), not a paper.
-7. No user-locked lines were overwritten.
+2. Every line has a clear referent and agent — no orphan “that / those / the same / that age.”
+3. Every new/edited line passes the **verb–object / natural English** gate (Pass 2), including finished collocations and full-sentence turn lines.
+4. Causal chain matches the evidence and the user’s stated mechanism; research blocks state the thesis link without false category matches.
+5. The user’s fundamental claims are still central (structure and wording, not only the outro).
+6. Quotes are attributed; surprising claims are sourced; refs match current VO.
+7. Script still sounds spoken (short lines, pauses), not a paper — and not a long hours-arithmetic dump unless asked.
+8. No user-locked lines were overwritten.
+9. Rejected lines were **replaced with a different claim**, not synonym-paraphrased.
 
 ## Examples
 

@@ -1139,8 +1139,8 @@ Ideas for anti-school mini-documentary narrations with **possible supporting res
 
 ---
 
-### 70. Genius delayed: how schooling eats the most creative years
-**Angle (project framing):** Great discoveries now arrive about eight years later in life than a century ago, because ever-longer training consumes the young years when breakthroughs used to happen. Cross-link **§6** (creativity) and **§11** (credentialism). Core value: obstacle to science. **Key quote:** "Over the past century the average age at which individuals produce notable inventions and ideas has increased steadily." (NBER Digest, 2005). **Caution:** Sources are 2005–2010. Jones attributes the delay to the growing burden of knowledge, not schooling as such, so blaming school must be framed as the channel's stance. The Burden of Knowledge paper itself has not been read yet.
+### 70. Genius wasted: how schooling burns the prime years
+**Angle (project framing):** The young years when breakthroughs used to happen are consumed by schooling — genius wasted in classrooms, not saved for later. Cross-link **§6** (creativity) and **§11** (credentialism). Core value: obstacle to science. **Key quote:** "Over the past century the average age at which individuals produce notable inventions and ideas has increased steadily." (NBER Digest, 2005). **Caution:** Sources are 2005–2010. Jones attributes the delay to the growing burden of knowledge, not schooling as such, so blaming school must be framed as the channel's stance. The Burden of Knowledge paper itself has not been read yet.
 
 | Source | Link |
 |--------|------|

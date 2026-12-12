@@ -1,12 +1,25 @@
 {
   "version": 1,
   "hooks": {
+    "preToolUse": [
+      {
+        "command": "python3 .cursor/hooks/guard_user_edits_pretool.py",
+        "matcher": "Write|StrReplace|ApplyPatch|EditNotebook|TabWrite",
+        "failClosed": false
+      }
+    ],
     "afterFileEdit": [
+      {
+        "command": "python3 .cursor/hooks/restore_wiped_narration_lines.py"
+      },
       {
         "command": "python3 .cursor/hooks/run_narration_format_check.py"
       }
     ],
     "afterTabFileEdit": [
+      {
+        "command": "python3 .cursor/hooks/restore_wiped_narration_lines.py"
+      },
       {
         "command": "python3 .cursor/hooks/run_narration_format_check.py"
       }

@@ -13,5 +13,7 @@
   },
   "workbench.editorAssociations": {
     "*.md": "default"
-  }
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 500
 }

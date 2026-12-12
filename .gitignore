@@ -3,6 +3,9 @@
 __pycache__/
 *.pyc
 
+# Agent edit backups (local only; used to restore wiped narration lines)
+.cursor/edit-backups/
+
 # PDFs (large binaries; keep local copies only)
 *.pdf
 

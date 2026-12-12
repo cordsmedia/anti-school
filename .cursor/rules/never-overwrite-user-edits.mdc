@@ -1,0 +1,53 @@
+---
+description: Never overwrite the user's unsaved or just-made edits; re-read disk before every patch
+alwaysApply: true
+---
+
+# Never overwrite user edits
+
+**Full postmortem:** `docs/NEVER_OVERWRITE_USER_EDITS.md`
+
+The user edits files in the editor while agents work. **Overwriting their changes is a hard failure.**
+
+## Unsaved editor buffer (critical)
+
+Hooks and agents see **disk**, not the unsaved editor buffer.
+
+**Forced before narration edits (repo enforcement):**
+
+1. Workspace **autoSave afterDelay 500ms** (`.vscode/settings.json`) so buffers flush continuously.
+2. `preToolUse` hook runs **Save All (⌥⌘S)** via AppleScript, then backups disk, then allows the edit.
+3. If forced Save All fails (e.g. macOS Accessibility denied), the hook **asks** and you must Save (Cmd+S) before approving.
+4. Spelling/typo fixes: `python scripts/surgical_replace.py --file … --old 'typo' --new 'fix'`
+
+Disk backups still cannot recover text that never hit disk — that is why Save is forced first.
+
+## Why wipes happen
+
+1. **Section rewrite from memory** — large replace re-pastes old wording onto lines the user fixed.
+2. **Stale snapshot** — patch from an earlier Read instead of disk right now.
+3. **Full-file Write** — whole draft overwrites everything not in that draft (Cursor often applies StrReplace this way).
+4. **Unsaved buffer race** — user edits only in the editor; agent write reloads disk over the buffer.
+
+## Before every write / StrReplace / patch
+
+1. **Save-first** if the user may have unsaved editor changes.
+2. **Re-read the target file from disk** in that same turn, immediately before the edit.
+3. **Tiny surgical edits only** — exact lines requested; never neighboring lines.
+4. If `old_string` does not match disk: **STOP**, re-read, patch current text.
+5. **KEEP** / pasted / locked / user-authored wording stays **verbatim**.
+6. After editing: **spot-check** that the user’s recent lines are still present.
+
+## Forbidden
+
+- Editing a narration file while ignoring possible unsaved editor changes
+- Rewriting a whole section from memory to fix one spelling
+- Restoring an older agent draft over newer user text
+- “Improving” a line the user already wrote
+
+## Enforcement
+
+- `.cursor/hooks/guard_user_edits_pretool.py` — always **ask** + Save warning + disk backup before narration edits
+- `.cursor/hooks/restore_wiped_narration_lines.py` — restore from disk backup if substantial lines vanish after an edit
+- `scripts/surgical_replace.py` — one unique string replace for typos
+- `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`

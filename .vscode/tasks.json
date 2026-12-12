@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Force Save All (flush editor buffers)",
+      "type": "shell",
+      "command": "echo saved",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "echo": false,
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false
+      },
+      "dependsOn": ["_internalSaveAllCommand"],
+      "dependsOrder": "sequence"
+    },
+    {
+      "label": "_internalSaveAllCommand",
+      "command": "${command:workbench.action.files.saveAll}",
+      "type": "shell",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "echo": false,
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "close": true
+      }
+    }
+  ]
+}

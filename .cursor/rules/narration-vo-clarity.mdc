@@ -6,19 +6,28 @@ alwaysApply: false
 
 # Narration VO clarity
 
-When drafting or editing spoken narration under `narrations/`, also follow the **fix-narration-vo** skill (`.cursor/skills/fix-narration-vo/SKILL.md`). Rules are **general** for any anti-school script.
+When drafting or editing spoken narration under `narrations/`, **do not wait for the user to name a skill.** Automatically load and follow this stack (Read each SKILL.md first):
+
+1. `.cursor/skills/write-narration-vo/SKILL.md` (umbrella)
+2. `.cursor/skills/script-writing/SKILL.md`
+3. `.cursor/skills/human-writing/SKILL.md`
+4. `.cursor/skills/fix-narration-vo/SKILL.md`
+
+Rules in `fix-narration-vo` are **general** for any anti-school script. Project values always win over generic creator-skill tone advice.
 
 When updating this rule, the skill, the lint, or examples: abstract chat corrections into concepts that apply across topics. Do **not** paste one script’s thesis, required lines, or banned phrase lists into these files (see **“When updating this skill”** in the skill).
 
 Before handing off a VO edit:
 
-1. Re-read the file from disk before patching; surgical edits only; never wipe user-locked lines.
+1. Re-read the file from disk before patching; surgical edits only; never wipe user-locked lines. Obey **`never-overwrite-user-edits.mdc`** / **`AGENTS.md`**.
 2. Run `python scripts/lint_narration_vo_clarity.py <file.md>` and clear hits.
 3. No invented metaphors or paper/field jargon — ordinary spoken English.
-4. No “This is not X / it is Y” rhetoric — state the point once.
-5. Clear **who did what**; name objects; repeat subjects so pronouns/verbs are never floating.
-6. Institutions are not speakers — name adults, the system, the mark, researchers.
-7. Keep causal order honest; keep the user’s stated fundamentals central; cut off-thesis research piles.
-8. Strong evidence for the claim on screen, or cut the beat — no weak proxies.
-9. Honor the user’s exact framing (do not swap near-synonyms they rejected).
-10. Kids are trying; attribute critics accurately; sync refs after VO changes.
+4. **Natural English hard gate:** every verb must fit its object the way a native speaker would say it. Finish collocations. No forced parallels that break English; no “got his/hers” with an unnamed object. Read the line aloud; if it fails, rewrite before shipping.
+5. No “This is not X / it is Y” rhetoric — state the point once.
+6. Clear **who did what**; name objects; repeat subjects so pronouns/verbs are never floating. No orphan demonstratives (“that / those / the same / that age”) without a named referent in-line or just above.
+7. Institutions are not speakers — name adults, the system, the mark, researchers.
+8. Keep causal order honest; keep the user’s stated fundamentals central (structure and section order too); cut off-thesis research piles. Research blocks must speak the thesis link; do not false-match study populations to the wrong ages or settings.
+9. Strong evidence for the claim on screen, or cut the beat — no weak proxies; magnitude must match the claim.
+10. Honor the user’s exact framing (do not swap near-synonyms they rejected). “Replace / say something else” means a **new claim**, not a paraphrase.
+11. Kids are trying; attribute critics accurately; sync refs after VO changes.
+12. Turn/bridge lines state the outcome in a full sentence. No tour-guide fragments, hollow “something …” placeholders, or undecodable year-metaphors.
