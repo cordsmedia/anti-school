@@ -178,6 +178,6 @@ And the most provocative thing a parent can do may be the simplest: believe the 
 
 **Accuracy note:** Do not overclaim cures or single-cause explanations; refusal is **multifactorial** in clinical writing. Distinguish **project value claims** (coercion, captivity framing) from **peer-reviewed findings**. Before on-screen citation, verify Illich (**q1313**, `recall` extraction in the quote bank) against *Deschooling Society*.
 
-**Cross-links in channel canon:** sleep/start times (Theme 2); bullying harms; academic pressure and depression/suicidal ideation—use only where those episodes are already sourced.
+**Cross-links in channel canon:** sleep/start times (§5); bullying harms; academic pressure and depression/suicidal ideation—use only where those episodes are already sourced.
 
-**Idea index:** NARRATION_IDEAS_AND_RESEARCH.md — item **14** (school refusal / avoidance).
+**Idea index:** NARRATION_IDEAS_AND_RESEARCH.md — item **33** (school refusal / avoidance).
