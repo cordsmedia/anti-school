@@ -154,4 +154,4 @@ Because once you see the design clearly, it becomes much harder to pretend the d
 | Reception / critique | Scholar search: “John Taylor Gatto criticism” — use to balance or caveat specific historical claims on screen |
 | Project quote bank (`books/quotes/anti_school_quotes.jsonl`) | **q3**, **q309**, **q16**, **q363**, **q319** |
 
-**Idea index:** NARRATION_IDEAS_AND_RESEARCH.md — items **26** (factory-model origins / batch processing) and **47** (Gatto, hidden curriculum).
+**Idea index:** NARRATION_IDEAS_AND_RESEARCH.md — items **26** (factory-model origins / batch processing) and **42** (Gatto, hidden curriculum).
